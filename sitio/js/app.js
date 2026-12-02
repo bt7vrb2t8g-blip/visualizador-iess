@@ -48,8 +48,16 @@
 
   // ---------- charts ----------
   var charts = [];
+  function movil() { return window.innerWidth < 600; }
+  // Eje de categorías para barras horizontales: en celular corta las etiquetas largas en dos líneas.
+  function catY(data) { var a = axisCat(data); a.axisLabel = { color: C.txt2, fontSize: movil() ? 10.5 : 12, width: movil() ? 78 : 160, overflow: 'break', lineHeight: 13 }; return a; }
   function mk(el) { var c = echarts.init(el, null, { renderer: 'svg' }); charts.push(c); return c; }
-  window.addEventListener('resize', function () { charts.forEach(function (c) { c.resize(); }); });
+  var eraMovil = window.innerWidth < 600;
+  window.addEventListener('resize', function () {
+    // Al cruzar el tamaño de celular se redibuja la vista con el diseño adecuado.
+    if (movil() !== eraMovil) { eraMovil = movil(); var y = window.scrollY; router(); window.scrollTo(0, y); return; }
+    charts.forEach(function (c) { c.resize(); });
+  });
   var base = {
     textStyle: { fontFamily: FONT, color: '#1d2433' },
     grid: { left: 12, right: 24, top: 30, bottom: 28, containLabel: true },
@@ -62,7 +70,7 @@
     var esc_ = s.escenarios.filter(function (e) { return e.reservas && visibles[e.id]; });
     var years = {}; s.escenarios.forEach(function (e) { if (e.reservas) Object.keys(e.reservas.valores).forEach(function (y) { years[y] = 1; }); });
     var xs = Object.keys(years).map(Number).sort(function (a, b) { return a - b; });
-    var few = esc_.length <= 4;
+    var few = esc_.length <= 4 && !movil();
     var c = charts.find(function (k) { return k.getDom() === el; }) || mk(el);
     c.setOption(Object.assign({}, base, {
       grid: { left: 12, right: few ? 130 : 24, top: 20, bottom: 28, containLabel: true },
@@ -86,10 +94,10 @@
     var es = s.escenarios.slice().reverse();
     var c = mk(el);
     c.setOption(Object.assign({}, base, {
-      grid: { left: 12, right: 90, top: 10, bottom: 24, containLabel: true },
+      grid: { left: 8, right: movil() ? 70 : 90, top: 10, bottom: 24, containLabel: true },
       tooltip: Object.assign({}, base.tooltip, { trigger: 'item', formatter: function (p) { var e = es[p.dataIndex]; return '<b>' + NOMBRE_ESC[e.id] + '</b><br>Balance actuarial: <b>' + usd(e.balance_actuarial) + '</b><br>' + (e.balance_actuarial < 0 ? 'Déficit' : 'Superávit'); } }),
-      yAxis: axisCat(es.map(function (e) { return NOMBRE_ESC[e.id]; })),
-      xAxis: axisY(function (v) { return nf(0).format(v) + ' mil M'; }),
+      yAxis: catY(es.map(function (e) { return NOMBRE_ESC[e.id]; })),
+      xAxis: Object.assign(axisY(function (v) { return nf(0).format(v) + (movil() ? '' : ' mil M'); }), { splitNumber: movil() ? 2 : 4 }),
       series: [{ type: 'bar', barMaxWidth: 22, data: es.map(function (e) {
         return { value: e.balance_actuarial / 1e9, itemStyle: { color: e.balance_actuarial < 0 ? '#d9534f' : '#2e8b57', borderRadius: e.balance_actuarial < 0 ? [4, 0, 0, 4] : [0, 4, 4, 0] } }; }),
         label: { show: true, position: 'right', color: '#1d2433', fontSize: 11.5, formatter: function (p) { return (p.value < 0 ? '−' : '+') + nf(Math.abs(p.value) >= 10 ? 0 : 2).format(Math.abs(p.value)) + ' mil M'; } },
@@ -101,6 +109,20 @@
     var es = s.escenarios.filter(function (e) { return e.prima_suficiente != null; });
     var v = s.prima_vigente.valor, c = mk(el);
     var dec = v < 1 ? 3 : 2;
+    if (movil()) {
+      // En celular las barras van horizontales para que se lean los nombres de los escenarios.
+      var er = es.slice().reverse();
+      c.setOption(Object.assign({}, base, {
+        grid: { left: 8, right: 62, top: 26, bottom: 24, containLabel: true },
+        tooltip: Object.assign({}, base.tooltip, { trigger: 'item', formatter: function (p) { var e = er[p.dataIndex]; return '<b>' + NOMBRE_ESC[e.id] + '</b><br>Prima suficiente: <b>' + pct(e.prima_suficiente, dec) + '</b><br>Aporte vigente: ' + pct(v, dec); } }),
+        yAxis: catY(er.map(function (e) { return NOMBRE_ESC[e.id]; })),
+        xAxis: Object.assign(axisY(function (x) { return String(x).replace('.', ',') + ' %'; }), { splitNumber: 2, max: function (m) { return +(Math.max(m.max, v) * 1.1).toPrecision(2); }, axisLabel: { color: C.txt2, showMaxLabel: false, hideOverlap: true, formatter: function (x) { return String(x).replace('.', ',') + ' %'; } } }),
+        series: [{ type: 'bar', barMaxWidth: 18, data: er.map(function (e) { return { value: e.prima_suficiente, itemStyle: { color: color(e.id), borderRadius: [0, 4, 4, 0] } }; }),
+          label: { show: true, position: 'right', color: '#1d2433', fontSize: 11, formatter: function (p) { return pct(p.value, dec); } },
+          markLine: { silent: true, symbol: 'none', lineStyle: { color: C.navy, width: 2, type: 'dashed' }, label: { formatter: 'Vigente ' + pct(v, dec), position: 'end', color: C.navy, fontWeight: 600, fontSize: 11 }, data: [{ xAxis: v }] } }]
+      }));
+      return;
+    }
     c.setOption(Object.assign({}, base, {
       grid: { left: 12, right: 24, top: 34, bottom: 28, containLabel: true },
       tooltip: Object.assign({}, base.tooltip, { trigger: 'item', formatter: function (p) { var e = es[p.dataIndex]; return '<b>' + NOMBRE_ESC[e.id] + '</b><br>Prima suficiente: <b>' + pct(e.prima_suficiente, dec) + '</b><br>Aporte vigente: ' + pct(v, dec) + '<br>' + (e.prima_suficiente > v ? 'Se necesita ' + nf(1).format(e.prima_suficiente / v) + ' veces el aporte vigente' : 'El aporte vigente alcanza'); } }),
@@ -117,10 +139,10 @@
     var ult = es.length ? es[es.length - 1].ultimo_anio_reserva_positiva : 2030;
     var mx = Math.ceil((ult + 3) / 5) * 5, c = mk(el);
     c.setOption(Object.assign({}, base, {
-      grid: { left: 12, right: 70, top: 10, bottom: 24, containLabel: true },
+      grid: { left: 8, right: 70, top: 10, bottom: 24, containLabel: true },
       tooltip: Object.assign({}, base.tooltip, { trigger: 'item', formatter: function (p) { var e = es[p.dataIndex]; return '<b>' + NOMBRE_ESC[e.id] + '</b><br>Último año con reserva: <b>' + e.ultimo_anio_reserva_positiva + '</b>'; } }),
-      yAxis: axisCat(es.map(function (e) { return NOMBRE_ESC[e.id]; })),
-      xAxis: { type: 'value', min: 2020, max: mx, interval: 5, axisLabel: { color: C.txt2, formatter: String }, splitLine: { lineStyle: { color: C.grid } } },
+      yAxis: catY(es.map(function (e) { return NOMBRE_ESC[e.id]; })),
+      xAxis: { type: 'value', min: 2020, max: mx, interval: movil() && mx - 2020 > 15 ? 10 : 5, showMaxLabel: !movil(), axisLabel: { color: C.txt2, formatter: String }, splitLine: { lineStyle: { color: C.grid } } },
       series: [{ type: 'bar', barMaxWidth: 18, data: es.map(function (e) { return { value: e.ultimo_anio_reserva_positiva, itemStyle: { color: color(e.id), borderRadius: [0, 4, 4, 0] } }; }),
         label: { show: true, position: 'right', color: '#1d2433', fontWeight: 600, formatter: function (p) { return 'hasta ' + p.value; } } }]
     }));
@@ -132,8 +154,8 @@
     c.setOption(Object.assign({}, base, {
       grid: { left: 12, right: 70, top: 10, bottom: 24, containLabel: true },
       tooltip: Object.assign({}, base.tooltip, { trigger: 'item', formatter: function (p) { return p.name + ': <b>' + pct(p.value, 2) + '</b> ' + String(comp.unidad).replace(/^%\s*/, ''); } }),
-      yAxis: axisCat(it.map(function (i) { return i.etiqueta; })),
-      xAxis: axisY(function (x) { return x + ' %'; }),
+      yAxis: catY(it.map(function (i) { return i.etiqueta; })),
+      xAxis: Object.assign(axisY(function (x) { return x + ' %'; }), { splitNumber: movil() ? 2 : 4 }),
       series: [{ type: 'bar', barMaxWidth: 20, itemStyle: { color: C.azul, borderRadius: [0, 4, 4, 0] }, data: it.map(function (i) { return { name: i.etiqueta, value: i.valor }; }),
         label: { show: true, position: 'right', formatter: function (p) { return pct(p.value, p.value < 0.1 ? 3 : 2); }, color: '#1d2433', fontSize: 11.5 } }]
     }));
@@ -324,12 +346,12 @@
     var rows = D.seguros.map(function (s) { var r = escRef(s); return { s: s, r: r, y: r.ultimo_anio_reserva_positiva != null ? r.ultimo_anio_reserva_positiva : fin(s), ok: r.ultimo_anio_reserva_positiva == null }; }).sort(function (a, b) { return a.y - b.y; });
     var c = mk(document.getElementById('cAgotGen'));
     c.setOption(Object.assign({}, base, {
-      grid: { left: 12, right: 150, top: 10, bottom: 28, containLabel: true },
+      grid: { left: 8, right: movil() ? 100 : 150, top: 10, bottom: 28, containLabel: true },
       tooltip: Object.assign({}, base.tooltip, { trigger: 'item', formatter: function (p) { var r = rows[p.dataIndex]; return '<b>' + r.s.nombre + '</b> (escenario ' + NOMBRE_ESC[r.r.id].toLowerCase() + ')<br>' + (r.ok ? 'La reserva no se agota hasta ' + r.y : 'Último año con reserva positiva: <b>' + r.y + '</b>'); } }),
-      yAxis: axisCat(rows.map(function (r) { return r.s.nombre; })),
-      xAxis: { type: 'value', min: 2020, max: 2066, axisLabel: { color: C.txt2, formatter: String }, splitLine: { lineStyle: { color: C.grid } } },
+      yAxis: catY(rows.map(function (r) { return r.s.nombre; })),
+      xAxis: { type: 'value', min: 2020, max: 2066, interval: movil() ? 20 : 10, showMaxLabel: false, axisLabel: { color: C.txt2, formatter: String }, splitLine: { lineStyle: { color: C.grid } } },
       series: [{ type: 'bar', barMaxWidth: 18, data: rows.map(function (r) { return { value: r.y, itemStyle: { color: r.ok ? '#2e8b57' : '#d9534f', borderRadius: [0, 4, 4, 0] } }; }),
-        label: { show: true, position: 'right', color: '#1d2433', fontSize: 12, fontWeight: 600, formatter: function (p) { var r = rows[p.dataIndex]; return r.ok ? '✓ alcanza hasta ' + r.y : '⚠ hasta ' + r.y; } } }]
+        label: { show: true, position: 'right', color: '#1d2433', fontWeight: 600, formatter: function (p) { var r = rows[p.dataIndex]; return r.ok ? (movil() ? '✓ ' : '✓ alcanza hasta ') + r.y : '⚠ hasta ' + r.y; }, fontSize: movil() ? 11 : 12 } }]
     }));
     c.on('click', function (p) { location.hash = rows[p.dataIndex].s.id; });
     main.querySelectorAll('[data-go]').forEach(function (el) {

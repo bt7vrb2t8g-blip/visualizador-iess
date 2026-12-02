@@ -190,3 +190,14 @@ details.mas[open] summary{margin-bottom:10px}
 .kpi .q+*{margin-top:auto}
 .kpi>:last-child:not(.q){margin-bottom:auto}
 .kpi .q{padding-right:0}
+/* v8: celular */
+@media (max-width:600px){
+  .seg-card .nm{min-height:0}
+  .kpi .q{min-height:0}
+  .topbar{padding:8px 14px;gap:10px}
+  .brand{gap:10px}.brand-txt{padding-left:10px}
+  .card{padding-left:16px;padding-right:16px}
+  .tabs{scrollbar-width:none}.tabs::-webkit-scrollbar{display:none}
+  .toolbar{gap:6px}
+  table.datos{font-size:13px}
+}

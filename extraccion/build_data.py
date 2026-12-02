@@ -27,7 +27,7 @@ def esc(id,nombre,desc,balance,ultimo,prima,pag,doc,nota=None):
     if id in S.get(doc,{}): e['reservas']=serie(doc,id)
     return e
 D={'meta':{'titulo':'Estudios actuariales del IESS','fecha_corte':'2024-12-31','elaborado_por':'Dirección Actuarial, de Investigación y Estadística (DAIE) del IESS',
- 'nota':'Cifras extraídas de los estudios actuariales publicados con corte al 31 de diciembre de 2024. "p." indica la página del archivo PDF. Las reservas proyectadas son valores corrientes (balance capitalizado) de las tablas de balance corriente de cada estudio; el balance actuarial está a valor presente.',
+ 'nota':'Cifras extraídas de los estudios actuariales publicados con corte al 31 de diciembre de 2024. Las reservas proyectadas son valores corrientes (balance capitalizado) de las tablas de balance corriente de cada estudio; el balance actuarial está a valor presente.',
  'generado':'2026-12-02'},
  'escenarios_orden':['legal','base','optimista','pesimista','alternativo','reforma_integral','reforma_urgente','reforma_comision'],
  'seguros':[]}
