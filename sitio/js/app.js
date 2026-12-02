@@ -183,6 +183,8 @@
   // ---------- vistas ----------
   var main = document.getElementById('main');
   function pg(s, p) { return ''; }
+  // Quita referencias a páginas o tablas del PDF (p. 57, pp. 3-4, t. 9.1) de los textos.
+  function sinPag(t) { return String(t == null ? '' : t).replace(/\s*\((?:p|pp|pág|t)\.\s?[\d.,–\- ]+\)/gi, '').replace(/\s*\b(?:p|pp|pág)\.\s?\d+[\d–\-]*\.?\s*$/i, ''); }
   function fin(s) { return parseInt(s.horizonte.slice(5, 9), 10); }
   function d2(v) { return v < 1 ? 3 : 2; }
   function compact(v) { var a = Math.abs(v), sg = v < 0 ? '−' : '';
@@ -363,8 +365,8 @@
     var visibles = {}; s.escenarios.forEach(function (e) { visibles[e.id] = !!e.reservas; });
     var chips = s.escenarios.filter(function (e) { return e.reservas; }).map(function (e) { return '<span class="chip" data-esc="' + e.id + '" tabindex="0"><i style="background:' + color(e.id) + '"></i>' + NOMBRE_ESC[e.id] + '</span>'; }).join('');
     var tablasRes = s.escenarios.filter(function (e) { return e.reservas; }).map(function (e) { return NOMBRE_ESC[e.id] + ' t. ' + e.reservas.tabla + ' (p. ' + e.reservas.pagina + ')'; }).join('; ');
-    var tablaEsc = '<table class="datos"><tr><th>Escenario</th><th>Supuesto</th><th style="text-align:right">Balance actuarial</th><th style="text-align:right">Aporte necesario</th><th>Reserva hasta</th><th>p.</th></tr>' +
-      s.escenarios.map(function (e) { return '<tr><td><span class="esc-dot" style="background:' + color(e.id) + '"></span><b>' + NOMBRE_ESC[e.id] + '</b></td><td>' + esc(e.descripcion) + (e.nota ? '<br><span class="fuente">' + esc(e.nota) + '</span>' : '') + '</td><td class="num">' + usd(e.balance_actuarial) + '</td><td class="num">' + (e.prima_suficiente != null ? pct(e.prima_suficiente, d2(e.prima_suficiente)) : '—') + '</td><td>' + agot(e, s) + '</td><td class="fuente">' + e.fuente_pagina + '</td></tr>'; }).join('') + '</table>';
+    var tablaEsc = '<table class="datos"><tr><th>Escenario</th><th>Supuesto</th><th style="text-align:right">Balance actuarial</th><th style="text-align:right">Aporte necesario</th><th>Reserva hasta</th></tr>' +
+      s.escenarios.map(function (e) { return '<tr><td><span class="esc-dot" style="background:' + color(e.id) + '"></span><b>' + NOMBRE_ESC[e.id] + '</b></td><td>' + esc(sinPag(e.descripcion)) + (e.nota ? '<br><span class="fuente">' + esc(sinPag(e.nota)) + '</span>' : '') + '</td><td class="num">' + usd(e.balance_actuarial) + '</td><td class="num">' + (e.prima_suficiente != null ? pct(e.prima_suficiente, d2(e.prima_suficiente)) : '—') + '</td><td>' + agot(e, s) + '</td></tr>'; }).join('') + '</table>';
     var aporte = [], pob = [];
     if (s.composicion_prima) aporte.push('<div class="card"><h2>' + esc(s.composicion_prima.titulo) + '</h2><p class="sub">' + s.composicion_prima.unidad + '</p><div id="cComp" class="chart sm"></div>' + fuente(s, s.composicion_prima.pagina) + '</div>');
     if (s.gradualidad) aporte.push('<div class="card"><h2>' + esc(s.gradualidad.titulo) + '</h2><p class="sub">% de la masa salarial que aporta cada parte.</p><div id="cGra" class="chart sm"></div>' + fuente(s, s.gradualidad.pagina, 'tabla 9.41') + '</div>');
@@ -387,8 +389,8 @@
     if (ind) html += sec('cifras', 'Otras cifras', '<div class="grid auto">' + ind + '</div>');
     html += sec('detalle', 'Detalle del estudio',
       '<details class="mas"><summary>Supuestos de cada escenario</summary><div style="overflow:auto">' + tablaEsc + '</div></details>' +
-      '<details class="mas"><summary>Hallazgos del estudio</summary><ul class="hallazgos">' + s.hallazgos.map(function (h) { return '<li>' + esc(h.texto) + ' <span class="fuente">p. ' + h.pagina + '</span></li>'; }).join('') + '</ul>' + (s.nota_prima ? '<p class="fuente">' + esc(s.nota_prima) + '</p>' : '') + '</details>' +
-      '<details class="mas"><summary>Fuentes de las cifras</summary><p class="sub">' + esc(s.pdf) + ' (páginas del archivo PDF)</p><ul class="hallazgos">' + FUENTES.map(function (f) { return '<li>' + esc(f) + '</li>'; }).join('') + '</ul></details>' +
+      '<details class="mas"><summary>Hallazgos del estudio</summary><ul class="hallazgos">' + s.hallazgos.map(function (h) { return '<li>' + esc(sinPag(h.texto)) + '</li>'; }).join('') + '</ul>' + (s.nota_prima ? '<p class="fuente">' + esc(sinPag(s.nota_prima)) + '</p>' : '') + '</details>' +
+      '<details class="mas"><summary>Fuente</summary><p class="sub">' + esc(s.pdf) + '</p></details>' +
       '<div class="foot">' + esc(s.pdf) + ' · ' + esc(s.financiamiento) + ' · Horizonte ' + s.horizonte + '. ' + esc(D.meta.nota) + '</div>');
     main.innerHTML = html;
 
