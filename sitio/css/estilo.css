@@ -140,3 +140,4 @@ details.mas[open] summary{margin-bottom:10px}
 .kpi .q,.kpi .s{overflow-wrap:anywhere}
 .meter .row{grid-template-columns:auto minmax(0,1fr) auto}
 @media (max-width:600px){.g4{grid-template-columns:minmax(0,1fr)}}
+.cargando{color:var(--texto-2);font-size:15px;padding:40px 0}
