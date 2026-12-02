@@ -131,7 +131,7 @@
     var c = mk(el);
     c.setOption(Object.assign({}, base, {
       grid: { left: 12, right: 70, top: 10, bottom: 24, containLabel: true },
-      tooltip: Object.assign({}, base.tooltip, { trigger: 'item', formatter: function (p) { return p.name + ': <b>' + pct(p.value, 2) + '</b> ' + comp.unidad; } }),
+      tooltip: Object.assign({}, base.tooltip, { trigger: 'item', formatter: function (p) { return p.name + ': <b>' + pct(p.value, 2) + '</b> ' + String(comp.unidad).replace(/^%\s*/, ''); } }),
       yAxis: axisCat(it.map(function (i) { return i.etiqueta; })),
       xAxis: axisY(function (x) { return x + ' %'; }),
       series: [{ type: 'bar', barMaxWidth: 20, itemStyle: { color: C.azul, borderRadius: [0, 4, 4, 0] }, data: it.map(function (i) { return { name: i.etiqueta, value: i.valor }; }),
