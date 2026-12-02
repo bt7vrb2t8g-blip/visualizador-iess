@@ -25,11 +25,10 @@
   function pct(v, d) { return v == null ? '—' : nf(d == null ? 2 : d).format(v) + ' %'; }
   function ent(v) { return nf(0).format(v); }
   function fmtInd(i) { return i.formato === 'usd' ? usd(i.valor, true) : i.formato === 'pct' ? pct(i.valor) : i.formato === 'decimal' ? nf(2).format(i.valor) : ent(i.valor); }
-  function fuente(s, pag, extra) {
-    var t = 'Fuente: estudio ' + s.sigla + ', p. ' + pag + (extra ? ' (' + extra + ')' : '');
-    if (PDF_BASE) return '<span class="fuente"><a href="' + PDF_BASE + s.pdf + '#page=' + pag + '" target="_blank" rel="noopener">' + t + '</a></span>';
-    return '<span class="fuente" title="' + s.pdf + '">' + t + '</span>';
-  }
+  // Las fuentes no se muestran en cada tarjeta: se acumulan y se listan en "Detalle del estudio".
+  var FUENTES = [];
+  function anotaFuente(t) { if (FUENTES.indexOf(t) < 0) FUENTES.push(t); return ''; }
+  function fuente(s, pag, extra) { return anotaFuente('p. ' + pag + (extra ? ' (' + extra + ')' : '')); }
   function esc(str) { return String(str).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
 
   function escRef(s) { return s.escenarios.find(function (e) { return e.id === 'base'; }) || s.escenarios.find(function (e) { return e.id === 'legal'; }); }
@@ -115,15 +114,15 @@
 
   function chartAgot(el, s) {
     var es = s.escenarios.filter(function (e) { return e.ultimo_anio_reserva_positiva != null; }).sort(function (a, b) { return a.ultimo_anio_reserva_positiva - b.ultimo_anio_reserva_positiva; });
-    var c = mk(el);
+    var ult = es.length ? es[es.length - 1].ultimo_anio_reserva_positiva : 2030;
+    var mx = Math.ceil((ult + 3) / 5) * 5, c = mk(el);
     c.setOption(Object.assign({}, base, {
-      grid: { left: 12, right: 40, top: 10, bottom: 28, containLabel: true },
-      tooltip: Object.assign({}, base.tooltip, { trigger: 'item', formatter: function (p) { var e = es[p.dataIndex]; return '<b>' + NOMBRE_ESC[e.id] + '</b><br>Último año con reserva positiva: <b>' + e.ultimo_anio_reserva_positiva + '</b>'; } }),
+      grid: { left: 12, right: 70, top: 10, bottom: 24, containLabel: true },
+      tooltip: Object.assign({}, base.tooltip, { trigger: 'item', formatter: function (p) { var e = es[p.dataIndex]; return '<b>' + NOMBRE_ESC[e.id] + '</b><br>Último año con reserva: <b>' + e.ultimo_anio_reserva_positiva + '</b>'; } }),
       yAxis: axisCat(es.map(function (e) { return NOMBRE_ESC[e.id]; })),
-      xAxis: { type: 'value', min: 2024, max: Math.max(2045, es.length ? es[es.length - 1].ultimo_anio_reserva_positiva + 2 : 2045), interval: 2, axisLabel: { color: C.txt2, formatter: String }, splitLine: { lineStyle: { color: C.grid } } },
-      series: [{ type: 'bar', barWidth: 2, itemStyle: { color: '#c3cad6' }, data: es.map(function (e) { return e.ultimo_anio_reserva_positiva; }), silent: true },
-        { type: 'scatter', symbolSize: 14, data: es.map(function (e, i) { return { value: [e.ultimo_anio_reserva_positiva, i], itemStyle: { color: color(e.id), borderColor: '#fff', borderWidth: 2 } }; }),
-          label: { show: true, position: 'right', formatter: function (p) { return p.value[0]; }, color: '#1d2433', fontWeight: 600 } }]
+      xAxis: { type: 'value', min: 2020, max: mx, interval: 5, axisLabel: { color: C.txt2, formatter: String }, splitLine: { lineStyle: { color: C.grid } } },
+      series: [{ type: 'bar', barMaxWidth: 18, data: es.map(function (e) { return { value: e.ultimo_anio_reserva_positiva, itemStyle: { color: color(e.id), borderRadius: [0, 4, 4, 0] } }; }),
+        label: { show: true, position: 'right', color: '#1d2433', fontWeight: 600, formatter: function (p) { return 'hasta ' + p.value; } } }]
     }));
   }
 
@@ -141,19 +140,19 @@
   }
 
   function chartDemo(el, demo, conSoporte) {
-    var xs = demo.serie.map(function (r) { return r.anio; }), c = mk(el);
-    var series = [
-      { name: 'Afiliados activos', type: 'line', showSymbol: false, lineStyle: { width: 2, color: color('legal') }, itemStyle: { color: color('legal') }, data: demo.serie.map(function (r) { return r.afiliados; }), endLabel: { show: true, formatter: '{a}', fontSize: 11.5 } },
-      { name: 'Pensionistas', type: 'line', showSymbol: false, lineStyle: { width: 2, color: color('base') }, itemStyle: { color: color('base') }, data: demo.serie.map(function (r) { return r.pensionistas; }), endLabel: { show: true, formatter: '{a}', fontSize: 11.5 } }
-    ];
+    var pick = demo.serie.filter(function (r, i) { return r.anio % 5 === 0 || i === 0 || i === demo.serie.length - 1; });
+    var c = mk(el), M = function (v) { return v >= 1e6 ? nf(1).format(v / 1e6) + ' M' : nf(0).format(v / 1e3) + ' mil'; };
     c.setOption(Object.assign({}, base, {
-      grid: { left: 12, right: 120, top: 20, bottom: 28, containLabel: true },
-      legend: { show: false },
-      tooltip: Object.assign({}, base.tooltip, { trigger: 'axis', formatter: function (ps) {
-        var r = demo.serie[ps[0].dataIndex];
-        return '<b>' + r.anio + '</b><br>' + ps.map(function (p) { return p.marker + p.seriesName + ': <b>' + ent(p.value) + '</b>'; }).join('<br>') + (conSoporte ? '<br>Afiliados por pensionista: <b>' + nf(2).format(r.soporte) + '</b>' : ''); } }),
-      xAxis: axisCat(xs), yAxis: axisY(function (v) { return v >= 1e6 ? nf(1).format(v / 1e6) + ' M' : nf(0).format(v / 1e3) + ' mil'; }),
-      series: series
+      legend: { top: 0, icon: 'roundRect', itemWidth: 12, itemHeight: 12, textStyle: { color: '#1d2433' } },
+      grid: { left: 12, right: 16, top: 36, bottom: 24, containLabel: true },
+      tooltip: Object.assign({}, base.tooltip, { trigger: 'axis', axisPointer: { type: 'shadow' }, formatter: function (ps) {
+        var r = pick[ps[0].dataIndex];
+        return '<b>' + r.anio + '</b><br>' + ps.map(function (p) { return p.marker + p.seriesName + ': <b>' + ent(p.value) + '</b>'; }).join('<br>') + '<br>Afiliados por pensionista: <b>' + nf(1).format(r.afiliados / r.pensionistas) + '</b>'; } }),
+      xAxis: axisCat(pick.map(function (r) { return r.anio; })), yAxis: axisY(M),
+      series: [
+        { name: 'Afiliados que aportan', type: 'bar', barGap: '10%', barMaxWidth: 22, itemStyle: { color: color('legal'), borderRadius: [4, 4, 0, 0] }, data: pick.map(function (r) { return r.afiliados; }) },
+        { name: 'Pensionistas', type: 'bar', barMaxWidth: 22, itemStyle: { color: color('base'), borderRadius: [4, 4, 0, 0] }, data: pick.map(function (r) { return r.pensionistas; }) }
+      ]
     }));
   }
 
@@ -183,58 +182,142 @@
 
   // ---------- vistas ----------
   var main = document.getElementById('main');
-  function pg(s, p) { return '<span class="pg" title="Página del PDF ' + esc(s.pdf) + '">p. ' + p + '</span>'; }
+  function pg(s, p) { return ''; }
   function fin(s) { return parseInt(s.horizonte.slice(5, 9), 10); }
   function d2(v) { return v < 1 ? 3 : 2; }
   function compact(v) { var a = Math.abs(v), sg = v < 0 ? '−' : '';
     return a >= 1e9 ? sg + 'USD ' + nf(a >= 1e11 ? 0 : 1).format(a / 1e9) + ' mil M' : sg + 'USD ' + nf(0).format(a / 1e6) + ' M'; }
   function meter(nec, vig) {
     var mx = Math.max(nec, vig), dec = d2(Math.min(nec, vig));
-    return '<div class="meter"><div class="row"><span>Necesario</span><span class="bar"><b style="width:' + (nec / mx * 100) + '%;background:' + (nec > vig ? '#d9534f' : '#2e8b57') + '"></b></span><span class="v">' + pct(nec, dec) + '</span></div>' +
-      '<div class="row"><span>Actual</span><span class="bar"><b style="width:' + (vig / mx * 100) + '%;background:' + C.navy + '"></b></span><span class="v">' + pct(vig, dec) + '</span></div></div>';
+    return '<div class="meter"><div class="row"><span>Se necesita</span><span class="bar"><b style="width:' + (nec / mx * 100) + '%;background:' + (nec > vig ? '#d9534f' : '#2e8b57') + '"></b></span><span class="v">' + pct(nec, dec) + '</span></div>' +
+      '<div class="row"><span>Se cobra hoy</span><span class="bar"><b style="width:' + (vig / mx * 100) + '%;background:' + C.navy + '"></b></span><span class="v">' + pct(vig, dec) + '</span></div></div>';
   }
 
+  // Pestañas de seguros: se construyen una vez; al cambiar de seguro la barra se desliza,
+  // al pasar el mouse aparece un resumen y se puede navegar con las flechas del teclado.
+  var tabPop = null;
+  function resumenTab(s) {
+    if (s.id === 'inicio') return '<div class="tp-t">Resumen general</div><div class="tp-r">Estado de los 6 seguros y supuestos comunes</div>';
+    var r = escRef(s), st = estado(s), y = r.ultimo_anio_reserva_positiva;
+    return '<div class="tp-t">' + esc(s.nombre) + ' <span class="badge ' + (st.ok ? 'ok' : 'mal') + '">' + (st.ok ? '✓ Superávit' : '⚠ Déficit') + '</span></div>' +
+      '<div class="tp-r"><span>Reserva alcanza</span><b class="' + (y == null ? 'ok' : 'mal') + '">' + (y == null ? 'hasta ' + fin(s) + '+' : 'hasta ' + y) + '</b></div>' +
+      '<div class="tp-r"><span>Balance actuarial</span><b class="' + (r.balance_actuarial < 0 ? 'mal' : 'ok') + '">' + compact(r.balance_actuarial) + '</b></div>' +
+      '<div class="tp-n">Escenario ' + NOMBRE_ESC[r.id].toLowerCase() + ' · clic para ver el detalle</div>';
+  }
   function tabs(actual) {
+    var nav = document.getElementById('tabs');
     var items = [{ id: 'inicio', nombre: 'Resumen' }].concat(D.seguros);
-    document.getElementById('tabs').innerHTML = items.map(function (s) {
-      var st = s.id === 'inicio' ? null : estado(s);
-      return '<a href="#' + s.id + '" class="' + (s.id === actual ? 'activo' : '') + '">' + (st ? '<span class="st ' + (st.ok ? '' : 'mal') + '" title="' + esc(st.txt) + '"></span>' : '') + esc(s.nombre) + '</a>';
-    }).join('');
-    var a = document.querySelector('.tabs a.activo'); if (a) a.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+    if (!nav.dataset.listo) {
+      nav.dataset.listo = '1';
+      nav.setAttribute('role', 'tablist');
+      nav.innerHTML = items.map(function (s) {
+        var st = s.id === 'inicio' ? null : estado(s);
+        return '<a href="#' + s.id + '" role="tab" data-id="' + s.id + '">' + (st ? '<span class="st ' + (st.ok ? '' : 'mal') + '"></span>' : '<span class="st home"></span>') + esc(s.nombre) + '</a>';
+      }).join('') + '<span class="tab-ind" aria-hidden="true"></span>';
+      tabPop = document.createElement('div'); tabPop.className = 'tab-pop'; tabPop.setAttribute('role', 'tooltip'); document.body.appendChild(tabPop);
+      var oculta = null;
+      var muestra = function (a) {
+        clearTimeout(oculta);
+        var s = items.find(function (x) { return x.id === a.dataset.id; });
+        tabPop.innerHTML = resumenTab(s);
+        var b = a.getBoundingClientRect();
+        tabPop.style.left = Math.max(8, Math.min(b.left, window.innerWidth - 290)) + 'px';
+        tabPop.style.top = (b.bottom + 6) + 'px';
+        tabPop.classList.add('on');
+      };
+      var esconde = function () { oculta = setTimeout(function () { tabPop.classList.remove('on'); }, 80); };
+      nav.querySelectorAll('a').forEach(function (a) {
+        a.addEventListener('mouseenter', function () { muestra(a); });
+        a.addEventListener('mouseleave', esconde);
+        a.addEventListener('focus', function () { muestra(a); });
+        a.addEventListener('blur', esconde);
+        a.addEventListener('click', function () { tabPop.classList.remove('on'); });
+      });
+      nav.addEventListener('keydown', function (e) {
+        if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+        var ls = Array.prototype.slice.call(nav.querySelectorAll('a')), i = ls.indexOf(document.activeElement);
+        if (i < 0) return;
+        e.preventDefault();
+        var n = ls[(i + (e.key === 'ArrowRight' ? 1 : ls.length - 1)) % ls.length];
+        n.focus(); location.hash = n.dataset.id;
+      });
+      window.addEventListener('resize', function () { mueveInd(); });
+    }
+    nav.querySelectorAll('a').forEach(function (a) { var on = a.dataset.id === actual; a.classList.toggle('activo', on); a.setAttribute('aria-selected', on ? 'true' : 'false'); });
+    mueveInd();
+    var act = nav.querySelector('a.activo'); if (act) act.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+  }
+  function mueveInd() {
+    var nav = document.getElementById('tabs'), a = nav.querySelector('a.activo'), ind = nav.querySelector('.tab-ind');
+    if (!a || !ind) return;
+    ind.style.width = a.offsetWidth + 'px'; ind.style.transform = 'translateX(' + a.offsetLeft + 'px)';
   }
 
-  var secObs = null;
+  var spy = null;
   function secciones() {
     var secs = Array.prototype.slice.call(main.querySelectorAll('section.sec'));
     var ul = document.getElementById('secList');
     ul.innerHTML = secs.map(function (x, i) { return '<li><a href="#" data-sec="' + x.id + '"><span class="n">' + (i + 1) + '</span>' + esc(x.dataset.t) + '</a></li>'; }).join('');
-    ul.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function (e) { e.preventDefault(); document.getElementById(a.dataset.sec).scrollIntoView({ behavior: 'smooth', block: 'start' }); }); });
-    if (secObs) secObs.disconnect();
-    function marca(id) { ul.querySelectorAll('a').forEach(function (a) { a.classList.toggle('activo', a.dataset.sec === id); }); }
-    marca(secs.length ? secs[0].id : '');
-    secObs = new IntersectionObserver(function (ents) { ents.forEach(function (en) { if (en.isIntersecting) marca(en.target.id); }); }, { rootMargin: '-140px 0px -60% 0px' });
-    secs.forEach(function (x) { secObs.observe(x); });
+    var links = Array.prototype.slice.call(ul.querySelectorAll('a'));
+    var fijo = null; // sección elegida con un clic: se mantiene hasta que termina el desplazamiento
+    function marca(id) { links.forEach(function (a) { a.classList.toggle('activo', a.dataset.sec === id); }); }
+    function calcula() {
+      if (!secs.length) return;
+      // Activa la última sección cuyo inicio ya pasó la línea de lectura (bajo la cabecera fija).
+      // Cerca del final la página ya no puede subir más: la línea baja poco a poco hasta el borde
+      // inferior, así las secciones cortas del final también se activan una por una.
+      var vh = window.innerHeight, resta = document.documentElement.scrollHeight - (window.scrollY + vh);
+      var avance = Math.max(0, Math.min(1, 1 - resta / (vh * 0.8)));
+      var linea = 150 + (vh - 150 - 40) * avance, act = secs[0].id;
+      secs.forEach(function (x) { if (x.getBoundingClientRect().top - linea <= 0) act = x.id; });
+      // Al llegar al final de la página, la última sección queda activa aunque sea corta.
+      if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) act = secs[secs.length - 1].id;
+      marca(fijo || act);
+    }
+    var pend = false, tFin = null;
+    if (spy) window.removeEventListener('scroll', spy);
+    spy = function () {
+      if (!pend) { pend = true; requestAnimationFrame(function () { pend = false; calcula(); }); }
+      clearTimeout(tFin); tFin = setTimeout(function () { fijo = null; calcula(); }, 150);
+    };
+    window.addEventListener('scroll', spy, { passive: true });
+    links.forEach(function (a) { a.addEventListener('click', function (e) {
+      e.preventDefault(); fijo = a.dataset.sec; marca(fijo);
+      document.getElementById(a.dataset.sec).scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }); });
+    calcula();
   }
   function sec(id, t, html) { return '<section class="sec" id="' + id + '" data-t="' + esc(t) + '"><h2 class="section-t">' + esc(t) + '</h2>' + html + '</section>'; }
 
   function vistaInicio() {
+    var def = D.seguros.filter(function (s) { return !estado(s).ok; }), sup = D.seguros.filter(function (s) { return estado(s).ok; });
+    var prim = D.seguros.map(function (s) { return { s: s, y: escRef(s).ultimo_anio_reserva_positiva }; }).filter(function (x) { return x.y != null; }).sort(function (a, b) { return a.y - b.y; })[0];
+    var nombres = function (l) { return l.map(function (s) { return esc(s.nombre); }).join(' · '); };
+    var info = '<div class="grid g3 info">' +
+      '<div class="card info-box mal"><div class="num">' + def.length + '</div><div><div class="t">seguros con déficit</div><div class="s">' + nombres(def) + '</div></div></div>' +
+      '<div class="card info-box ok"><div class="num">' + sup.length + '</div><div><div class="t">seguros con superávit</div><div class="s">' + nombres(sup) + '</div></div></div>' +
+      (prim ? '<div class="card info-box neu"><div class="num">' + prim.y + '</div><div><div class="t">primer fondo sin reserva</div><div class="s">' + esc(prim.s.nombre) + ', escenario ' + NOMBRE_ESC[escRef(prim.s).id].toLowerCase() + '</div></div></div>' : '') +
+      '</div>';
     var cards = D.seguros.map(function (s) {
-      var r = escRef(s), st = estado(s), ok = r.ultimo_anio_reserva_positiva == null;
+      var r = escRef(s), st = estado(s), neg = r.balance_actuarial < 0;
+      var aporte = r.prima_suficiente != null
+        ? '<div class="s ap"><b>% de aporte sobre el salario</b></div>' + meter(r.prima_suficiente, s.prima_vigente.valor)
+        : '<div class="s ap">Aporte personal de ' + pct(s.prima_vigente.valor, 0) + ' del salario, que se acumula en cuentas individuales</div>';
       return '<div class="card seguro-card seg-card" data-go="' + s.id + '" role="link" tabindex="0">' +
         '<div class="head"><span class="nm">' + esc(s.nombre) + '</span><span class="badge ' + (st.ok ? 'ok' : 'mal') + '">' + (st.ok ? '✓ Superávit' : '⚠ Déficit') + '</span></div>' +
-        '<div class="s">La reserva alcanza</div><div class="big ' + (ok ? 'ok' : 'mal') + '">' + (ok ? 'Hasta ' + fin(s) + '+' : 'Hasta ' + r.ultimo_anio_reserva_positiva) + '</div>' +
-        (r.prima_suficiente != null ? '<div class="s">Aporte, % del salario</div>' + meter(r.prima_suficiente, s.prima_vigente.valor) : '<div class="s">Resultado: ' + compact(r.balance_actuarial) + '</div>') +
-        '<span class="ver">Ver ' + esc(s.nombre) + ' →</span></div>';
+        '<div class="s">Balance actuarial (' + s.horizonte.slice(0, 9) + ')</div><div class="big ' + (neg ? 'mal' : 'ok') + '">' + compact(r.balance_actuarial) + '</div>' +
+        aporte + '<span class="ver">Ver detalle →</span></div>';
     }).join('');
     var h = D.hipotesis.items.map(function (i) { return '<tr><td>' + i.etiqueta + '</td><td class="num">' + pct(i.valor) + '</td></tr>'; }).join('');
     main.innerHTML =
-      '<h1>Estudios actuariales del IESS <span class="verde">· corte 2024</span></h1>' +
-      '<p class="titular">Tres seguros tienen déficit (pensiones, salud y campesino) y tres tienen superávit.</p>' +
-      sec('estado', 'Estado de los seguros', '<p class="esc-desc">Escenario base (o legal si el estudio no tiene base). Pulse una tarjeta para ver el detalle.</p><div class="grid g3">' + cards + '</div>') +
-      sec('reservas', '¿Hasta cuándo alcanzan las reservas?', '<div class="card"><div id="cAgotGen" class="chart sm"></div><span class="fuente">Fuente: resúmenes ejecutivos (IVM p. 54, SAL p. 23, SSC p. 30, RTR p. 26, CES p. 22, DES p. 19).</span></div>') +
+      '<div class="hero"><h1>Estudios Actuariales</h1><p>Seguros administrados por el IESS · corte al 31 de diciembre de 2024</p></div>' +
+      sec('panorama', 'Panorama general', info) +
+      sec('seguros', 'Estado de cada seguro',
+        '<div class="card"><h2>¿Hasta cuándo alcanzan las reservas?</h2><p class="sub">Escenario base (o legal si el estudio no tiene base). Pulse una barra o una tarjeta para ver el detalle.</p><div id="cAgotGen" class="chart sm"></div></div>' +
+        '<div class="grid g3" style="margin-top:16px">' + cards + '</div>') +
       sec('supuestos', 'Supuestos y glosario',
         '<div class="grid g2"><div class="card"><h2>Hipótesis 2025–2064</h2><table class="datos">' + h + '</table>' + fuente(D.seguros[0], D.hipotesis.pagina_ivm, 'tabla 1.1') + '</div>' +
-        '<div class="card glosario"><h2>Cómo leer</h2><dl><dt>Reserva alcanza hasta</dt><dd>Último año en que el fondo tiene dinero para pagar.</dd><dt>Aporte necesario</dt><dd>% del salario que equilibra el fondo (prima suficiente).</dd><dt>Escenarios</dt><dd>Legal: el Estado cumple la ley. Base: lo más probable. Pesimista: el Estado no aporta.</dd></dl></div></div>') +
+        '<div class="card glosario"><h2>Cómo leer</h2><dl><dt>Balance actuarial</dt><dd>Lo que el fondo tendrá menos lo que deberá pagar, a valor de hoy. Negativo = déficit.</dd><dt>Aporte que se necesita</dt><dd>% del salario que haría falta cobrar para cubrir todas las prestaciones (prima suficiente).</dd><dt>Escenarios</dt><dd>Legal: el Estado cumple la ley. Base: lo más probable. Pesimista: el Estado no aporta.</dd></dl></div></div>') +
       '<div class="foot">' + esc(D.meta.nota) + '</div>';
     var rows = D.seguros.map(function (s) { var r = escRef(s); return { s: s, r: r, y: r.ultimo_anio_reserva_positiva != null ? r.ultimo_anio_reserva_positiva : fin(s), ok: r.ultimo_anio_reserva_positiva == null }; }).sort(function (a, b) { return a.y - b.y; });
     var c = mk(document.getElementById('cAgotGen'));
@@ -257,11 +340,11 @@
     var ok = e.ultimo_anio_reserva_positiva == null, sup = e.balance_actuarial >= 0;
     var reservaTxt = ok ? (e.id === 'reforma_integral' && s.id === 'sal' ? 'Se recupera en 2034' : 'Hasta ' + fin(s) + '+') : 'Hasta ' + e.ultimo_anio_reserva_positiva;
     var t = [];
-    t.push('<div class="card kpi ' + (ok ? 'ok' : 'mal') + '">' + pg(s, e.fuente_pagina) + '<div class="q">¿Hasta cuándo alcanza la reserva?</div><div class="big ' + (ok ? 'ok' : 'mal') + '">' + reservaTxt + '</div><div class="s">' + (ok ? 'No se agota en el horizonte del estudio' : 'Después de ese año no hay dinero para pagar') + '</div></div>');
+    t.push('<div class="card kpi ' + (ok ? 'ok' : 'mal') + '">' + pg(s, e.fuente_pagina) + '<div class="q">¿Hasta cuándo alcanza la reserva?</div><div class="big ' + (ok ? 'ok' : 'mal') + '">' + reservaTxt + '</div></div>');
     t.push('<div class="card kpi ' + (sup ? 'ok' : 'mal') + '">' + pg(s, e.fuente_pagina) + '<div class="q">Resultado del fondo (' + s.horizonte.slice(0, 9) + ')</div><div class="big ' + (sup ? 'ok' : 'mal') + '">' + (sup ? 'Superávit' : 'Déficit') + '</div><div class="s">' + compact(e.balance_actuarial) + ' a valor presente</div></div>');
     if (e.prima_suficiente != null) {
       var v = s.prima_vigente.valor, x = e.prima_suficiente / v;
-      t.push('<div class="card kpi ' + (x > 1 ? 'mal' : 'ok') + '">' + pg(s, e.fuente_pagina) + '<div class="q">Aporte necesario vs. actual</div><div class="big ' + (x > 1 ? 'mal' : 'ok') + '">' + (x > 1 ? nf(1).format(x) + ' veces' : 'Alcanza') + '</div><div class="s">' + (x > 1 ? 'el aporte actual' : 'el aporte actual sobra') + '</div>' + meter(e.prima_suficiente, v) + '</div>');
+      t.push('<div class="card kpi ' + (x > 1 ? 'mal' : 'ok') + '">' + pg(s, e.fuente_pagina) + '<div class="q">% de aporte sobre el salario</div><div class="big ' + (x > 1 ? 'mal' : 'ok') + '">' + (x > 1 ? nf(1).format(x) + ' veces' : 'Alcanza') + '</div><div class="s">' + (x > 1 ? 'lo que se cobra hoy' : 'lo que se cobra hoy es suficiente') + '</div>' + meter(e.prima_suficiente, v) + '</div>');
     } else {
       t.push('<div class="card kpi neu">' + pg(s, s.prima_vigente.pagina) + '<div class="q">' + esc(s.prima_vigente.etiqueta) + '</div><div class="big">' + pct(s.prima_vigente.valor) + '</div><div class="s">del salario</div></div>');
     }
@@ -282,34 +365,36 @@
     var tablasRes = s.escenarios.filter(function (e) { return e.reservas; }).map(function (e) { return NOMBRE_ESC[e.id] + ' t. ' + e.reservas.tabla + ' (p. ' + e.reservas.pagina + ')'; }).join('; ');
     var tablaEsc = '<table class="datos"><tr><th>Escenario</th><th>Supuesto</th><th style="text-align:right">Balance actuarial</th><th style="text-align:right">Aporte necesario</th><th>Reserva hasta</th><th>p.</th></tr>' +
       s.escenarios.map(function (e) { return '<tr><td><span class="esc-dot" style="background:' + color(e.id) + '"></span><b>' + NOMBRE_ESC[e.id] + '</b></td><td>' + esc(e.descripcion) + (e.nota ? '<br><span class="fuente">' + esc(e.nota) + '</span>' : '') + '</td><td class="num">' + usd(e.balance_actuarial) + '</td><td class="num">' + (e.prima_suficiente != null ? pct(e.prima_suficiente, d2(e.prima_suficiente)) : '—') + '</td><td>' + agot(e, s) + '</td><td class="fuente">' + e.fuente_pagina + '</td></tr>'; }).join('') + '</table>';
-    var extras = [];
-    if (s.composicion_prima) extras.push('<div class="card"><h2>' + esc(s.composicion_prima.titulo) + '</h2><p class="sub">' + s.composicion_prima.unidad + '</p><div id="cComp" class="chart sm"></div>' + fuente(s, s.composicion_prima.pagina) + '</div>');
-    if (s.demografia) extras.push('<div class="card"><h2>' + esc(s.demografia.titulo) + '</h2><div id="cDem" class="chart sm"></div>' + fuente(s, s.demografia.pagina, 'tabla ' + s.demografia.tabla) + '</div>');
-    if (s.id === 'ivm') extras.push('<div class="card"><h2>Afiliados por cada pensionista</h2><p class="sub">Bajo 3 se considera crítico.</p><div id="cSop" class="chart sm"></div>' + fuente(s, s.demografia.pagina, 'calculado de la tabla 9.1') + '</div>');
-    if (s.gradualidad) extras.push('<div class="card"><h2>' + esc(s.gradualidad.titulo) + '</h2><p class="sub">% de la masa salarial.</p><div id="cGra" class="chart sm"></div>' + fuente(s, s.gradualidad.pagina, 'tabla 9.41') + '</div>');
+    var aporte = [], pob = [];
+    if (s.composicion_prima) aporte.push('<div class="card"><h2>' + esc(s.composicion_prima.titulo) + '</h2><p class="sub">' + s.composicion_prima.unidad + '</p><div id="cComp" class="chart sm"></div>' + fuente(s, s.composicion_prima.pagina) + '</div>');
+    if (s.gradualidad) aporte.push('<div class="card"><h2>' + esc(s.gradualidad.titulo) + '</h2><p class="sub">% de la masa salarial que aporta cada parte.</p><div id="cGra" class="chart sm"></div>' + fuente(s, s.gradualidad.pagina, 'tabla 9.41') + '</div>');
+    if (s.demografia) pob.push('<div class="card"><h2>¿Cuántos aportan y cuántos reciben pensión?</h2><p class="sub">Número de personas proyectado. Pase el mouse sobre las barras para ver las cifras.</p><div id="cDem" class="chart sm"></div>' + fuente(s, s.demografia.pagina, 'tabla ' + s.demografia.tabla) + '</div>');
+    if (s.id === 'ivm') pob.push('<div class="card"><h2>Afiliados que aportan por cada pensionista</h2><p class="sub">Menos de 3 se considera crítico para pagar las pensiones.</p><div id="cSop" class="chart sm"></div>' + fuente(s, s.demografia.pagina, 'calculado de la tabla 9.1') + '</div>');
     var ind = (s.indicadores || []).slice(s.id === 'ivm' ? 0 : 1).map(function (i) { return '<div class="card kpi neu mini">' + pg(s, i.pagina) + '<div class="q">' + esc(i.etiqueta) + '</div><div class="big">' + (i.formato === 'usd' ? compact(i.valor) : fmtInd(i)) + '</div></div>'; }).join('');
 
     var html = '<h1>' + esc(s.nombre_largo) + '</h1><p class="titular">' + esc(s.titular) + '</p>' +
-      sec('kpis', 'Indicadores clave', '<div class="esc-sel" role="group" aria-label="Escenario"><span class="l">Escenario:</span>' + pills + '</div><p class="esc-desc" id="escDesc"></p><div id="kpiBox"></div>');
+      sec('kpis', 'Indicadores clave', '<div class="esc-sel" role="group" aria-label="Escenario"><span class="l">Escenario:</span>' + pills + '</div><div class="supuesto" id="escDesc"></div><div id="kpiBox"></div>');
     if (tieneRes) html += sec('reservas', 'Reserva proyectada',
       '<div class="card"><p class="sub">USD corrientes, mil millones. Bajo la línea de cero, el fondo ya no tiene reserva.</p>' +
       '<div class="toolbar">' + chips + '<span style="flex:1"></span><button class="btn" id="btnTabla">Ver tabla</button><button class="btn" id="btnCsv">Copiar datos (CSV)</button></div>' +
-      '<div id="cRes" class="chart"></div><div id="tRes" class="tabla-wrap" hidden></div><span class="fuente">Fuente: ' + s.sigla + ', ' + tablasRes + '.</span></div>');
-    html += sec('escenarios', 'Comparación de escenarios', '<div class="grid ' + (tienePrima || deficit ? 'g2' : '') + '">' +
+      '<div id="cRes" class="chart"></div><div id="tRes" class="tabla-wrap" hidden></div></div>' + anotaFuente('Reserva proyectada: ' + tablasRes));
+    html += sec('escenarios', 'Comparación de escenarios', '<div class="grid g2">' +
       '<div class="card"><h2>Superávit o déficit</h2><div id="cBal" class="chart sm"></div>' + fuente(s, r.fuente_pagina) + '</div>' +
-      (tienePrima ? '<div class="card"><h2>Aporte necesario vs. actual</h2><div id="cPri" class="chart sm"></div>' + fuente(s, r.fuente_pagina) + '</div>' : '') +
+      (tienePrima ? '<div class="card"><h2>% de aporte: necesario vs. vigente</h2><div id="cPri" class="chart sm"></div>' + fuente(s, r.fuente_pagina) + '</div>' : '') +
       (deficit ? '<div class="card"><h2>Año en que se agota la reserva</h2><div id="cAgo" class="chart sm"></div>' + fuente(s, r.fuente_pagina) + '</div>' : '') + '</div>');
-    if (extras.length) html += sec('mas', s.demografia ? 'Población y aportes' : 'Composición del aporte', '<div class="grid g2">' + extras.join('') + '</div>');
-    if (ind) html += sec('cifras', 'Otras cifras', '<div class="grid g4">' + ind + '</div>');
+    if (aporte.length) html += sec('aporte', 'Composición del aporte', '<div class="grid g2">' + aporte.join('') + '</div>');
+    if (pob.length) html += sec('poblacion', 'Afiliados y pensionistas', '<div class="grid g2">' + pob.join('') + '</div>');
+    if (ind) html += sec('cifras', 'Otras cifras', '<div class="grid auto">' + ind + '</div>');
     html += sec('detalle', 'Detalle del estudio',
       '<details class="mas"><summary>Supuestos de cada escenario</summary><div style="overflow:auto">' + tablaEsc + '</div></details>' +
       '<details class="mas"><summary>Hallazgos del estudio</summary><ul class="hallazgos">' + s.hallazgos.map(function (h) { return '<li>' + esc(h.texto) + ' <span class="fuente">p. ' + h.pagina + '</span></li>'; }).join('') + '</ul>' + (s.nota_prima ? '<p class="fuente">' + esc(s.nota_prima) + '</p>' : '') + '</details>' +
+      '<details class="mas"><summary>Fuentes de las cifras</summary><p class="sub">' + esc(s.pdf) + ' (páginas del archivo PDF)</p><ul class="hallazgos">' + FUENTES.map(function (f) { return '<li>' + esc(f) + '</li>'; }).join('') + '</ul></details>' +
       '<div class="foot">' + esc(s.pdf) + ' · ' + esc(s.financiamiento) + ' · Horizonte ' + s.horizonte + '. ' + esc(D.meta.nota) + '</div>');
     main.innerHTML = html;
 
     function pinta() {
       document.getElementById('kpiBox').innerHTML = kpis(s, sel);
-      document.getElementById('escDesc').textContent = sel.descripcion;
+      document.getElementById('escDesc').innerHTML = '<span class="ico" style="background:' + color(sel.id) + '">i</span><div><div class="t">Supuesto del escenario ' + esc(NOMBRE_ESC[sel.id].toLowerCase()) + '</div><div class="d">' + esc(sel.descripcion) + (sel.nota ? ' ' + esc(sel.nota) : '') + '</div></div>';
       main.querySelectorAll('.pill').forEach(function (p) { p.classList.toggle('on', p.dataset.e === sel.id); });
     }
     main.querySelectorAll('.pill').forEach(function (p) { p.addEventListener('click', function () { sel = s.escenarios.find(function (e) { return e.id === p.dataset.e; }); pinta(); }); });
@@ -347,7 +432,7 @@
   }
 
   function router() {
-    charts.forEach(function (c) { c.dispose(); }); charts = [];
+    charts.forEach(function (c) { c.dispose(); }); charts = []; FUENTES = [];
     var id = (location.hash || '#inicio').slice(1);
     var s = D.seguros.find(function (x) { return x.id === id; });
     tabs(s ? s.id : 'inicio');
