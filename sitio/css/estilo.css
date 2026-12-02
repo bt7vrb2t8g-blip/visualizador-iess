@@ -183,3 +183,10 @@ details.mas[open] summary{margin-bottom:10px}
 .seg-card .nm{min-height:2.7em;line-height:1.35;display:flex;align-items:flex-start}
 .seg-card .head .badge{white-space:nowrap;flex:none;margin-top:1px}
 @media (max-width:600px){.logo-box img{height:40px}.brand-txt{font-size:14px}}
+/* v7: datos de las tarjetas KPI centrados verticalmente; la pregunta queda arriba */
+.kpi{display:flex;flex-direction:column}
+.kpi .q{min-height:3em;line-height:1.5}
+.kpi .q~*:not(.pg){flex:none}
+.kpi .q+*{margin-top:auto}
+.kpi>:last-child:not(.q){margin-bottom:auto}
+.kpi .q{padding-right:0}
