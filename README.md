@@ -4,6 +4,8 @@ Sitio web estático con los resultados principales de los estudios actuariales d
 con corte al 31 de diciembre de 2024 (IVM, Salud, Riesgos del Trabajo, Seguro Social
 Campesino, Cesantía y Desempleo). Prototipo no oficial.
 
+**🔗 Ver el visualizador: https://bt7vrb2t8g-blip.github.io/visualizador-iess/**
+
 ## Cómo funciona
 
 ```
