@@ -1,0 +1,143 @@
+# ---------------------------------------------------------------------------
+# generar_datos.R
+# Lee las tablas de datos/ (CSV) y genera los datos que usa el visualizador:
+#   sitio/data/kpis.json  (datos)
+#   sitio/data/kpis.js    (los mismos datos, para abrir el sitio sin servidor)
+#
+# Hoy las tablas CSV contienen las cifras extraídas de los estudios actuariales
+# publicados (corte 31-dic-2024). Para conectar el procesamiento propio, basta con
+# reemplazar la sección "1. LECTURA" por la lectura y el cálculo desde las bases
+# de datos: mientras se entreguen las mismas tablas, el sitio no cambia.
+#
+# Uso:  Rscript R/generar_datos.R          (desde la raíz del repositorio)
+# Requiere: jsonlite
+# ---------------------------------------------------------------------------
+
+suppressPackageStartupMessages(library(jsonlite))
+
+dir_datos <- "datos"
+dir_salida <- file.path("sitio", "data")
+
+leer <- function(nombre) {
+  # "tabla" se lee como texto para no perder ceros: la tabla 10.20 no es la 10.2
+  ruta <- file.path(dir_datos, paste0(nombre, ".csv"))
+  cab <- names(read.csv(ruta, nrows = 1, check.names = FALSE))
+  clases <- if ("tabla" %in% cab) c(tabla = "character") else NA
+  read.csv(ruta, encoding = "UTF-8", stringsAsFactors = FALSE, na.strings = "", colClasses = clases)
+}
+
+# 1. LECTURA -----------------------------------------------------------------
+meta        <- leer("meta")
+hipotesis   <- leer("hipotesis")
+seguros     <- leer("seguros")
+escenarios  <- leer("escenarios")
+reservas    <- leer("reservas")
+indicadores <- leer("indicadores")
+hallazgos   <- leer("hallazgos")
+composicion <- leer("composicion_prima")
+demografia  <- leer("demografia")
+gradualidad <- leer("gradualidad")
+
+# 2. PROCESAMIENTO -----------------------------------------------------------
+# Indicadores derivados que se calculan aquí (no vienen del PDF):
+#   afiliados activos por cada pensionista (tasa de soporte)
+demografia$soporte <- round(demografia$afiliados / demografia$pensionistas, 2)
+
+# Validaciones básicas: si algo no cuadra, el script se detiene y no publica.
+stopifnot(
+  !anyDuplicated(seguros$id),
+  all(escenarios$seguro %in% seguros$id),
+  all(paste(reservas$seguro, reservas$escenario) %in% paste(escenarios$seguro, escenarios$escenario)),
+  all(!is.na(escenarios$balance_actuarial))
+)
+
+# 3. ARMADO DEL JSON ---------------------------------------------------------
+na_null <- function(x) if (length(x) == 0 || is.na(x)) NULL else x
+
+armar_escenario <- function(e) {
+  out <- list(
+    id = e$escenario,
+    nombre = e$nombre,
+    descripcion = e$descripcion,
+    balance_actuarial = e$balance_actuarial,
+    ultimo_anio_reserva_positiva = if (is.na(e$ultimo_anio_reserva_positiva)) NA else as.integer(e$ultimo_anio_reserva_positiva),
+    prima_suficiente = if (is.na(e$prima_suficiente)) NA else e$prima_suficiente,
+    fuente_pagina = as.integer(e$pagina)
+  )
+  if (!is.na(e$nota)) out$nota <- e$nota
+  r <- reservas[reservas$seguro == e$seguro & reservas$escenario == e$escenario, ]
+  if (nrow(r) > 0) {
+    r <- r[order(r$anio), ]
+    out$reservas <- list(
+      tabla = as.character(r$tabla[1]),
+      pagina = as.integer(r$pagina[1]),
+      valores = setNames(as.list(r$reserva_usd), as.character(r$anio))
+    )
+  }
+  out
+}
+
+armar_seguro <- function(s) {
+  esc <- escenarios[escenarios$seguro == s$id, ]
+  out <- list(
+    id = s$id, sigla = s$sigla, nombre = s$nombre, nombre_largo = s$nombre_largo,
+    pdf = s$pdf, horizonte = s$horizonte, financiamiento = s$financiamiento,
+    titular = s$titular, resumen = s$resumen,
+    prima_vigente = list(valor = s$prima_vigente, etiqueta = s$prima_vigente_etiqueta,
+                         pagina = as.integer(s$prima_vigente_pagina)),
+    escenarios = lapply(seq_len(nrow(esc)), function(i) armar_escenario(esc[i, ]))
+  )
+  if (!is.na(s$nota_prima)) out$nota_prima <- s$nota_prima
+
+  ind <- indicadores[indicadores$seguro == s$id, ]
+  out$indicadores <- lapply(seq_len(nrow(ind)), function(i)
+    list(etiqueta = ind$etiqueta[i], valor = ind$valor[i], formato = ind$formato[i], pagina = as.integer(ind$pagina[i])))
+
+  co <- composicion[composicion$seguro == s$id, ]
+  if (nrow(co) > 0) out$composicion_prima <- list(
+    titulo = co$titulo[1], pagina = as.integer(co$pagina[1]), unidad = co$unidad[1],
+    items = lapply(seq_len(nrow(co)), function(i) list(etiqueta = co$etiqueta[i], valor = co$valor[i])))
+
+  de <- demografia[demografia$seguro == s$id, ]
+  if (nrow(de) > 0) out$demografia <- list(
+    titulo = de$titulo[1], tabla = as.character(de$tabla[1]), pagina = as.integer(de$pagina[1]),
+    serie = lapply(seq_len(nrow(de)), function(i) {
+      fila <- list(anio = as.integer(de$anio[i]), afiliados = de$afiliados[i], pensionistas = de$pensionistas[i])
+      if (s$id == "ivm") fila$soporte <- de$soporte[i]
+      fila
+    }))
+
+  gr <- gradualidad[gradualidad$seguro == s$id, ]
+  if (nrow(gr) > 0) out$gradualidad <- list(
+    titulo = gr$titulo[1], pagina = as.integer(gr$pagina[1]),
+    serie = lapply(seq_len(nrow(gr)), function(i)
+      list(anio = as.integer(gr$anio[i]), trabajador = gr$trabajador[i], empleador = gr$empleador[i], estado = gr$estado[i])))
+
+  ha <- hallazgos[hallazgos$seguro == s$id, ]
+  out$hallazgos <- lapply(seq_len(nrow(ha)), function(i) list(texto = ha$texto[i], pagina = as.integer(ha$pagina[i])))
+  out
+}
+
+meta_l <- setNames(as.list(meta$valor), meta$clave)
+meta_l$generado <- format(Sys.Date())
+
+datos <- list(
+  meta = meta_l,
+  escenarios_orden = c("legal", "base", "optimista", "pesimista", "alternativo",
+                       "reforma_integral", "reforma_urgente", "reforma_comision"),
+  seguros = lapply(seq_len(nrow(seguros)), function(i) armar_seguro(seguros[i, ])),
+  hipotesis = list(pagina_ivm = as.integer(hipotesis$pagina[1]),
+                   items = lapply(seq_len(nrow(hipotesis)), function(i)
+                     list(etiqueta = hipotesis$etiqueta[i], valor = hipotesis$valor[i])))
+)
+
+# 4. ESCRITURA ---------------------------------------------------------------
+dir.create(dir_salida, showWarnings = FALSE, recursive = TRUE)
+json <- toJSON(datos, auto_unbox = TRUE, na = "null", null = "null", digits = NA, pretty = FALSE)
+writeLines(prettify(json, indent = 1), file.path(dir_salida, "kpis.json"), useBytes = TRUE)
+writeLines(c("// Generado por R/generar_datos.R. No editar a mano.",
+             paste0("window.IESS_DATA = ", json, ";")),
+           file.path(dir_salida, "kpis.js"), useBytes = TRUE)
+
+cat("Datos generados:", nrow(seguros), "seguros,", nrow(escenarios), "escenarios,",
+    nrow(reservas), "filas de reservas.\n")

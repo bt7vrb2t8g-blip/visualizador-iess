@@ -1,0 +1,2 @@
+# Scripts Python usados para la extracción inicial desde los PDF (pdftotext -layout).
+# Se conservan como referencia; el flujo vigente es datos/*.csv -> R/generar_datos.R.

@@ -1,0 +1,32 @@
+seguro,escenario,nombre,descripcion,balance_actuarial,ultimo_anio_reserva_positiva,prima_suficiente,pagina,nota
+ivm,optimista,Optimista,Reserva inicial = patrimonio contable (USD 10.412 millones) y el Estado paga íntegramente su 40 %.,-109377782767.84,2032,25.1,54,
+ivm,base,Base,"Reserva inicial depurada (USD 5.392 millones, sin deuda del Gobierno ni propiedad y equipo) y el Estado paga parcialmente y con rezago.",-168543902810.38,2028,32.83,54,
+ivm,pesimista,Pesimista,"Igual al base, pero el Estado no contribuye con el 40 % de las pensiones.",-250351955294.05,2025,43.51,54,
+ivm,legal,Legal,El Estado paga íntegra y oportunamente el 40 % de las pensiones y el plan de pagos de la deuda (2027–2036).,-110951978530.51,2031,25.31,54,
+ivm,reforma_integral,Reforma integral,"Medidas estructurales: ajustes paramétricos automáticos, prima tripartita, cambios de elegibilidad.",12399398235.28,,24.31,54,"Reserva positiva hasta 2064. Prima tripartita: 14,59 % trabajadores y empleadores + 9,72 % Estado (p. 57)."
+ivm,reforma_urgente,Reforma urgente,Medidas de alivio inmediato para la liquidez de corto plazo.,-29092215433.32,2038,28.63,54,
+ivm,reforma_comision,Propuesta Comisión,"Parámetros de la Comisión Interdisciplinaria para la reforma de pensiones (2023), actualizados.",-26657055254.9,2036,23.59,54,
+sal,legal,Legal,Reserva inicial = patrimonio contable (USD 11.613 millones); el Estado cumple el 100 % de su obligación.,11774415574.25,,4.71,22,Reserva positiva más allá de 2034.
+sal,base,Base,Reserva inicial = fondo administrado por el BIESS (USD 286 millones); el Estado aporta 0 %.,-8428225798.92,2024,7.56,23,
+sal,alternativo,Alternativo,"Estado aporta 10,94 % de la masa pensional y 0,72 % de la masa salarial para hijos menores de 18 años.",-320851472.7,2031,7.56,23,
+sal,pesimista,Pesimista,Reserva inicial de USD 0 y el Estado aporta 0 %.,-8714233432.31,2024,7.56,24,
+sal,reforma_integral,Reforma integral,"Prima tripartita gradual desde 5,16 % (2027) hasta 12,37 % (2034).",292235505.48,,,345,Reserva negativa entre 2025 y 2033; vuelve a ser positiva en 2034.
+rtr,legal,Legal,El Estado aporta el 40 % para el pago de pensiones.,3612096430.63,,0.19,26,
+rtr,base,Base,"El Estado aporta el 26,28 % (promedio observado 2012–2024).",3394803995.19,,0.22,26,
+rtr,pesimista,Pesimista,El Estado no contribuye para el pago de pensiones.,2978590787.95,,0.27,26,
+rtr,reforma_integral,Reforma integral,"Aporte sobre décimos, fondos de reserva y utilidades; Estado al 100 %; tasa 0,20 %.",2682046761.6,,0.15,26,
+rtr,reforma_urgente,Reforma urgente,"Estado no aporta; aporte sobre décimos; tasa 0,25 %.",2195834019.95,,0.25,26,
+ssc,optimista,Optimista,Reserva = patrimonio contable; Estado paga parcialmente sus obligaciones.,-119787806.79,2043,4.27,30,
+ssc,base,Base,"Reserva ajustada por deudas; Estado paga parcialmente (58,40 % del 0,30 % y 70,78 % del aporte fijo).",-1744781727.0,2031,26.88,30,
+ssc,pesimista,Pesimista,El Estado no aporta sus obligaciones legales.,-3066919050.47,2028,45.28,30,
+ssc,legal,Legal,"El Estado aporta completo y a tiempo el 0,30 % y su contribución fija.",-1404690996.25,2033,22.15,30,
+ssc,reforma_integral,Reforma integral,"Aumento y redistribución de la prima, reserva mínima, ampliación de afiliación, revalorización de pensiones.",873249101.98,,,33,Reserva positiva más allá de 2044.
+ssc,reforma_urgente,Reforma urgente,Más años de aporte para jubilarse y ajuste de las fuentes de ingreso.,826771454.81,,,33,Reserva positiva más allá de 2044.
+ces,legal,Legal,"Tasa pasiva referencial 6,24 % para las cuentas individuales.",5643127556.9,,,22,"Superávit financiero al 2064: USD 681,8 millones."
+ces,pesimista,Pesimista,"Tasa pasiva 6,74 %: se paga más a las cuentas de lo que rinde el fondo.",4387600982.52,,,22,"Déficit financiero al 2064: USD -1.055,9 millones."
+ces,optimista,Optimista,"Tasa pasiva 5,74 %.",6795224521.92,,,22,"Superávit financiero al 2064: USD 2.258,6 millones."
+ces,reforma_integral,Reforma integral,"Medidas de la reforma integral del IVM más las de cesantía; aporte promedio 2,31 %.",12902798896.99,,,23,
+ces,reforma_urgente,Reforma urgente,Medidas de la reforma urgente del IVM más las de cesantía.,7035097053.2,,,23,
+des,legal,Legal,"Normativa vigente: 24 aportes (6 continuos), 60 días cesante, 5 pagos de 70 % del SBU.",4232366345.71,,0.161,19,
+des,reforma_integral,Reforma integral,"Tasa 0,35 %; 30 días de espera; pagos de 70 % a 50 % del salario promedio; cubre aportes a IVM y Salud.",2008947081.8,,0.338,19,
+des,reforma_urgente,Reforma urgente,"Tasa 0,20 %; mismos requisitos; cubre aporte a IVM y Salud sobre 1 SBU.",2205371524.12,,0.183,19,
