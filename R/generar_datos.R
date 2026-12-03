@@ -37,6 +37,8 @@ hallazgos   <- leer("hallazgos")
 composicion <- leer("composicion_prima")
 demografia  <- leer("demografia")
 gradualidad <- leer("gradualidad")
+flujo       <- leer("flujo")      # ingresos y egresos proyectados (tablas de balance corriente)
+historico   <- leer("historico")  # ingresos y egresos contables 2014-2024 (capítulo 5)
 
 # 2. PROCESAMIENTO -----------------------------------------------------------
 # Indicadores derivados que se calculan aquí (no vienen del PDF):
@@ -48,7 +50,11 @@ stopifnot(
   !anyDuplicated(seguros$id),
   all(escenarios$seguro %in% seguros$id),
   all(paste(reservas$seguro, reservas$escenario) %in% paste(escenarios$seguro, escenarios$escenario)),
-  all(!is.na(escenarios$balance_actuarial))
+  all(!is.na(escenarios$balance_actuarial)),
+  all(paste(flujo$seguro, flujo$escenario) %in% paste(escenarios$seguro, escenarios$escenario)),
+  # el balance corriente publicado debe ser ingresos - egresos (tolerancia de redondeo)
+  all(abs(flujo$ingresos_usd - flujo$egresos_usd - flujo$balance_corriente_usd) < 2),
+  all(historico$seguro %in% seguros$id)
 )
 
 # 3. ARMADO DEL JSON ---------------------------------------------------------
@@ -72,6 +78,20 @@ armar_escenario <- function(e) {
       tabla = as.character(r$tabla[nrow(r)]),  # la fila inicial (reserva de 2024) puede venir del resumen ejecutivo
       pagina = as.integer(r$pagina[nrow(r)]),
       valores = setNames(as.list(r$reserva_usd), as.character(r$anio))
+    )
+  }
+  f <- flujo[flujo$seguro == e$seguro & flujo$escenario == e$escenario, ]
+  if (nrow(f) > 0) {
+    f <- f[order(f$anio), ]
+    # Indicadores de sostenibilidad derivados del flujo proyectado (se calculan aquí, no vienen del PDF)
+    neg <- f$anio[f$egresos_usd > f$ingresos_usd]
+    res0 <- r$reserva_usd[r$anio == min(f$anio) - 1]
+    out$flujo <- list(
+      tabla = as.character(f$tabla[1]), pagina = as.integer(f$pagina[1]),
+      anios = as.integer(f$anio), ingresos = f$ingresos_usd, egresos = f$egresos_usd,
+      primer_anio_egresos_mayores = if (length(neg)) as.integer(neg[1]) else NA,
+      ingresos_sobre_egresos = round(f$ingresos_usd[1] / f$egresos_usd[1] * 100, 2),
+      anios_cubre_reserva = if (length(res0) == 1 && res0 > 0) round(res0 / f$egresos_usd[1], 2) else NA
     )
   }
   out
@@ -113,6 +133,15 @@ armar_seguro <- function(s) {
     serie = lapply(seq_len(nrow(gr)), function(i)
       list(anio = as.integer(gr$anio[i]), trabajador = gr$trabajador[i], empleador = gr$empleador[i], estado = gr$estado[i])))
 
+  hi <- historico[historico$seguro == s$id, ]
+  if (nrow(hi) > 0) {
+    hi <- hi[order(hi$anio), ]
+    out$historico <- list(
+      tabla_ingresos = as.character(hi$tabla_ingresos[1]), pagina_ingresos = as.integer(hi$pagina_ingresos[1]),
+      tabla_egresos = as.character(hi$tabla_egresos[1]), pagina_egresos = as.integer(hi$pagina_egresos[1]),
+      anios = as.integer(hi$anio), ingresos = hi$ingresos_usd, egresos = hi$egresos_usd)
+  }
+
   ha <- hallazgos[hallazgos$seguro == s$id, ]
   out$hallazgos <- lapply(seq_len(nrow(ha)), function(i) list(texto = ha$texto[i], pagina = as.integer(ha$pagina[i])))
   out
@@ -140,4 +169,5 @@ writeLines(c("// Generado por R/generar_datos.R. No editar a mano.",
            file.path(dir_salida, "kpis.js"), useBytes = TRUE)
 
 cat("Datos generados:", nrow(seguros), "seguros,", nrow(escenarios), "escenarios,",
-    nrow(reservas), "filas de reservas.\n")
+    nrow(reservas), "filas de reservas,",
+    nrow(flujo), "de flujo proyectado y", nrow(historico), "de flujo histórico.\n")

@@ -10,7 +10,7 @@ rtr,Fondos administrados por el BIESS (USD),1892693533.61,usd,27
 rtr,Rendimiento neto de esos fondos,10.06,pct,27
 rtr,Porción invertida en créditos quirografarios,44.92,pct,27
 ces,Saldo de cuentas individuales dic-2024 (USD),11039612679.21,usd,22
-ces,Diferencia por conciliar (USD),2499515214.11,usd,24
+ces,Diferencia sin conciliar en cuentas individuales (USD),2499515214.11,usd,24
 ces,Cuentas con menos de USD 1.000,74.4,pct,25
 ces,Cuentas con menos de USD 80,2353049,entero,25
 des,Reserva inicial dic-2024 (USD),1881985494.99,usd,19

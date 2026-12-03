@@ -201,3 +201,8 @@ details.mas[open] summary{margin-bottom:10px}
   .toolbar{gap:6px}
   table.datos{font-size:13px}
 }
+/* v9: flujo de caja y sostenibilidad */
+#flujo .esc-sel{margin:4px 0 6px}
+table.sost td.ok{color:var(--ok);font-weight:600} table.sost td.mal{color:var(--mal);font-weight:600}
+table.sost td{vertical-align:middle}
+@media (max-width:600px){ table.sost{font-size:12.5px} table.sost th,table.sost td{padding:6px 6px} }

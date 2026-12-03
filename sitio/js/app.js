@@ -61,9 +61,11 @@
   var base = {
     textStyle: { fontFamily: FONT, color: '#1d2433' },
     grid: { left: 12, right: 24, top: 30, bottom: 28, containLabel: true },
-    tooltip: { backgroundColor: '#fff', borderColor: '#dde3ec', textStyle: { color: '#1d2433', fontSize: 12 }, extraCssText: 'box-shadow:0 4px 14px rgba(0,0,0,.12);border-radius:8px;' }
+    // confine: el recuadro se queda dentro del gráfico; en celular además se ajusta el ancho y el texto baja de línea.
+    tooltip: { confine: true, backgroundColor: '#fff', borderColor: '#dde3ec', textStyle: { color: '#1d2433', fontSize: 12 },
+      extraCssText: 'box-shadow:0 4px 14px rgba(0,0,0,.12);border-radius:8px;white-space:normal;max-width:min(320px,calc(100vw - 40px));overflow-wrap:anywhere;' }
   };
-  function axisY(fmt) { return { type: 'value', splitNumber: 4, axisLabel: { color: C.txt2, formatter: fmt, hideOverlap: true }, splitLine: { lineStyle: { color: C.grid } } }; }
+  function axisY(fmt) { return { type: 'value', splitNumber: 4, axisLabel: { color: C.txt2, formatter: function (v) { return String(fmt(v)).replace(/^-/, '−'); }, hideOverlap: true }, splitLine: { lineStyle: { color: C.grid } } }; }
   function axisCat(data) { return { type: 'category', data: data, axisLine: { lineStyle: { color: '#c3cad6' } }, axisTick: { show: false }, axisLabel: { color: C.txt2 } }; }
 
   function chartReservas(el, s, visibles) {
@@ -159,6 +161,53 @@
       series: [{ type: 'bar', barMaxWidth: 20, itemStyle: { color: C.azul, borderRadius: [0, 4, 4, 0] }, data: it.map(function (i) { return { name: i.etiqueta, value: i.valor }; }),
         label: { show: true, position: 'right', formatter: function (p) { return pct(p.value, p.value < 0.1 ? 3 : 2); }, color: '#1d2433', fontSize: 11.5 } }]
     }));
+  }
+
+  // Ingresos y egresos: histórico contable (2014-2024) unido a la proyección del escenario elegido.
+  var NOTA_FLUJO = {
+    ivm: 'Egresos históricos: pensiones y auxilio de funerales. Los ingresos proyectados incluyen aportes, aporte del Estado y excedente de gasto administrativo; los egresos, prestaciones y gasto administrativo.',
+    sal: 'Los gastos históricos son los registrados en la contabilidad del fondo; los proyectados son el costo estimado de las prestaciones de salud, por eso se ve un salto en 2025.',
+    rtr: 'Los egresos proyectados son las prestaciones: las tablas del estudio muestran además el gasto administrativo, pero no lo restan del balance corriente.',
+    ssc: 'Egresos históricos: prestaciones de jubilación y salud. Los ingresos proyectados incluyen el aporte del Estado; los egresos, todas las prestaciones (con dispensarios).',
+    ces: 'Los egresos proyectados son los pagos de prestaciones con cargo al fondo.',
+    des: 'El estudio presenta el histórico desde 2017.'
+  };
+  function escala(maxv) { return maxv >= 2e9 ? { d: 1e9, u: 'mil M', dec: 1 } : { d: 1e6, u: 'M', dec: 0 }; }
+  function chartFlujo(el, s, e) {
+    var h = s.historico, f = e.flujo;
+    var xs = (h ? h.anios : []).concat(f.anios);
+    var mx = Math.max.apply(null, f.ingresos.concat(f.egresos, h ? h.ingresos.concat(h.egresos) : []));
+    var k = escala(mx), nh = h ? h.anios.length : 0, ultH = h ? h.anios[nh - 1] : null;
+    var serie = function (hv, pv, hist) { return xs.map(function (y, i) {
+      if (i < nh) return hist ? hv[i] / k.d : (i === nh - 1 ? hv[i] / k.d : null); // el último dato histórico une las dos líneas
+      return hist ? null : pv[i - nh] / k.d; }); };
+    var ci = '#0a7a32', ce = '#c62828';
+    var linea = function (nom, col, data, punteada) { return { name: nom, type: 'line', data: data, symbol: 'circle', symbolSize: 5, showSymbol: !punteada || f.anios.length <= 12, connectNulls: false,
+      lineStyle: { width: 2.5, color: col, type: punteada ? [6, 4] : 'solid' }, itemStyle: { color: col } }; };
+    var c = charts.find(function (q) { return q.getDom() === el; }) || mk(el);
+    var series = [];
+    if (h) { series.push(linea('Ingresos', ci, serie(h.ingresos, f.ingresos, true), false)); series.push(linea('Egresos', ce, serie(h.egresos, f.egresos, true), false)); }
+    series.push(linea('Ingresos proyectados', ci, serie(h ? h.ingresos : [], f.ingresos, false), true));
+    series.push(linea('Egresos proyectados', ce, serie(h ? h.egresos : [], f.egresos, false), true));
+    if (h) series[0].markArea = { silent: true, itemStyle: { color: 'rgba(35,51,81,.05)' }, label: { show: true, position: 'insideTop', color: C.txt2, fontSize: 11, formatter: movil() ? 'Proyección' : 'Proyección (escenario ' + NOMBRE_ESC[e.id].toLowerCase() + ')' },
+      data: [[{ xAxis: String(ultH) }, { xAxis: String(xs[xs.length - 1]) }]] };
+    var fmtv = function (v) { return 'USD ' + nf(k.dec).format(v) + ' ' + k.u; };
+    c.setOption(Object.assign({}, base, {
+      grid: { left: 8, right: 16, top: 34, bottom: movil() ? 64 : 44, containLabel: true },
+      legend: { bottom: 0, icon: 'roundRect', itemWidth: 14, itemHeight: 4, textStyle: { color: C.txt2, fontSize: movil() ? 10.5 : 12 },
+        data: (h ? ['Ingresos', 'Egresos'] : []).concat(['Ingresos proyectados', 'Egresos proyectados']) },
+      tooltip: Object.assign({}, base.tooltip, { trigger: 'axis', formatter: function (ps) {
+        var y = +ps[0].axisValue, i = xs.indexOf(y), proy = i >= nh;
+        var ing = proy ? f.ingresos[i - nh] : h.ingresos[i], egr = proy ? f.egresos[i - nh] : h.egresos[i], dif = ing - egr;
+        return '<b>' + y + '</b> · ' + (proy ? 'Proyección' : 'Dato contable') + '<br>' +
+          '<span style="color:' + ci + '">●</span> Ingresos: <b>' + fmtv(ing / k.d) + '</b><br>' +
+          '<span style="color:' + ce + '">●</span> Egresos: <b>' + fmtv(egr / k.d) + '</b><br>' +
+          'Diferencia: <b style="color:' + (dif < 0 ? ce : ci) + '">' + (dif < 0 ? '−' : '+') + fmtv(Math.abs(dif) / k.d) + '</b>'; } }),
+      xAxis: Object.assign(axisCat(xs.map(String)), { boundaryGap: false, axisLabel: { color: C.txt2, interval: function (i, v) { return +v % (movil() ? 10 : 5) === 0; } } }),
+      yAxis: Object.assign(axisY(function (v) { return nf(k.dec && v % 1 ? 1 : 0).format(v) + (movil() ? '' : ' ' + k.u); }), { min: 0,
+        name: movil() ? 'USD ' + k.u : '', nameTextStyle: { color: C.txt2, fontSize: 10.5, align: 'left' } }),
+      series: series
+    }), true);
   }
 
   function chartDemo(el, demo, conSoporte) {
@@ -315,6 +364,22 @@
   }
   function sec(id, t, html) { return '<section class="sec" id="' + id + '" data-t="' + esc(t) + '"><h2 class="section-t">' + esc(t) + '</h2>' + html + '</section>'; }
 
+  function tablaSost() {
+    var filas = D.seguros.map(function (s) {
+      var r = escRef(s), f = r.flujo;
+      if (!f) return '';
+      var y = f.primer_anio_egresos_mayores, a = f.anios_cubre_reserva, q = f.ingresos_sobre_egresos, ry = r.ultimo_anio_reserva_positiva;
+      return '<tr><td><b>' + esc(s.nombre) + '</b><br><span class="fuente">Escenario ' + NOMBRE_ESC[r.id].toLowerCase() + '</span></td>' +
+        '<td class="num ' + (q < 100 ? 'mal' : 'ok') + '">' + pct(q, 1) + '</td>' +
+        '<td class="' + (y == null ? 'ok' : 'mal') + '">' + (y == null ? 'No ocurre hasta ' + f.anios[f.anios.length - 1] : 'Desde ' + y) + '</td>' +
+        '<td class="num">' + (s.id === 'ces' ? '—' : a == null ? 'Sin reserva' : nf(1).format(a) + ' años') + '</td>' +
+        '<td class="' + (ry == null ? 'ok' : 'mal') + '">' + (ry == null ? 'Hasta ' + fin(s) + '+' : 'Hasta ' + ry) + '</td></tr>';
+    }).join('');
+    return '<div class="card"><p class="sub">Escenario base (o legal si el estudio no tiene base). Calculado con las tablas de balance corriente de cada estudio; el detalle por escenario está en la pestaña de cada seguro.</p>' +
+      '<div style="overflow:auto"><table class="datos sost"><tr><th>Seguro</th><th style="text-align:right">Ingresos / egresos ' + 2025 + '</th><th>Egresos mayores que ingresos</th><th style="text-align:right">Años de egresos que cubre la reserva</th><th>Reserva alcanza</th></tr>' + filas + '</table></div>' +
+      '<p class="fuente" style="margin-top:8px">Cesantía no se compara por años de cobertura porque su reserva corresponde sobre todo a las cuentas individuales. Salud se proyecta a 10 años y el Seguro Social Campesino a 20.</p></div>';
+  }
+
   function vistaInicio() {
     var def = D.seguros.filter(function (s) { return !estado(s).ok; }), sup = D.seguros.filter(function (s) { return estado(s).ok; });
     var prim = D.seguros.map(function (s) { return { s: s, y: escRef(s).ultimo_anio_reserva_positiva }; }).filter(function (x) { return x.y != null; }).sort(function (a, b) { return a.y - b.y; })[0];
@@ -339,8 +404,9 @@
       '<div class="hero"><h1>Estudios Actuariales</h1><p>Seguros administrados por el IESS · corte al 31 de diciembre de 2024</p></div>' +
       sec('panorama', 'Panorama general', info) +
       sec('seguros', 'Estado de cada seguro',
-        '<div class="card"><h2>¿Hasta cuándo alcanzan las reservas?</h2><p class="sub">Escenario base (o legal si el estudio no tiene base). Pulse una barra o una tarjeta para ver el detalle.</p><div id="cAgotGen" class="chart sm"></div></div>' +
+        '<div class="card"><h2>¿Hasta cuándo alcanzan las reservas?</h2><p class="sub">Escenario base (o legal si el estudio no tiene base).</p><div id="cAgotGen" class="chart sm"></div></div>' +
         '<div class="grid g3" style="margin-top:16px">' + cards + '</div>') +
+      sec('sostenibilidad', 'Sostenibilidad comparada', tablaSost()) +
       sec('supuestos', 'Supuestos y glosario',
         '<div class="grid g2"><div class="card"><h2>Hipótesis de los estudios a 40 años</h2><p class="sub">Invalidez, Vejez y Muerte; Riesgos del Trabajo; Cesantía y Desempleo (2025–2064).</p><table class="datos">' + h + '</table><p class="sub" style="margin-top:10px">Salud (10 años) y Seguro Social Campesino (20 años) usan supuestos propios según su horizonte.</p>' + fuente(D.seguros[0], D.hipotesis.pagina_ivm, 'tabla 1.1') + '</div>' +
         '<div class="card glosario"><h2>Cómo leer</h2><dl><dt>Balance actuarial</dt><dd>Lo que el fondo tendrá menos lo que deberá pagar, a valor de hoy. Negativo = déficit.</dd><dt>Aporte que se necesita</dt><dd>% del salario que haría falta cobrar para cubrir todas las prestaciones (prima suficiente).</dd><dt>Escenarios</dt><dd>Cada estudio define los suyos. En general: Legal, se cumple la normativa vigente; Base, lo más probable; Pesimista, condiciones adversas. El detalle de cada uno está en la pestaña del seguro.</dd></dl></div></div>') +
@@ -380,6 +446,33 @@
     return '<div class="grid g4">' + t.join('') + '</div>';
   }
 
+  function sostenibilidad(s, e) {
+    var f = e.flujo, h = s.historico, t = [];
+    if (!f) return '<p class="sub">El estudio no publica el flujo anual de este escenario.</p>';
+    var r = f.ingresos_sobre_egresos, ok = r >= 100;
+    t.push('<div class="card kpi ' + (ok ? 'ok' : 'mal') + '"><div class="q">Ingresos frente a egresos en ' + f.anios[0] + '</div><div class="big ' + (ok ? 'ok' : 'mal') + '">' + pct(r, 1) + '</div><div class="s">' + (ok ? 'los ingresos cubren todos los egresos del año' : 'de los egresos se cubre con los ingresos del año; el faltante debe salir de la reserva') + '</div></div>');
+    var y = f.primer_anio_egresos_mayores, fy = f.anios[f.anios.length - 1];
+    t.push('<div class="card kpi ' + (y == null ? 'ok' : 'mal') + '"><div class="q">¿Desde cuándo se gasta más de lo que ingresa?</div><div class="big ' + (y == null ? 'ok' : 'mal') + '">' + (y == null ? 'No ocurre' : 'Desde ' + y) + '</div><div class="s">' + (y == null ? 'hasta ' + fy + ' los ingresos superan a los egresos cada año' : 'primer año proyectado con egresos mayores que ingresos') + '</div></div>');
+    if (s.id !== 'ces') {
+      var a = f.anios_cubre_reserva;
+      t.push('<div class="card kpi ' + (a == null ? 'mal' : a < 1 ? 'mal' : 'neu') + '"><div class="q">¿Cuántos años de egresos cubre la reserva inicial?</div><div class="big ' + (a == null || a < 1 ? 'mal' : '') + '">' + (a == null ? 'Sin reserva' : nf(1).format(a) + ' años') + '</div><div class="s">' + (a == null ? 'el escenario parte sin reserva' : 'reserva de 2024 dividida para los egresos de ' + f.anios[0]) + '</div></div>');
+    } else {
+      t.push('<div class="card kpi neu"><div class="q">Reserva inicial</div><div class="big">' + compact(e.reservas.valores[f.anios[0] - 1]) + '</div><div class="s">corresponde sobre todo a las cuentas individuales de los afiliados</div></div>');
+    }
+    if (h) {
+      var n = h.anios.length - 1, rh = h.ingresos[n] / h.egresos[n] * 100;
+      t.push('<div class="card kpi neu"><div class="q">Ingresos frente a egresos en ' + h.anios[n] + ' (contable)</div><div class="big">' + pct(rh, 1) + '</div><div class="s">según los estados financieros del fondo</div></div>');
+    }
+    return '<div class="grid g4">' + t.join('') + '</div>';
+  }
+
+  // Explica en palabras el gráfico de composición: el aporte necesario del escenario base repartido por concepto.
+  function compSub(s) {
+    var b = s.escenarios.find(function (e) { return e.id === 'base'; }), tot = b && b.prima_suficiente;
+    var que = s.id === 'sal' ? 'según el grupo de personas que recibe la atención' : 'según la prestación que paga';
+    return (tot ? 'En el escenario base se necesita un aporte de ' + pct(tot) + ' de la masa salarial. Aquí se ve cuánto de ese aporte corresponde a cada parte, ' + que + '.' : esc(s.composicion_prima.unidad));
+  }
+
   function vistaSeguro(s) {
     var r = escRef(s), sel = r;
     var deficit = s.escenarios.some(function (e) { return e.ultimo_anio_reserva_positiva != null; });
@@ -392,9 +485,9 @@
     var tablaEsc = '<table class="datos"><tr><th>Escenario</th><th>Supuesto</th><th style="text-align:right">Balance actuarial</th><th style="text-align:right">Aporte necesario</th><th>Reserva hasta</th></tr>' +
       s.escenarios.map(function (e) { return '<tr><td><span class="esc-dot" style="background:' + color(e.id) + '"></span><b>' + NOMBRE_ESC[e.id] + '</b></td><td>' + esc(sinPag(e.descripcion)) + (e.nota ? '<br><span class="fuente">' + esc(sinPag(e.nota)) + '</span>' : '') + '</td><td class="num">' + usd(e.balance_actuarial) + '</td><td class="num">' + (e.prima_suficiente != null ? pct(e.prima_suficiente, d2(e.prima_suficiente)) : '—') + '</td><td>' + agot(e, s) + '</td></tr>'; }).join('') + '</table>';
     var aporte = [], pob = [];
-    if (s.composicion_prima) aporte.push('<div class="card"><h2>' + esc(s.composicion_prima.titulo) + '</h2><p class="sub">' + s.composicion_prima.unidad + '</p><div id="cComp" class="chart sm"></div>' + fuente(s, s.composicion_prima.pagina) + '</div>');
+    if (s.composicion_prima) aporte.push('<div class="card"><h2>' + esc(s.composicion_prima.titulo) + '</h2><p class="sub">' + compSub(s) + '</p><div id="cComp" class="chart sm"></div>' + fuente(s, s.composicion_prima.pagina) + '</div>');
     if (s.gradualidad) aporte.push('<div class="card"><h2>' + esc(s.gradualidad.titulo) + '</h2><p class="sub">% de la masa salarial que aporta cada parte.</p><div id="cGra" class="chart sm"></div>' + fuente(s, s.gradualidad.pagina, 'tabla 9.41') + '</div>');
-    if (s.demografia) pob.push('<div class="card"><h2>¿Cuántos aportan y cuántos reciben pensión?</h2><p class="sub">Número de personas proyectado. Pase el mouse sobre las barras para ver las cifras.</p><div id="cDem" class="chart sm"></div>' + fuente(s, s.demografia.pagina, 'tabla ' + s.demografia.tabla) + '</div>');
+    if (s.demografia) pob.push('<div class="card"><h2>¿Cuántos aportan y cuántos reciben pensión?</h2><p class="sub">Número de personas proyectado.</p><div id="cDem" class="chart sm"></div>' + fuente(s, s.demografia.pagina, 'tabla ' + s.demografia.tabla) + '</div>');
     if (s.id === 'ivm') pob.push('<div class="card"><h2>Afiliados que aportan por cada pensionista</h2><p class="sub">Menos de 3 se considera crítico para pagar las pensiones.</p><div id="cSop" class="chart sm"></div>' + fuente(s, s.demografia.pagina, 'calculado de la tabla 9.1') + '</div>');
     var ind = (s.indicadores || []).slice(s.id === 'ivm' ? 0 : 1).map(function (i) { return '<div class="card kpi neu mini">' + pg(s, i.pagina) + '<div class="q">' + esc(i.etiqueta) + '</div><div class="big">' + (i.formato === 'usd' ? compact(i.valor) : fmtInd(i)) + '</div></div>'; }).join('');
 
@@ -407,21 +500,37 @@
     html += sec('escenarios', 'Comparación de escenarios', '<div class="grid g2">' +
       '<div class="card"><h2>Superávit o déficit</h2><div id="cBal" class="chart sm"></div>' + fuente(s, r.fuente_pagina) + '</div>' +
       (tienePrima ? '<div class="card"><h2>% de aporte: necesario vs. vigente</h2><div id="cPri" class="chart sm"></div>' + fuente(s, r.fuente_pagina) + '</div>' : '') +
-      (deficit ? '<div class="card"><h2>Año en que se agota la reserva</h2><div id="cAgo" class="chart sm"></div>' + fuente(s, r.fuente_pagina) + '</div>' : '') + '</div>');
-    if (aporte.length) html += sec('aporte', 'Composición del aporte', '<div class="grid g2">' + aporte.join('') + '</div>');
+      (deficit ? '<div class="card"><h2>¿Hasta qué año alcanza la reserva?</h2><div id="cAgo" class="chart sm"></div>' + fuente(s, r.fuente_pagina) + '</div>' : '') + '</div>');
+    var tieneFlujo = s.escenarios.some(function (e) { return e.flujo; });
+    if (tieneFlujo) {
+      var pillsF = s.escenarios.filter(function (e) { return e.flujo; }).map(function (e) { return '<button class="pill" data-e="' + e.id + '"><i style="background:' + color(e.id) + '"></i>' + NOMBRE_ESC[e.id] + '</button>'; }).join('');
+      var fh = s.historico ? s.historico.anios[0] + '–' + s.historico.anios[s.historico.anios.length - 1] : '';
+      html += sec('flujo', 'Ingresos y egresos',
+        '<div class="card">' +
+        '<div class="esc-sel" role="group" aria-label="Escenario"><span class="l">Escenario:</span>' + pillsF + '</div>' +
+        '<div id="cFlu" class="chart"></div><p class="fuente" style="margin-top:8px">' + esc(NOTA_FLUJO[s.id] || '') + (s.historico ? ' Las cifras históricas son contables y no siempre se miden igual que las proyectadas.' : '') + '</p></div>');
+      html += sec('sostenibilidad', 'Indicadores de sostenibilidad', '<div class="esc-sel" role="group" aria-label="Escenario"><span class="l">Escenario:</span>' + pillsF + '</div><p class="sub" id="sostEsc"></p><div id="sostBox"></div>');
+    }
+    if (aporte.length) html += sec('aporte', 'El aporte en detalle', '<div class="grid g2">' + aporte.join('') + '</div>');
     if (pob.length) html += sec('poblacion', 'Afiliados y pensionistas', '<div class="grid g2">' + pob.join('') + '</div>');
     if (ind) html += sec('cifras', 'Otras cifras', '<div class="grid auto">' + ind + '</div>');
     html += sec('detalle', 'Detalle del estudio',
       '<details class="mas"><summary>Supuestos de cada escenario</summary><div style="overflow:auto">' + tablaEsc + '</div></details>' +
       '<details class="mas"><summary>Hallazgos del estudio</summary><ul class="hallazgos">' + s.hallazgos.map(function (h) { return '<li>' + esc(sinPag(h.texto)) + '</li>'; }).join('') + '</ul>' + (s.nota_prima ? '<p class="fuente">' + esc(sinPag(s.nota_prima)) + '</p>' : '') + '</details>' +
-      '<details class="mas"><summary>Fuente</summary><p class="sub">' + esc(s.pdf) + '</p></details>' +
-      '<div class="foot">' + esc(s.pdf) + ' · ' + esc(s.financiamiento) + ' · Horizonte ' + s.horizonte + '. ' + esc(D.meta.nota) + '</div>');
+      '<div class="foot">' + esc(s.financiamiento) + ' · Horizonte ' + s.horizonte + '. ' + esc(D.meta.nota) + '</div>');
     main.innerHTML = html;
 
     function pinta() {
       document.getElementById('kpiBox').innerHTML = kpis(s, sel);
       document.getElementById('escDesc').innerHTML = '<span class="ico" style="background:' + color(sel.id) + '">i</span><div><div class="t">Supuesto del escenario ' + esc(NOMBRE_ESC[sel.id].toLowerCase()) + '</div><div class="d">' + esc(sel.descripcion) + (sel.nota ? ' ' + esc(sel.nota) : '') + '</div></div>';
       main.querySelectorAll('.pill').forEach(function (p) { p.classList.toggle('on', p.dataset.e === sel.id); });
+      if (tieneFlujo) {
+        var ef = sel.flujo ? sel : r.flujo ? r : s.escenarios.find(function (e) { return e.flujo; });
+        chartFlujo(document.getElementById('cFlu'), s, ef);
+        if (ef !== sel) main.querySelectorAll('#flujo .pill, #sostenibilidad .pill').forEach(function (p) { p.classList.toggle('on', p.dataset.e === ef.id); });
+        document.getElementById('sostEsc').innerHTML = (ef !== sel ? 'El escenario ' + esc(NOMBRE_ESC[sel.id].toLowerCase()) + ' no tiene flujo anual publicado; se muestra el ' + esc(NOMBRE_ESC[ef.id].toLowerCase()) + '. ' : '') + 'Calculado con las tablas de balance corriente del estudio.';
+        document.getElementById('sostBox').innerHTML = sostenibilidad(s, ef);
+      }
     }
     main.querySelectorAll('.pill').forEach(function (p) { p.addEventListener('click', function () { sel = s.escenarios.find(function (e) { return e.id === p.dataset.e; }); pinta(); }); });
     pinta();
