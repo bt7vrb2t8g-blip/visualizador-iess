@@ -69,8 +69,8 @@ armar_escenario <- function(e) {
   if (nrow(r) > 0) {
     r <- r[order(r$anio), ]
     out$reservas <- list(
-      tabla = as.character(r$tabla[1]),
-      pagina = as.integer(r$pagina[1]),
+      tabla = as.character(r$tabla[nrow(r)]),  # la fila inicial (reserva de 2024) puede venir del resumen ejecutivo
+      pagina = as.integer(r$pagina[nrow(r)]),
       valores = setNames(as.list(r$reserva_usd), as.character(r$anio))
     )
   }

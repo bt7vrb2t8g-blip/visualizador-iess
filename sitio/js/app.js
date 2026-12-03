@@ -207,6 +207,8 @@
   function pg(s, p) { return ''; }
   // Quita referencias a páginas o tablas del PDF (p. 57, pp. 3-4, t. 9.1) de los textos.
   function sinPag(t) { return String(t == null ? '' : t).replace(/\s*\((?:p|pp|pág|t)\.\s?[\d.,–\- ]+\)/gi, '').replace(/\s*\b(?:p|pp|pág)\.\s?\d+[\d–\-]*\.?\s*$/i, ''); }
+  // En el SSC la prima la aportan las familias campesinas, no se calcula sobre un salario.
+  function etqAporte(s) { return s.id === 'ssc' ? '% de aporte de las familias campesinas' : '% de aporte sobre el salario'; }
   function fin(s) { return parseInt(s.horizonte.slice(5, 9), 10); }
   function d2(v) { return v < 1 ? 3 : 2; }
   function compact(v) { var a = Math.abs(v), sg = v < 0 ? '−' : '';
@@ -320,12 +322,12 @@
     var info = '<div class="grid g3 info">' +
       '<div class="card info-box mal"><div class="num">' + def.length + '</div><div><div class="t">seguros con déficit</div><div class="s">' + nombres(def) + '</div></div></div>' +
       '<div class="card info-box ok"><div class="num">' + sup.length + '</div><div><div class="t">seguros con superávit</div><div class="s">' + nombres(sup) + '</div></div></div>' +
-      (prim ? '<div class="card info-box neu"><div class="num">' + prim.y + '</div><div><div class="t">primer fondo sin reserva</div><div class="s">' + esc(prim.s.nombre) + ', escenario ' + NOMBRE_ESC[escRef(prim.s).id].toLowerCase() + '</div></div></div>' : '') +
+      (prim ? '<div class="card info-box neu"><div class="num">' + (prim.y + 1) + '</div><div><div class="t">primer año en que un fondo se queda sin reserva</div><div class="s">' + esc(prim.s.nombre) + ', escenario ' + NOMBRE_ESC[escRef(prim.s).id].toLowerCase() + '</div></div></div>' : '') +
       '</div>';
     var cards = D.seguros.map(function (s) {
       var r = escRef(s), st = estado(s), neg = r.balance_actuarial < 0;
       var aporte = r.prima_suficiente != null
-        ? '<div class="s ap"><b>% de aporte sobre el salario</b></div>' + meter(r.prima_suficiente, s.prima_vigente.valor)
+        ? '<div class="s ap"><b>' + etqAporte(s) + '</b></div>' + meter(r.prima_suficiente, s.prima_vigente.valor)
         : '<div class="s ap">Aporte personal de ' + pct(s.prima_vigente.valor, 0) + ' del salario, que se acumula en cuentas individuales</div>';
       return '<div class="card seguro-card seg-card" data-go="' + s.id + '" role="link" tabindex="0">' +
         '<div class="head"><span class="nm">' + esc(s.nombre) + '</span><span class="badge ' + (st.ok ? 'ok' : 'mal') + '">' + (st.ok ? '✓ Superávit' : '⚠ Déficit') + '</span></div>' +
@@ -340,8 +342,8 @@
         '<div class="card"><h2>¿Hasta cuándo alcanzan las reservas?</h2><p class="sub">Escenario base (o legal si el estudio no tiene base). Pulse una barra o una tarjeta para ver el detalle.</p><div id="cAgotGen" class="chart sm"></div></div>' +
         '<div class="grid g3" style="margin-top:16px">' + cards + '</div>') +
       sec('supuestos', 'Supuestos y glosario',
-        '<div class="grid g2"><div class="card"><h2>Hipótesis 2025–2064</h2><table class="datos">' + h + '</table>' + fuente(D.seguros[0], D.hipotesis.pagina_ivm, 'tabla 1.1') + '</div>' +
-        '<div class="card glosario"><h2>Cómo leer</h2><dl><dt>Balance actuarial</dt><dd>Lo que el fondo tendrá menos lo que deberá pagar, a valor de hoy. Negativo = déficit.</dd><dt>Aporte que se necesita</dt><dd>% del salario que haría falta cobrar para cubrir todas las prestaciones (prima suficiente).</dd><dt>Escenarios</dt><dd>Legal: el Estado cumple la ley. Base: lo más probable. Pesimista: el Estado no aporta.</dd></dl></div></div>') +
+        '<div class="grid g2"><div class="card"><h2>Hipótesis de los estudios a 40 años</h2><p class="sub">Invalidez, Vejez y Muerte; Riesgos del Trabajo; Cesantía y Desempleo (2025–2064).</p><table class="datos">' + h + '</table><p class="sub" style="margin-top:10px">Salud (10 años) y Seguro Social Campesino (20 años) usan supuestos propios según su horizonte.</p>' + fuente(D.seguros[0], D.hipotesis.pagina_ivm, 'tabla 1.1') + '</div>' +
+        '<div class="card glosario"><h2>Cómo leer</h2><dl><dt>Balance actuarial</dt><dd>Lo que el fondo tendrá menos lo que deberá pagar, a valor de hoy. Negativo = déficit.</dd><dt>Aporte que se necesita</dt><dd>% del salario que haría falta cobrar para cubrir todas las prestaciones (prima suficiente).</dd><dt>Escenarios</dt><dd>Cada estudio define los suyos. En general: Legal, se cumple la normativa vigente; Base, lo más probable; Pesimista, condiciones adversas. El detalle de cada uno está en la pestaña del seguro.</dd></dl></div></div>') +
       '<div class="foot">' + esc(D.meta.nota) + '</div>';
     var rows = D.seguros.map(function (s) { var r = escRef(s); return { s: s, r: r, y: r.ultimo_anio_reserva_positiva != null ? r.ultimo_anio_reserva_positiva : fin(s), ok: r.ultimo_anio_reserva_positiva == null }; }).sort(function (a, b) { return a.y - b.y; });
     var c = mk(document.getElementById('cAgotGen'));
@@ -368,7 +370,7 @@
     t.push('<div class="card kpi ' + (sup ? 'ok' : 'mal') + '">' + pg(s, e.fuente_pagina) + '<div class="q">Resultado del fondo (' + s.horizonte.slice(0, 9) + ')</div><div class="big ' + (sup ? 'ok' : 'mal') + '">' + (sup ? 'Superávit' : 'Déficit') + '</div><div class="s">' + compact(e.balance_actuarial) + ' a valor presente</div></div>');
     if (e.prima_suficiente != null) {
       var v = s.prima_vigente.valor, x = e.prima_suficiente / v;
-      t.push('<div class="card kpi ' + (x > 1 ? 'mal' : 'ok') + '">' + pg(s, e.fuente_pagina) + '<div class="q">% de aporte sobre el salario</div><div class="big ' + (x > 1 ? 'mal' : 'ok') + '">' + (x > 1 ? nf(1).format(x) + ' veces' : 'Alcanza') + '</div><div class="s">' + (x > 1 ? 'lo que se cobra hoy' : 'lo que se cobra hoy es suficiente') + '</div>' + meter(e.prima_suficiente, v) + '</div>');
+      t.push('<div class="card kpi ' + (x > 1 ? 'mal' : 'ok') + '">' + pg(s, e.fuente_pagina) + '<div class="q">' + etqAporte(s) + '</div><div class="big ' + (x > 1 ? 'mal' : 'ok') + '">' + (x > 1 ? nf(1).format(x) + ' veces' : 'Alcanza') + '</div><div class="s">' + (x > 1 ? 'lo que se cobra hoy' : 'lo que se cobra hoy es suficiente') + '</div>' + meter(e.prima_suficiente, v) + '</div>');
     } else {
       t.push('<div class="card kpi neu">' + pg(s, s.prima_vigente.pagina) + '<div class="q">' + esc(s.prima_vigente.etiqueta) + '</div><div class="big">' + pct(s.prima_vigente.valor) + '</div><div class="s">del salario</div></div>');
     }

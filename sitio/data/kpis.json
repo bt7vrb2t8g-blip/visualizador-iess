@@ -4,7 +4,7 @@
   "fecha_corte": "2024-12-31",
   "elaborado_por": "Dirección Actuarial, de Investigación y Estadística (DAIE) del IESS",
   "nota": "Cifras extraídas de los estudios actuariales publicados con corte al 31 de diciembre de 2024. Las reservas proyectadas son valores corrientes (balance capitalizado) de las tablas de balance corriente de cada estudio; el balance actuarial está a valor presente.",
-  "generado": "2026-12-02"
+  "generado": "2026-12-03"
  },
  "escenarios_orden": [
   "legal",
@@ -739,11 +739,11 @@
    "horizonte": "2025–2034 (10 años)",
    "financiamiento": "Reparto; prima media general sobre la masa salarial",
    "titular": "Sin el aporte del Estado, el fondo de salud ya no tiene reserva.",
-   "resumen": "Solo el escenario legal (patrimonio contable y Estado al 100 %) es superavitario. Con la reserva real administrada por el BIESS y sin aporte del Estado, el fondo ya no tiene reserva positiva después de 2024.",
+   "resumen": "De los cuatro escenarios actuales, solo el legal (patrimonio contable y Estado al 100 %) es superavitario. Con la reserva real administrada por el BIESS y sin aporte del Estado, el fondo ya no tiene reserva positiva después de 2024.",
    "prima_vigente": {
     "valor": 5.16,
-    "etiqueta": "Aporte vigente (empleador, tabla 9.41)",
-    "pagina": 321
+    "etiqueta": "Aporte vigente para salud (tabla de aportación desde 2021)",
+    "pagina": 48
    },
    "escenarios": [
     {
@@ -893,7 +893,7 @@
      "pagina": 21
     },
     {
-     "etiqueta": "Deuda del Estado por salud 2006–2024 (USD)",
+     "etiqueta": "Deuda del Estado con Salud registrada 2006–2024 (USD)",
      "valor": 5641856568.28,
      "formato": "usd",
      "pagina": 320
@@ -1000,7 +1000,7 @@
      "pagina": 21
     },
     {
-     "texto": "El Estado solo ha abonado el 6,57 % de lo adeudado por atención a jubilados entre 2006 y 2024.",
+     "texto": "El Estado solo ha pagado el 6,57 % de lo que le adeuda al Seguro de Salud por prestaciones médicas (2006–2024).",
      "pagina": 320
     },
     {
@@ -1041,6 +1041,7 @@
       "tabla": "10.6",
       "pagina": 251,
       "valores": {
+       "2024": 1999225765.05,
        "2025": 2194644905.7,
        "2026": 2405799151.61,
        "2027": 2634424240.2,
@@ -1096,6 +1097,7 @@
       "tabla": "10.13",
       "pagina": 266,
       "valores": {
+       "2024": 1999225765.05,
        "2025": 2187005634.62,
        "2026": 2389592248.23,
        "2027": 2608633045.93,
@@ -1151,6 +1153,7 @@
       "tabla": "10.20",
       "pagina": 281,
       "valores": {
+       "2024": 1999225765.05,
        "2025": 2172372978.36,
        "2026": 2358548704.42,
        "2027": 2559231254,
@@ -1206,6 +1209,7 @@
       "tabla": "10.29",
       "pagina": 312,
       "valores": {
+       "2024": 1999225765.05,
        "2025": 2194644905.7,
        "2026": 2405799151.61,
        "2027": 2634455127.11,
@@ -1261,6 +1265,7 @@
       "tabla": "10.37",
       "pagina": 340,
       "valores": {
+       "2024": 1999225765.05,
        "2025": 2172372978.36,
        "2026": 2358548704.42,
        "2027": 2559231254,
@@ -2051,7 +2056,7 @@
    "nombre_largo": "Seguro de Desempleo",
    "pdf": "IESS_DES_estudio_actuarial_2024.pdf",
    "horizonte": "2025–2064 (40 años)",
-   "financiamiento": "Fondo solidario con aporte de 0,50 % de la materia gravada",
+   "financiamiento": "Fondo común de reparto con aporte patronal de 0,50 %",
    "titular": "Superávit amplio: el aporte vigente triplica lo necesario.",
    "resumen": "Superavitario en todos los escenarios: la recaudación supera holgadamente las prestaciones. El estudio propone optimizar la prima o redistribuir el excedente a otros seguros.",
    "prima_vigente": {
@@ -2063,7 +2068,7 @@
     {
      "id": "legal",
      "nombre": "Legal",
-     "descripcion": "Normativa vigente: 24 aportes (6 continuos), 60 días cesante, 5 pagos de 70 % del SBU.",
+     "descripcion": "Normativa vigente: 24 aportes (6 continuos), 60 días cesante y 5 pagos con una parte fija de 70 % del SBU.",
      "balance_actuarial": 4232366345.71,
      "ultimo_anio_reserva_positiva": null,
      "prima_suficiente": 0.161,
@@ -2072,6 +2077,7 @@
       "tabla": "10.4",
       "pagina": 165,
       "valores": {
+       "2024": 1881985494.99,
        "2025": 2096907483.25,
        "2026": 2331086750.63,
        "2027": 2585017124.16,
@@ -2127,6 +2133,7 @@
       "tabla": "11.8",
       "pagina": 185,
       "valores": {
+       "2024": 1881985494.99,
        "2025": 2032058860.2,
        "2026": 2196498392.71,
        "2027": 2372569931.17,
@@ -2182,6 +2189,7 @@
       "tabla": "11.14",
       "pagina": 198,
       "valores": {
+       "2024": 1881985494.99,
        "2025": 2096907483.25,
        "2026": 2331086750.63,
        "2027": 2585017124.16,
