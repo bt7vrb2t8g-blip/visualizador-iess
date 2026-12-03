@@ -165,11 +165,11 @@
 
   // Ingresos y egresos: histórico contable (2014-2024) unido a la proyección del escenario elegido.
   var NOTA_FLUJO = {
-    ivm: 'Egresos históricos: pensiones y auxilio de funerales. Los ingresos proyectados incluyen aportes, aporte del Estado y excedente de gasto administrativo; los egresos, prestaciones y gasto administrativo.',
-    sal: 'Los gastos históricos son los registrados en la contabilidad del fondo; los proyectados son el costo estimado de las prestaciones de salud, por eso se ve un salto en 2025.',
+    ivm: 'Egresos históricos: pensiones y auxilio de funerales. Ingresos proyectados: aportes, aporte del Estado y excedente de gasto administrativo; egresos proyectados: prestaciones y gasto administrativo. Según el estudio, la contabilidad registra completo el aporte del Estado de cada año aunque el Estado no lo pague en ese año.',
+    sal: 'Los gastos de 2014–2024 son los registrados en la contabilidad del fondo. Según el estudio, están por debajo de lo real porque la auditoría de la facturación de las unidades médicas tiene unos 5 años de retraso y ese gasto aún no se registra. Lo proyectado desde 2025 es el costo estimado de las prestaciones.',
     rtr: 'Los egresos proyectados son las prestaciones: las tablas del estudio muestran además el gasto administrativo, pero no lo restan del balance corriente.',
-    ssc: 'Egresos históricos: prestaciones de jubilación y salud. Los ingresos proyectados incluyen el aporte del Estado; los egresos, todas las prestaciones (con dispensarios).',
-    ces: 'Los egresos proyectados son los pagos de prestaciones con cargo al fondo.',
+    ssc: 'Egresos históricos: prestaciones de jubilación y salud. Los ingresos proyectados incluyen el aporte del Estado; los egresos, todas las prestaciones (con dispensarios). Según el estudio, desde 2019 el Estado no paga o paga solo en parte el 40 % de las pensiones de invalidez y vejez, aunque la contabilidad lo registra completo como ingreso.',
+    ces: 'Los egresos proyectados son los pagos de cesantía a los afiliados, que se cubren con sus cuentas individuales.',
     des: 'El estudio presenta el histórico desde 2017.'
   };
   function escala(maxv) { return maxv >= 2e9 ? { d: 1e9, u: 'mil M', dec: 1 } : { d: 1e6, u: 'M', dec: 0 }; }
@@ -508,7 +508,7 @@
       html += sec('flujo', 'Ingresos y egresos',
         '<div class="card">' +
         '<div class="esc-sel" role="group" aria-label="Escenario"><span class="l">Escenario:</span>' + pillsF + '</div>' +
-        '<div id="cFlu" class="chart"></div><p class="fuente" style="margin-top:8px">' + esc(NOTA_FLUJO[s.id] || '') + (s.historico ? ' Las cifras históricas son contables y no siempre se miden igual que las proyectadas.' : '') + '</p></div>');
+        '<div id="cFlu" class="chart"></div><p class="fuente" style="margin-top:8px">' + esc(NOTA_FLUJO[s.id] || '') + '' + '</p></div>');
       html += sec('sostenibilidad', 'Indicadores de sostenibilidad', '<div class="esc-sel" role="group" aria-label="Escenario"><span class="l">Escenario:</span>' + pillsF + '</div><p class="sub" id="sostEsc"></p><div id="sostBox"></div>');
     }
     if (aporte.length) html += sec('aporte', 'El aporte en detalle', '<div class="grid g2">' + aporte.join('') + '</div>');
