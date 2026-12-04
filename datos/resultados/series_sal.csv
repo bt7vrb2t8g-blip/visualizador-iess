@@ -1,0 +1,2091 @@
+escenario,clave,anio,columna,valor_usd
+legal,cor_gas,2024,Beneficios activos,0
+legal,cor_gas,2024,Beneficios pensionistas,0
+legal,cor_gas,2024,Beneficios dependientes,0
+legal,cor_gas,2024,Beneficios por subsidios,0
+legal,cor_gas,2024,Beneficios totales,0
+legal,cor_gas,2025,Beneficios activos,1097028566.6
+legal,cor_gas,2025,Beneficios pensionistas,800358295.79
+legal,cor_gas,2025,Beneficios dependientes,345895777.73
+legal,cor_gas,2025,Beneficios por subsidios,99731073.1
+legal,cor_gas,2025,Beneficios totales,2343013713.21
+legal,cor_gas,2026,Beneficios activos,1169807527.78
+legal,cor_gas,2026,Beneficios pensionistas,882625307.17
+legal,cor_gas,2026,Beneficios dependientes,367244865.13
+legal,cor_gas,2026,Beneficios por subsidios,104916001.46
+legal,cor_gas,2026,Beneficios totales,2524593701.54
+legal,cor_gas,2027,Beneficios activos,1244276535.93
+legal,cor_gas,2027,Beneficios pensionistas,970101258.35
+legal,cor_gas,2027,Beneficios dependientes,388414625.51
+legal,cor_gas,2027,Beneficios por subsidios,111013719.2
+legal,cor_gas,2027,Beneficios totales,2713806138.98
+legal,cor_gas,2028,Beneficios activos,1320474998.21
+legal,cor_gas,2028,Beneficios pensionistas,1063604736.99
+legal,cor_gas,2028,Beneficios dependientes,409344221.26
+legal,cor_gas,2028,Beneficios por subsidios,117205265.95
+legal,cor_gas,2028,Beneficios totales,2910629222.4
+legal,cor_gas,2029,Beneficios activos,1398950993.7
+legal,cor_gas,2029,Beneficios pensionistas,1162896490.87
+legal,cor_gas,2029,Beneficios dependientes,430112342.73
+legal,cor_gas,2029,Beneficios por subsidios,123482753.87
+legal,cor_gas,2029,Beneficios totales,3115442581.18
+legal,cor_gas,2030,Beneficios activos,1480334202
+legal,cor_gas,2030,Beneficios pensionistas,1268411399.67
+legal,cor_gas,2030,Beneficios dependientes,450685832.89
+legal,cor_gas,2030,Beneficios por subsidios,129886977.65
+legal,cor_gas,2030,Beneficios totales,3329318412.21
+legal,cor_gas,2031,Beneficios activos,1564185451.95
+legal,cor_gas,2031,Beneficios pensionistas,1380940766.66
+legal,cor_gas,2031,Beneficios dependientes,471369747.81
+legal,cor_gas,2031,Beneficios por subsidios,136400852.6
+legal,cor_gas,2031,Beneficios totales,3552896819.03
+legal,cor_gas,2032,Beneficios activos,1648631140.01
+legal,cor_gas,2032,Beneficios pensionistas,1500495458.05
+legal,cor_gas,2032,Beneficios dependientes,491806041.3
+legal,cor_gas,2032,Beneficios por subsidios,142938904.53
+legal,cor_gas,2032,Beneficios totales,3783871543.9
+legal,cor_gas,2033,Beneficios activos,1735056805.9
+legal,cor_gas,2033,Beneficios pensionistas,1627407737.14
+legal,cor_gas,2033,Beneficios dependientes,512849327.75
+legal,cor_gas,2033,Beneficios por subsidios,149555611.78
+legal,cor_gas,2033,Beneficios totales,4024869482.58
+legal,cor_gas,2034,Beneficios activos,1825310399.93
+legal,cor_gas,2034,Beneficios pensionistas,1760849543.72
+legal,cor_gas,2034,Beneficios dependientes,534100213.84
+legal,cor_gas,2034,Beneficios por subsidios,156324011.19
+legal,cor_gas,2034,Beneficios totales,4276584168.68
+legal,cor_ing,2024,Aportes afiliados,0
+legal,cor_ing,2024,Aportes afiliados para sus hijos,0
+legal,cor_ing,2024,Aportes pensionistas orfandad,0
+legal,cor_ing,2024,Aportes pensionistas viudedad,0
+legal,cor_ing,2024,Aportes jubilados invalidez,0
+legal,cor_ing,2024,Aportes jubilados discapacidad,0
+legal,cor_ing,2024,Aportes jubilados vejez,0
+legal,cor_ing,2024,Aportes asegurados,0
+legal,cor_ing,2025,Aportes afiliados,1611038351.75
+legal,cor_ing,2025,Aportes afiliados para sus hijos,0
+legal,cor_ing,2025,Aportes pensionistas orfandad,0
+legal,cor_ing,2025,Aportes pensionistas viudedad,25237794.95
+legal,cor_ing,2025,Aportes jubilados invalidez,0
+legal,cor_ing,2025,Aportes jubilados discapacidad,0
+legal,cor_ing,2025,Aportes jubilados vejez,0
+legal,cor_ing,2025,Aportes asegurados,1636276146.7
+legal,cor_ing,2026,Aportes afiliados,1693859321.5
+legal,cor_ing,2026,Aportes afiliados para sus hijos,0
+legal,cor_ing,2026,Aportes pensionistas orfandad,0
+legal,cor_ing,2026,Aportes pensionistas viudedad,26199419.1
+legal,cor_ing,2026,Aportes jubilados invalidez,0
+legal,cor_ing,2026,Aportes jubilados discapacidad,0
+legal,cor_ing,2026,Aportes jubilados vejez,0
+legal,cor_ing,2026,Aportes asegurados,1720058740.6
+legal,cor_ing,2027,Aportes afiliados,1791321589.46
+legal,cor_ing,2027,Aportes afiliados para sus hijos,0
+legal,cor_ing,2027,Aportes pensionistas orfandad,0
+legal,cor_ing,2027,Aportes pensionistas viudedad,30255414.45
+legal,cor_ing,2027,Aportes jubilados invalidez,0
+legal,cor_ing,2027,Aportes jubilados discapacidad,0
+legal,cor_ing,2027,Aportes jubilados vejez,0
+legal,cor_ing,2027,Aportes asegurados,1821577003.91
+legal,cor_ing,2028,Aportes afiliados,1888897026.59
+legal,cor_ing,2028,Aportes afiliados para sus hijos,0
+legal,cor_ing,2028,Aportes pensionistas orfandad,0
+legal,cor_ing,2028,Aportes pensionistas viudedad,34359817.52
+legal,cor_ing,2028,Aportes jubilados invalidez,0
+legal,cor_ing,2028,Aportes jubilados discapacidad,0
+legal,cor_ing,2028,Aportes jubilados vejez,0
+legal,cor_ing,2028,Aportes asegurados,1923256844.1
+legal,cor_ing,2029,Aportes afiliados,1986701338.75
+legal,cor_ing,2029,Aportes afiliados para sus hijos,0
+legal,cor_ing,2029,Aportes pensionistas orfandad,0
+legal,cor_ing,2029,Aportes pensionistas viudedad,38786801.81
+legal,cor_ing,2029,Aportes jubilados invalidez,0
+legal,cor_ing,2029,Aportes jubilados discapacidad,0
+legal,cor_ing,2029,Aportes jubilados vejez,0
+legal,cor_ing,2029,Aportes asegurados,2025488140.57
+legal,cor_ing,2030,Aportes afiliados,2085466493.72
+legal,cor_ing,2030,Aportes afiliados para sus hijos,0
+legal,cor_ing,2030,Aportes pensionistas orfandad,0
+legal,cor_ing,2030,Aportes pensionistas viudedad,43597609.56
+legal,cor_ing,2030,Aportes jubilados invalidez,0
+legal,cor_ing,2030,Aportes jubilados discapacidad,0
+legal,cor_ing,2030,Aportes jubilados vejez,0
+legal,cor_ing,2030,Aportes asegurados,2129064103.28
+legal,cor_ing,2031,Aportes afiliados,2185341349.95
+legal,cor_ing,2031,Aportes afiliados para sus hijos,0
+legal,cor_ing,2031,Aportes pensionistas orfandad,0
+legal,cor_ing,2031,Aportes pensionistas viudedad,48680720.04
+legal,cor_ing,2031,Aportes jubilados invalidez,0
+legal,cor_ing,2031,Aportes jubilados discapacidad,0
+legal,cor_ing,2031,Aportes jubilados vejez,0
+legal,cor_ing,2031,Aportes asegurados,2234022070
+legal,cor_ing,2032,Aportes afiliados,2285879585.15
+legal,cor_ing,2032,Aportes afiliados para sus hijos,0
+legal,cor_ing,2032,Aportes pensionistas orfandad,0
+legal,cor_ing,2032,Aportes pensionistas viudedad,53991318.3
+legal,cor_ing,2032,Aportes jubilados invalidez,0
+legal,cor_ing,2032,Aportes jubilados discapacidad,0
+legal,cor_ing,2032,Aportes jubilados vejez,0
+legal,cor_ing,2032,Aportes asegurados,2339870903.45
+legal,cor_ing,2033,Aportes afiliados,2387230649.84
+legal,cor_ing,2033,Aportes afiliados para sus hijos,0
+legal,cor_ing,2033,Aportes pensionistas orfandad,0
+legal,cor_ing,2033,Aportes pensionistas viudedad,59733882.6
+legal,cor_ing,2033,Aportes jubilados invalidez,0
+legal,cor_ing,2033,Aportes jubilados discapacidad,0
+legal,cor_ing,2033,Aportes jubilados vejez,0
+legal,cor_ing,2033,Aportes asegurados,2446964532.44
+legal,cor_ing,2034,Aportes afiliados,2489912688.03
+legal,cor_ing,2034,Aportes afiliados para sus hijos,0
+legal,cor_ing,2034,Aportes pensionistas orfandad,0
+legal,cor_ing,2034,Aportes pensionistas viudedad,65756243.61
+legal,cor_ing,2034,Aportes jubilados invalidez,0
+legal,cor_ing,2034,Aportes jubilados discapacidad,0
+legal,cor_ing,2034,Aportes jubilados vejez,0
+legal,cor_ing,2034,Aportes asegurados,2555668931.64
+legal,cor_total,2024,Aportes asegurados,0
+legal,cor_total,2024,Contribución estatal,0
+legal,cor_total,2024,Aportes extensión de cobertura,0
+legal,cor_total,2024,Beneficios,0
+legal,cor_total,2024,Gastos,0
+legal,cor_total,2024,Balance corriente,0
+legal,cor_total,2024,Balance capitalizado,11613209021.04
+legal,cor_total,2025,Aportes asegurados,1636276146.7
+legal,cor_total,2025,Contribución estatal,840000499.67
+legal,cor_total,2025,Aportes extensión de cobertura,572144.9
+legal,cor_total,2025,Beneficios,2343013713.21
+legal,cor_total,2025,Gastos,64441534.07
+legal,cor_total,2025,Balance corriente,69393543.99
+legal,cor_total,2025,Balance capitalizado,12408428128.85
+legal,cor_total,2026,Aportes asegurados,1720058740.6
+legal,cor_total,2026,Contribución estatal,920629658.46
+legal,cor_total,2026,Aportes extensión de cobertura,618697.5
+legal,cor_total,2026,Beneficios,2524593701.54
+legal,cor_total,2026,Gastos,67754372.86
+legal,cor_total,2026,Balance corriente,48959022.16
+legal,cor_total,2026,Balance capitalizado,13232913909.07
+legal,cor_total,2027,Aportes asegurados,1821577003.91
+legal,cor_total,2027,Contribución estatal,1007339582.03
+legal,cor_total,2027,Aportes extensión de cobertura,670396.33
+legal,cor_total,2027,Beneficios,2713806138.98
+legal,cor_total,2027,Gastos,71652863.58
+legal,cor_total,2027,Balance corriente,44127979.71
+legal,cor_total,2027,Balance capitalizado,14104099008.1
+legal,cor_total,2028,Aportes asegurados,1923256844.1
+legal,cor_total,2028,Contribución estatal,1099609160.11
+legal,cor_total,2028,Aportes extensión de cobertura,723363.4
+legal,cor_total,2028,Beneficios,2910629222.4
+legal,cor_total,2028,Gastos,75555881.06
+legal,cor_total,2028,Balance corriente,37404264.14
+legal,cor_total,2028,Balance capitalizado,15023009460.25
+legal,cor_total,2029,Aportes asegurados,2025488140.57
+legal,cor_total,2029,Contribución estatal,1196841337.68
+legal,cor_total,2029,Aportes extensión de cobertura,777618.45
+legal,cor_total,2029,Beneficios,3115442581.18
+legal,cor_total,2029,Gastos,79468053.55
+legal,cor_total,2029,Balance corriente,28196461.97
+legal,cor_total,2029,Balance capitalizado,15990144013.48
+legal,cor_total,2030,Aportes asegurados,2129064103.28
+legal,cor_total,2030,Contribución estatal,1299597645.69
+legal,cor_total,2030,Aportes extensión de cobertura,833272.71
+legal,cor_total,2030,Beneficios,3329318412.21
+legal,cor_total,2030,Gastos,83418659.75
+legal,cor_total,2030,Balance corriente,16757949.73
+legal,cor_total,2030,Balance capitalizado,17006285964.05
+legal,cor_total,2031,Aportes asegurados,2234022070
+legal,cor_total,2031,Contribución estatal,1408870576.24
+legal,cor_total,2031,Aportes extensión de cobertura,890280.12
+legal,cor_total,2031,Beneficios,3552896819.03
+legal,cor_total,2031,Gastos,87413654
+legal,cor_total,2031,Balance corriente,3472453.34
+legal,cor_total,2031,Balance capitalizado,18072651290.15
+legal,cor_total,2032,Aportes asegurados,2339870903.45
+legal,cor_total,2032,Contribución estatal,1523838400.07
+legal,cor_total,2032,Aportes extensión de cobertura,948506.06
+legal,cor_total,2032,Beneficios,3783871543.9
+legal,cor_total,2032,Gastos,91435183.41
+legal,cor_total,2032,Balance corriente,-10648917.73
+legal,cor_total,2032,Balance capitalizado,19191543078.05
+legal,cor_total,2033,Aportes asegurados,2446964532.44
+legal,cor_total,2033,Contribución estatal,1645083799.74
+legal,cor_total,2033,Aportes extensión de cobertura,1008469.79
+legal,cor_total,2033,Beneficios,4024869482.58
+legal,cor_total,2033,Gastos,95489225.99
+legal,cor_total,2033,Balance corriente,-27301906.6
+legal,cor_total,2033,Balance capitalizado,20363712613.83
+legal,cor_total,2034,Aportes asegurados,2555668931.64
+legal,cor_total,2034,Contribución estatal,1771808786.59
+legal,cor_total,2034,Aportes extensión de cobertura,1070446.9
+legal,cor_total,2034,Beneficios,4276584168.68
+legal,cor_total,2034,Gastos,99596507.52
+legal,cor_total,2034,Balance corriente,-47632511.07
+legal,cor_total,2034,Balance capitalizado,21588812141.12
+legal,din_gas,2024,Beneficios activos,0
+legal,din_gas,2024,Beneficios pensionistas,0
+legal,din_gas,2024,Beneficios dependientes,0
+legal,din_gas,2024,Beneficios por subsidios,0
+legal,din_gas,2024,Beneficios totales,0
+legal,din_gas,2025,Beneficios activos,1032497474.45
+legal,din_gas,2025,Beneficios pensionistas,753278396.03
+legal,din_gas,2025,Beneficios dependientes,325548967.28
+legal,din_gas,2025,Beneficios por subsidios,93864539.39
+legal,din_gas,2025,Beneficios totales,2205189377.14
+legal,din_gas,2026,Beneficios activos,2068728364.11
+legal,din_gas,2026,Beneficios pensionistas,1535119498.58
+legal,din_gas,2026,Beneficios dependientes,650859297.64
+legal,din_gas,2026,Beneficios por subsidios,186800513
+legal,din_gas,2026,Beneficios totales,4441507673.32
+legal,din_gas,2027,Beneficios activos,3106089791.17
+legal,din_gas,2027,Beneficios pensionistas,2343899216.51
+legal,din_gas,2027,Beneficios dependientes,974683092.89
+legal,din_gas,2027,Beneficios por subsidios,279353371.5
+legal,din_gas,2027,Beneficios totales,6704025472.06
+legal,din_gas,2028,Beneficios activos,4142220219.24
+legal,din_gas,2028,Beneficios pensionistas,3178472557.86
+legal,din_gas,2028,Beneficios dependientes,1295881149.48
+legal,din_gas,2028,Beneficios por subsidios,371320233.83
+legal,din_gas,2028,Beneficios totales,8987894160.41
+legal,din_gas,2029,Beneficios activos,5175356962.71
+legal,din_gas,2029,Beneficios pensionistas,4037281121.55
+legal,din_gas,2029,Beneficios dependientes,1613522630.2
+legal,din_gas,2029,Beneficios por subsidios,462513256.88
+legal,din_gas,2029,Beneficios totales,11288673971.34
+legal,din_gas,2030,Beneficios activos,6204287699.65
+legal,din_gas,2030,Beneficios pensionistas,4918911414.52
+legal,din_gas,2030,Beneficios dependientes,1926779262.07
+legal,din_gas,2030,Beneficios por subsidios,552793345.96
+legal,din_gas,2030,Beneficios totales,13602771722.21
+legal,din_gas,2031,Beneficios activos,7227546930.84
+legal,din_gas,2031,Beneficios pensionistas,5822295591.55
+legal,din_gas,2031,Beneficios dependientes,2235140041.89
+legal,din_gas,2031,Beneficios por subsidios,642024089.92
+legal,din_gas,2031,Beneficios totales,15927006654.21
+legal,din_gas,2032,Beneficios activos,8242607573.28
+legal,din_gas,2032,Beneficios pensionistas,6746149233.91
+legal,din_gas,2032,Beneficios dependientes,2537944559
+legal,din_gas,2032,Beneficios por subsidios,730031439.02
+legal,din_gas,2032,Beneficios totales,18256732805.2
+legal,din_gas,2033,Beneficios activos,9248040837.88
+legal,din_gas,2033,Beneficios pensionistas,7689201858.15
+legal,din_gas,2033,Beneficios dependientes,2835131240.2
+legal,din_gas,2033,Beneficios por subsidios,816696144.45
+legal,din_gas,2033,Beneficios totales,20589070080.68
+legal,din_gas,2034,Beneficios activos,10243554767.05
+legal,din_gas,2034,Beneficios pensionistas,8649559202.31
+legal,din_gas,2034,Beneficios dependientes,3126426464.55
+legal,din_gas,2034,Beneficios por subsidios,901954372.64
+legal,din_gas,2034,Beneficios totales,22921494806.56
+legal,din_ing,2024,Aportes afiliados,0
+legal,din_ing,2024,Aportes afiliados para sus hijos,0
+legal,din_ing,2024,Aportes pensionistas orfandad,0
+legal,din_ing,2024,Aportes pensionistas viudedad,0
+legal,din_ing,2024,Aportes jubilados invalidez,0
+legal,din_ing,2024,Aportes jubilados discapacidad,0
+legal,din_ing,2024,Aportes jubilados vejez,0
+legal,din_ing,2024,Aportes asegurados,0
+legal,din_ing,2025,Aportes afiliados,1516271389.88
+legal,din_ing,2025,Aportes afiliados para sus hijos,0
+legal,din_ing,2025,Aportes pensionistas orfandad,0
+legal,din_ing,2025,Aportes pensionistas viudedad,23753218.78
+legal,din_ing,2025,Aportes jubilados invalidez,0
+legal,din_ing,2025,Aportes jubilados discapacidad,0
+legal,din_ing,2025,Aportes jubilados vejez,0
+legal,din_ing,2025,Aportes asegurados,1540024608.66
+legal,din_ing,2026,Aportes afiliados,3016714249.07
+legal,din_ing,2026,Aportes afiliados para sus hijos,0
+legal,din_ing,2026,Aportes pensionistas orfandad,0
+legal,din_ing,2026,Aportes pensionistas viudedad,46961008.7
+legal,din_ing,2026,Aportes jubilados invalidez,0
+legal,din_ing,2026,Aportes jubilados discapacidad,0
+legal,din_ing,2026,Aportes jubilados vejez,0
+legal,din_ing,2026,Aportes asegurados,3063675257.77
+legal,din_ing,2027,Aportes afiliados,4510150689.22
+legal,din_ing,2027,Aportes afiliados para sus hijos,0
+legal,din_ing,2027,Aportes pensionistas orfandad,0
+legal,din_ing,2027,Aportes pensionistas viudedad,72185144.18
+legal,din_ing,2027,Aportes jubilados invalidez,0
+legal,din_ing,2027,Aportes jubilados discapacidad,0
+legal,din_ing,2027,Aportes jubilados vejez,0
+legal,din_ing,2027,Aportes asegurados,4582335833.39
+legal,din_ing,2028,Aportes afiliados,5992301950.99
+legal,din_ing,2028,Aportes afiliados para sus hijos,0
+legal,din_ing,2028,Aportes pensionistas orfandad,0
+legal,din_ing,2028,Aportes pensionistas viudedad,99146088.14
+legal,din_ing,2028,Aportes jubilados invalidez,0
+legal,din_ing,2028,Aportes jubilados discapacidad,0
+legal,din_ing,2028,Aportes jubilados vejez,0
+legal,din_ing,2028,Aportes asegurados,6091448039.13
+legal,din_ing,2029,Aportes afiliados,7459497128.38
+legal,din_ing,2029,Aportes afiliados para sus hijos,0
+legal,din_ing,2029,Aportes pensionistas orfandad,0
+legal,din_ing,2029,Aportes pensionistas viudedad,127790458.31
+legal,din_ing,2029,Aportes jubilados invalidez,0
+legal,din_ing,2029,Aportes jubilados discapacidad,0
+legal,din_ing,2029,Aportes jubilados vejez,0
+legal,din_ing,2029,Aportes asegurados,7587287586.69
+legal,din_ing,2030,Aportes afiliados,8909035059.31
+legal,din_ing,2030,Aportes afiliados para sus hijos,0
+legal,din_ing,2030,Aportes pensionistas orfandad,0
+legal,din_ing,2030,Aportes pensionistas viudedad,158093696.91
+legal,din_ing,2030,Aportes jubilados invalidez,0
+legal,din_ing,2030,Aportes jubilados discapacidad,0
+legal,din_ing,2030,Aportes jubilados vejez,0
+legal,din_ing,2030,Aportes asegurados,9067128756.22
+legal,din_ing,2031,Aportes afiliados,10338642211.61
+legal,din_ing,2031,Aportes afiliados para sus hijos,0
+legal,din_ing,2031,Aportes pensionistas orfandad,0
+legal,din_ing,2031,Aportes pensionistas viudedad,189939662.56
+legal,din_ing,2031,Aportes jubilados invalidez,0
+legal,din_ing,2031,Aportes jubilados discapacidad,0
+legal,din_ing,2031,Aportes jubilados vejez,0
+legal,din_ing,2031,Aportes asegurados,10528581874.17
+legal,din_ing,2032,Aportes afiliados,11746056122.41
+legal,din_ing,2032,Aportes afiliados para sus hijos,0
+legal,din_ing,2032,Aportes pensionistas orfandad,0
+legal,din_ing,2032,Aportes pensionistas viudedad,223182066.46
+legal,din_ing,2032,Aportes jubilados invalidez,0
+legal,din_ing,2032,Aportes jubilados discapacidad,0
+legal,din_ing,2032,Aportes jubilados vejez,0
+legal,din_ing,2032,Aportes asegurados,11969238188.87
+legal,din_ing,2033,Aportes afiliados,13129412043.36
+legal,din_ing,2033,Aportes afiliados para sus hijos,0
+legal,din_ing,2033,Aportes pensionistas orfandad,0
+legal,din_ing,2033,Aportes pensionistas viudedad,257796744.42
+legal,din_ing,2033,Aportes jubilados invalidez,0
+legal,din_ing,2033,Aportes jubilados discapacidad,0
+legal,din_ing,2033,Aportes jubilados vejez,0
+legal,din_ing,2033,Aportes asegurados,13387208787.79
+legal,din_ing,2034,Aportes afiliados,14487396287.28
+legal,din_ing,2034,Aportes afiliados para sus hijos,0
+legal,din_ing,2034,Aportes pensionistas orfandad,0
+legal,din_ing,2034,Aportes pensionistas viudedad,293659826.37
+legal,din_ing,2034,Aportes jubilados invalidez,0
+legal,din_ing,2034,Aportes jubilados discapacidad,0
+legal,din_ing,2034,Aportes jubilados vejez,0
+legal,din_ing,2034,Aportes asegurados,14781056113.64
+legal,din_total,2024,Aportes asegurados,0
+legal,din_total,2024,Contribución estatal,0
+legal,din_total,2024,Aportes extensión de cobertura,0
+legal,din_total,2024,Beneficios,0
+legal,din_total,2024,Gastos,0
+legal,din_total,2024,Reserva inicial,11613209021.04
+legal,din_total,2024,Balance actuarial,11613209021.04
+legal,din_total,2025,Aportes asegurados,1540024608.66
+legal,din_total,2025,Contribución estatal,790588705.58
+legal,din_total,2025,Aportes extensión de cobertura,538489.32
+legal,din_total,2025,Beneficios,2205189377.14
+legal,din_total,2025,Gastos,60650855.6
+legal,din_total,2025,Reserva inicial,11613209021.04
+legal,din_total,2025,Balance actuarial,11678520591.86
+legal,din_total,2026,Aportes asegurados,3063675257.77
+legal,din_total,2026,Contribución estatal,1606094562.21
+legal,din_total,2026,Aportes extensión de cobertura,1086539.7
+legal,din_total,2026,Beneficios,4441507673.32
+legal,din_total,2026,Gastos,120668569.96
+legal,din_total,2026,Reserva inicial,11613209021.04
+legal,din_total,2026,Balance actuarial,11721889137.44
+legal,din_total,2027,Aportes asegurados,4582335833.39
+legal,din_total,2027,Contribución estatal,2445920112.38
+legal,din_total,2027,Aportes extensión de cobertura,1645453.47
+legal,din_total,2027,Beneficios,6704025472.06
+legal,din_total,2027,Gastos,180406027.57
+legal,din_total,2027,Reserva inicial,11613209021.04
+legal,din_total,2027,Balance actuarial,11758678920.65
+legal,din_total,2028,Aportes asegurados,6091448039.13
+legal,din_total,2028,Contribución estatal,3308744862.05
+legal,din_total,2028,Aportes extensión de cobertura,2213051.36
+legal,din_total,2028,Beneficios,8987894160.41
+legal,din_total,2028,Gastos,239692078.04
+legal,din_total,2028,Reserva inicial,11613209021.04
+legal,din_total,2028,Balance actuarial,11788028735.13
+legal,din_total,2029,Aportes asegurados,7587287586.69
+legal,din_total,2029,Contribución estatal,4192621972.56
+legal,din_total,2029,Aportes extensión de cobertura,2787328.95
+legal,din_total,2029,Beneficios,11288673971.34
+legal,din_total,2029,Gastos,298379885.14
+legal,din_total,2029,Reserva inicial,11613209021.04
+legal,din_total,2029,Balance actuarial,11808852052.77
+legal,din_total,2030,Aportes asegurados,9067128756.22
+legal,din_total,2030,Contribución estatal,5095928780.92
+legal,din_total,2030,Aportes extensión de cobertura,3366508.91
+legal,din_total,2030,Beneficios,13602771722.21
+legal,din_total,2030,Gastos,356361402.37
+legal,din_total,2030,Reserva inicial,11613209021.04
+legal,din_total,2030,Balance actuarial,11820499942.5
+legal,din_total,2031,Aportes asegurados,10528581874.17
+legal,din_total,2031,Contribución estatal,6017584087.77
+legal,din_total,2031,Aportes extensión de cobertura,3948912.59
+legal,din_total,2031,Beneficios,15927006654.21
+legal,din_total,2031,Gastos,413545688.46
+legal,din_total,2031,Reserva inicial,11613209021.04
+legal,din_total,2031,Balance actuarial,11822771552.9
+legal,din_total,2032,Aportes asegurados,11969238188.87
+legal,din_total,2032,Contribución estatal,6955809957.58
+legal,din_total,2032,Aportes extensión de cobertura,4532906.87
+legal,din_total,2032,Beneficios,18256732805.2
+legal,din_total,2032,Gastos,469842244.9
+legal,din_total,2032,Reserva inicial,11613209021.04
+legal,din_total,2032,Balance actuarial,11816215024.27
+legal,din_total,2033,Aportes asegurados,13387208787.79
+legal,din_total,2033,Contribución estatal,7909105532.52
+legal,din_total,2033,Aportes extensión de cobertura,5117296.43
+legal,din_total,2033,Beneficios,20589070080.68
+legal,din_total,2033,Gastos,525176481.73
+legal,din_total,2033,Reserva inicial,11613209021.04
+legal,din_total,2033,Balance actuarial,11800394075.36
+legal,din_total,2034,Aportes asegurados,14781056113.64
+legal,din_total,2034,Contribución estatal,8875439985.52
+legal,din_total,2034,Aportes extensión de cobertura,5701112.09
+legal,din_total,2034,Beneficios,22921494806.56
+legal,din_total,2034,Gastos,579495851.49
+legal,din_total,2034,Reserva inicial,11613209021.04
+legal,din_total,2034,Balance actuarial,11774415574.25
+base,cor_gas,2024,Beneficios activos,0
+base,cor_gas,2024,Beneficios pensionistas,0
+base,cor_gas,2024,Beneficios dependientes,0
+base,cor_gas,2024,Beneficios por subsidios,0
+base,cor_gas,2024,Beneficios totales,0
+base,cor_gas,2025,Beneficios activos,1097028566.6
+base,cor_gas,2025,Beneficios pensionistas,800358295.79
+base,cor_gas,2025,Beneficios dependientes,345895777.73
+base,cor_gas,2025,Beneficios por subsidios,99731073.1
+base,cor_gas,2025,Beneficios totales,2343013713.21
+base,cor_gas,2026,Beneficios activos,1169807527.78
+base,cor_gas,2026,Beneficios pensionistas,882625307.17
+base,cor_gas,2026,Beneficios dependientes,367244865.13
+base,cor_gas,2026,Beneficios por subsidios,104916001.46
+base,cor_gas,2026,Beneficios totales,2524593701.54
+base,cor_gas,2027,Beneficios activos,1244276535.93
+base,cor_gas,2027,Beneficios pensionistas,970101258.35
+base,cor_gas,2027,Beneficios dependientes,388414625.51
+base,cor_gas,2027,Beneficios por subsidios,111013719.2
+base,cor_gas,2027,Beneficios totales,2713806138.98
+base,cor_gas,2028,Beneficios activos,1320474998.21
+base,cor_gas,2028,Beneficios pensionistas,1063604736.99
+base,cor_gas,2028,Beneficios dependientes,409344221.26
+base,cor_gas,2028,Beneficios por subsidios,117205265.95
+base,cor_gas,2028,Beneficios totales,2910629222.4
+base,cor_gas,2029,Beneficios activos,1398950993.7
+base,cor_gas,2029,Beneficios pensionistas,1162896490.87
+base,cor_gas,2029,Beneficios dependientes,430112342.73
+base,cor_gas,2029,Beneficios por subsidios,123482753.87
+base,cor_gas,2029,Beneficios totales,3115442581.18
+base,cor_gas,2030,Beneficios activos,1480334202
+base,cor_gas,2030,Beneficios pensionistas,1268411399.67
+base,cor_gas,2030,Beneficios dependientes,450685832.89
+base,cor_gas,2030,Beneficios por subsidios,129886977.65
+base,cor_gas,2030,Beneficios totales,3329318412.21
+base,cor_gas,2031,Beneficios activos,1564185451.95
+base,cor_gas,2031,Beneficios pensionistas,1380940766.66
+base,cor_gas,2031,Beneficios dependientes,471369747.81
+base,cor_gas,2031,Beneficios por subsidios,136400852.6
+base,cor_gas,2031,Beneficios totales,3552896819.03
+base,cor_gas,2032,Beneficios activos,1648631140.01
+base,cor_gas,2032,Beneficios pensionistas,1500495458.05
+base,cor_gas,2032,Beneficios dependientes,491806041.3
+base,cor_gas,2032,Beneficios por subsidios,142938904.53
+base,cor_gas,2032,Beneficios totales,3783871543.9
+base,cor_gas,2033,Beneficios activos,1735056805.9
+base,cor_gas,2033,Beneficios pensionistas,1627407737.14
+base,cor_gas,2033,Beneficios dependientes,512849327.75
+base,cor_gas,2033,Beneficios por subsidios,149555611.78
+base,cor_gas,2033,Beneficios totales,4024869482.58
+base,cor_gas,2034,Beneficios activos,1825310399.93
+base,cor_gas,2034,Beneficios pensionistas,1760849543.72
+base,cor_gas,2034,Beneficios dependientes,534100213.84
+base,cor_gas,2034,Beneficios por subsidios,156324011.19
+base,cor_gas,2034,Beneficios totales,4276584168.68
+base,cor_ing,2024,Aportes afiliados,0
+base,cor_ing,2024,Aportes afiliados para sus hijos,0
+base,cor_ing,2024,Aportes pensionistas orfandad,0
+base,cor_ing,2024,Aportes pensionistas viudedad,0
+base,cor_ing,2024,Aportes jubilados invalidez,0
+base,cor_ing,2024,Aportes jubilados discapacidad,0
+base,cor_ing,2024,Aportes jubilados vejez,0
+base,cor_ing,2024,Aportes asegurados,0
+base,cor_ing,2025,Aportes afiliados,1611038351.75
+base,cor_ing,2025,Aportes afiliados para sus hijos,0
+base,cor_ing,2025,Aportes pensionistas orfandad,0
+base,cor_ing,2025,Aportes pensionistas viudedad,25237794.95
+base,cor_ing,2025,Aportes jubilados invalidez,0
+base,cor_ing,2025,Aportes jubilados discapacidad,0
+base,cor_ing,2025,Aportes jubilados vejez,0
+base,cor_ing,2025,Aportes asegurados,1636276146.7
+base,cor_ing,2026,Aportes afiliados,1693859321.5
+base,cor_ing,2026,Aportes afiliados para sus hijos,0
+base,cor_ing,2026,Aportes pensionistas orfandad,0
+base,cor_ing,2026,Aportes pensionistas viudedad,26199419.1
+base,cor_ing,2026,Aportes jubilados invalidez,0
+base,cor_ing,2026,Aportes jubilados discapacidad,0
+base,cor_ing,2026,Aportes jubilados vejez,0
+base,cor_ing,2026,Aportes asegurados,1720058740.6
+base,cor_ing,2027,Aportes afiliados,1791321589.46
+base,cor_ing,2027,Aportes afiliados para sus hijos,0
+base,cor_ing,2027,Aportes pensionistas orfandad,0
+base,cor_ing,2027,Aportes pensionistas viudedad,30255414.45
+base,cor_ing,2027,Aportes jubilados invalidez,0
+base,cor_ing,2027,Aportes jubilados discapacidad,0
+base,cor_ing,2027,Aportes jubilados vejez,0
+base,cor_ing,2027,Aportes asegurados,1821577003.91
+base,cor_ing,2028,Aportes afiliados,1888897026.59
+base,cor_ing,2028,Aportes afiliados para sus hijos,0
+base,cor_ing,2028,Aportes pensionistas orfandad,0
+base,cor_ing,2028,Aportes pensionistas viudedad,34359817.52
+base,cor_ing,2028,Aportes jubilados invalidez,0
+base,cor_ing,2028,Aportes jubilados discapacidad,0
+base,cor_ing,2028,Aportes jubilados vejez,0
+base,cor_ing,2028,Aportes asegurados,1923256844.1
+base,cor_ing,2029,Aportes afiliados,1986701338.75
+base,cor_ing,2029,Aportes afiliados para sus hijos,0
+base,cor_ing,2029,Aportes pensionistas orfandad,0
+base,cor_ing,2029,Aportes pensionistas viudedad,38786801.81
+base,cor_ing,2029,Aportes jubilados invalidez,0
+base,cor_ing,2029,Aportes jubilados discapacidad,0
+base,cor_ing,2029,Aportes jubilados vejez,0
+base,cor_ing,2029,Aportes asegurados,2025488140.57
+base,cor_ing,2030,Aportes afiliados,2085466493.72
+base,cor_ing,2030,Aportes afiliados para sus hijos,0
+base,cor_ing,2030,Aportes pensionistas orfandad,0
+base,cor_ing,2030,Aportes pensionistas viudedad,43597609.56
+base,cor_ing,2030,Aportes jubilados invalidez,0
+base,cor_ing,2030,Aportes jubilados discapacidad,0
+base,cor_ing,2030,Aportes jubilados vejez,0
+base,cor_ing,2030,Aportes asegurados,2129064103.28
+base,cor_ing,2031,Aportes afiliados,2185341349.95
+base,cor_ing,2031,Aportes afiliados para sus hijos,0
+base,cor_ing,2031,Aportes pensionistas orfandad,0
+base,cor_ing,2031,Aportes pensionistas viudedad,48680720.04
+base,cor_ing,2031,Aportes jubilados invalidez,0
+base,cor_ing,2031,Aportes jubilados discapacidad,0
+base,cor_ing,2031,Aportes jubilados vejez,0
+base,cor_ing,2031,Aportes asegurados,2234022070
+base,cor_ing,2032,Aportes afiliados,2285879585.15
+base,cor_ing,2032,Aportes afiliados para sus hijos,0
+base,cor_ing,2032,Aportes pensionistas orfandad,0
+base,cor_ing,2032,Aportes pensionistas viudedad,53991318.3
+base,cor_ing,2032,Aportes jubilados invalidez,0
+base,cor_ing,2032,Aportes jubilados discapacidad,0
+base,cor_ing,2032,Aportes jubilados vejez,0
+base,cor_ing,2032,Aportes asegurados,2339870903.45
+base,cor_ing,2033,Aportes afiliados,2387230649.84
+base,cor_ing,2033,Aportes afiliados para sus hijos,0
+base,cor_ing,2033,Aportes pensionistas orfandad,0
+base,cor_ing,2033,Aportes pensionistas viudedad,59733882.6
+base,cor_ing,2033,Aportes jubilados invalidez,0
+base,cor_ing,2033,Aportes jubilados discapacidad,0
+base,cor_ing,2033,Aportes jubilados vejez,0
+base,cor_ing,2033,Aportes asegurados,2446964532.44
+base,cor_ing,2034,Aportes afiliados,2489912688.03
+base,cor_ing,2034,Aportes afiliados para sus hijos,0
+base,cor_ing,2034,Aportes pensionistas orfandad,0
+base,cor_ing,2034,Aportes pensionistas viudedad,65756243.61
+base,cor_ing,2034,Aportes jubilados invalidez,0
+base,cor_ing,2034,Aportes jubilados discapacidad,0
+base,cor_ing,2034,Aportes jubilados vejez,0
+base,cor_ing,2034,Aportes asegurados,2555668931.64
+base,cor_total,2024,Aportes asegurados,0
+base,cor_total,2024,Contribución estatal,0
+base,cor_total,2024,Aportes extensión de cobertura,0
+base,cor_total,2024,Beneficios,0
+base,cor_total,2024,Gastos,0
+base,cor_total,2024,Balance corriente,0
+base,cor_total,2024,Balance capitalizado,286007633.39
+base,cor_total,2025,Aportes asegurados,1636276146.7
+base,cor_total,2025,Contribución estatal,0
+base,cor_total,2025,Aportes extensión de cobertura,572144.9
+base,cor_total,2025,Beneficios,2343013713.21
+base,cor_total,2025,Gastos,64441534.07
+base,cor_total,2025,Balance corriente,-770606955.68
+base,cor_total,2025,Balance capitalizado,-466723845.2
+base,cor_total,2026,Aportes asegurados,1720058740.6
+base,cor_total,2026,Contribución estatal,0
+base,cor_total,2026,Aportes extensión de cobertura,618697.5
+base,cor_total,2026,Beneficios,2524593701.54
+base,cor_total,2026,Gastos,67754372.86
+base,cor_total,2026,Balance corriente,-871670636.3
+base,cor_total,2026,Balance capitalizado,-1367564721.83
+base,cor_total,2027,Aportes asegurados,1821577003.91
+base,cor_total,2027,Contribución estatal,0
+base,cor_total,2027,Aportes extensión de cobertura,670396.33
+base,cor_total,2027,Beneficios,2713806138.98
+base,cor_total,2027,Gastos,71652863.58
+base,cor_total,2027,Balance corriente,-963211602.31
+base,cor_total,2027,Balance capitalizado,-2416249119.26
+base,cor_total,2028,Aportes asegurados,1923256844.1
+base,cor_total,2028,Contribución estatal,0
+base,cor_total,2028,Aportes extensión de cobertura,723363.4
+base,cor_total,2028,Beneficios,2910629222.4
+base,cor_total,2028,Gastos,75555881.06
+base,cor_total,2028,Balance corriente,-1062204895.97
+base,cor_total,2028,Balance capitalizado,-3629469585.18
+base,cor_total,2029,Aportes asegurados,2025488140.57
+base,cor_total,2029,Contribución estatal,0
+base,cor_total,2029,Aportes extensión de cobertura,777618.45
+base,cor_total,2029,Beneficios,3115442581.18
+base,cor_total,2029,Gastos,79468053.55
+base,cor_total,2029,Balance corriente,-1168644875.71
+base,cor_total,2029,Balance capitalizado,-5024956309.96
+base,cor_total,2030,Aportes asegurados,2129064103.28
+base,cor_total,2030,Contribución estatal,0
+base,cor_total,2030,Aportes extensión de cobertura,833272.71
+base,cor_total,2030,Beneficios,3329318412.21
+base,cor_total,2030,Gastos,83418659.75
+base,cor_total,2030,Balance corriente,-1282839695.96
+base,cor_total,2030,Balance capitalizado,-6621855775.3
+base,cor_total,2031,Aportes asegurados,2234022070
+base,cor_total,2031,Contribución estatal,0
+base,cor_total,2031,Aportes extensión de cobertura,890280.12
+base,cor_total,2031,Beneficios,3552896819.03
+base,cor_total,2031,Gastos,87413654
+base,cor_total,2031,Balance corriente,-1405398122.9
+base,cor_total,2031,Balance capitalizado,-8441119884.16
+base,cor_total,2032,Aportes asegurados,2339870903.45
+base,cor_total,2032,Contribución estatal,0
+base,cor_total,2032,Aportes extensión de cobertura,948506.06
+base,cor_total,2032,Beneficios,3783871543.9
+base,cor_total,2032,Gastos,91435183.41
+base,cor_total,2032,Balance corriente,-1534487317.8
+base,cor_total,2032,Balance capitalizado,-10503177194.71
+base,cor_total,2033,Aportes asegurados,2446964532.44
+base,cor_total,2033,Contribución estatal,0
+base,cor_total,2033,Aportes extensión de cobertura,1008469.79
+base,cor_total,2033,Beneficios,4024869482.58
+base,cor_total,2033,Gastos,95489225.99
+base,cor_total,2033,Balance corriente,-1672385706.34
+base,cor_total,2033,Balance capitalizado,-12832011475.73
+base,cor_total,2034,Aportes asegurados,2555668931.64
+base,cor_total,2034,Contribución estatal,0
+base,cor_total,2034,Aportes extensión de cobertura,1070446.9
+base,cor_total,2034,Beneficios,4276584168.68
+base,cor_total,2034,Gastos,99596507.52
+base,cor_total,2034,Balance corriente,-1819441297.66
+base,cor_total,2034,Balance capitalizado,-15453453490.62
+base,din_gas,2024,Beneficios activos,0
+base,din_gas,2024,Beneficios pensionistas,0
+base,din_gas,2024,Beneficios dependientes,0
+base,din_gas,2024,Beneficios por subsidios,0
+base,din_gas,2024,Beneficios totales,0
+base,din_gas,2025,Beneficios activos,1032497474.45
+base,din_gas,2025,Beneficios pensionistas,753278396.03
+base,din_gas,2025,Beneficios dependientes,325548967.28
+base,din_gas,2025,Beneficios por subsidios,93864539.39
+base,din_gas,2025,Beneficios totales,2205189377.14
+base,din_gas,2026,Beneficios activos,2068728364.11
+base,din_gas,2026,Beneficios pensionistas,1535119498.58
+base,din_gas,2026,Beneficios dependientes,650859297.64
+base,din_gas,2026,Beneficios por subsidios,186800513
+base,din_gas,2026,Beneficios totales,4441507673.32
+base,din_gas,2027,Beneficios activos,3106089791.17
+base,din_gas,2027,Beneficios pensionistas,2343899216.51
+base,din_gas,2027,Beneficios dependientes,974683092.89
+base,din_gas,2027,Beneficios por subsidios,279353371.5
+base,din_gas,2027,Beneficios totales,6704025472.06
+base,din_gas,2028,Beneficios activos,4142220219.24
+base,din_gas,2028,Beneficios pensionistas,3178472557.86
+base,din_gas,2028,Beneficios dependientes,1295881149.48
+base,din_gas,2028,Beneficios por subsidios,371320233.83
+base,din_gas,2028,Beneficios totales,8987894160.41
+base,din_gas,2029,Beneficios activos,5175356962.71
+base,din_gas,2029,Beneficios pensionistas,4037281121.55
+base,din_gas,2029,Beneficios dependientes,1613522630.2
+base,din_gas,2029,Beneficios por subsidios,462513256.88
+base,din_gas,2029,Beneficios totales,11288673971.34
+base,din_gas,2030,Beneficios activos,6204287699.65
+base,din_gas,2030,Beneficios pensionistas,4918911414.52
+base,din_gas,2030,Beneficios dependientes,1926779262.07
+base,din_gas,2030,Beneficios por subsidios,552793345.96
+base,din_gas,2030,Beneficios totales,13602771722.21
+base,din_gas,2031,Beneficios activos,7227546930.84
+base,din_gas,2031,Beneficios pensionistas,5822295591.55
+base,din_gas,2031,Beneficios dependientes,2235140041.89
+base,din_gas,2031,Beneficios por subsidios,642024089.92
+base,din_gas,2031,Beneficios totales,15927006654.21
+base,din_gas,2032,Beneficios activos,8242607573.28
+base,din_gas,2032,Beneficios pensionistas,6746149233.91
+base,din_gas,2032,Beneficios dependientes,2537944559
+base,din_gas,2032,Beneficios por subsidios,730031439.02
+base,din_gas,2032,Beneficios totales,18256732805.2
+base,din_gas,2033,Beneficios activos,9248040837.88
+base,din_gas,2033,Beneficios pensionistas,7689201858.15
+base,din_gas,2033,Beneficios dependientes,2835131240.2
+base,din_gas,2033,Beneficios por subsidios,816696144.45
+base,din_gas,2033,Beneficios totales,20589070080.68
+base,din_gas,2034,Beneficios activos,10243554767.05
+base,din_gas,2034,Beneficios pensionistas,8649559202.31
+base,din_gas,2034,Beneficios dependientes,3126426464.55
+base,din_gas,2034,Beneficios por subsidios,901954372.64
+base,din_gas,2034,Beneficios totales,22921494806.56
+base,din_ing,2024,Aportes afiliados,0
+base,din_ing,2024,Aportes afiliados para sus hijos,0
+base,din_ing,2024,Aportes pensionistas orfandad,0
+base,din_ing,2024,Aportes pensionistas viudedad,0
+base,din_ing,2024,Aportes jubilados invalidez,0
+base,din_ing,2024,Aportes jubilados discapacidad,0
+base,din_ing,2024,Aportes jubilados vejez,0
+base,din_ing,2024,Aportes asegurados,0
+base,din_ing,2025,Aportes afiliados,1516271389.88
+base,din_ing,2025,Aportes afiliados para sus hijos,0
+base,din_ing,2025,Aportes pensionistas orfandad,0
+base,din_ing,2025,Aportes pensionistas viudedad,23753218.78
+base,din_ing,2025,Aportes jubilados invalidez,0
+base,din_ing,2025,Aportes jubilados discapacidad,0
+base,din_ing,2025,Aportes jubilados vejez,0
+base,din_ing,2025,Aportes asegurados,1540024608.66
+base,din_ing,2026,Aportes afiliados,3016714249.07
+base,din_ing,2026,Aportes afiliados para sus hijos,0
+base,din_ing,2026,Aportes pensionistas orfandad,0
+base,din_ing,2026,Aportes pensionistas viudedad,46961008.7
+base,din_ing,2026,Aportes jubilados invalidez,0
+base,din_ing,2026,Aportes jubilados discapacidad,0
+base,din_ing,2026,Aportes jubilados vejez,0
+base,din_ing,2026,Aportes asegurados,3063675257.77
+base,din_ing,2027,Aportes afiliados,4510150689.22
+base,din_ing,2027,Aportes afiliados para sus hijos,0
+base,din_ing,2027,Aportes pensionistas orfandad,0
+base,din_ing,2027,Aportes pensionistas viudedad,72185144.18
+base,din_ing,2027,Aportes jubilados invalidez,0
+base,din_ing,2027,Aportes jubilados discapacidad,0
+base,din_ing,2027,Aportes jubilados vejez,0
+base,din_ing,2027,Aportes asegurados,4582335833.39
+base,din_ing,2028,Aportes afiliados,5992301950.99
+base,din_ing,2028,Aportes afiliados para sus hijos,0
+base,din_ing,2028,Aportes pensionistas orfandad,0
+base,din_ing,2028,Aportes pensionistas viudedad,99146088.14
+base,din_ing,2028,Aportes jubilados invalidez,0
+base,din_ing,2028,Aportes jubilados discapacidad,0
+base,din_ing,2028,Aportes jubilados vejez,0
+base,din_ing,2028,Aportes asegurados,6091448039.13
+base,din_ing,2029,Aportes afiliados,7459497128.38
+base,din_ing,2029,Aportes afiliados para sus hijos,0
+base,din_ing,2029,Aportes pensionistas orfandad,0
+base,din_ing,2029,Aportes pensionistas viudedad,127790458.31
+base,din_ing,2029,Aportes jubilados invalidez,0
+base,din_ing,2029,Aportes jubilados discapacidad,0
+base,din_ing,2029,Aportes jubilados vejez,0
+base,din_ing,2029,Aportes asegurados,7587287586.69
+base,din_ing,2030,Aportes afiliados,8909035059.31
+base,din_ing,2030,Aportes afiliados para sus hijos,0
+base,din_ing,2030,Aportes pensionistas orfandad,0
+base,din_ing,2030,Aportes pensionistas viudedad,158093696.91
+base,din_ing,2030,Aportes jubilados invalidez,0
+base,din_ing,2030,Aportes jubilados discapacidad,0
+base,din_ing,2030,Aportes jubilados vejez,0
+base,din_ing,2030,Aportes asegurados,9067128756.22
+base,din_ing,2031,Aportes afiliados,10338642211.61
+base,din_ing,2031,Aportes afiliados para sus hijos,0
+base,din_ing,2031,Aportes pensionistas orfandad,0
+base,din_ing,2031,Aportes pensionistas viudedad,189939662.56
+base,din_ing,2031,Aportes jubilados invalidez,0
+base,din_ing,2031,Aportes jubilados discapacidad,0
+base,din_ing,2031,Aportes jubilados vejez,0
+base,din_ing,2031,Aportes asegurados,10528581874.17
+base,din_ing,2032,Aportes afiliados,11746056122.41
+base,din_ing,2032,Aportes afiliados para sus hijos,0
+base,din_ing,2032,Aportes pensionistas orfandad,0
+base,din_ing,2032,Aportes pensionistas viudedad,223182066.46
+base,din_ing,2032,Aportes jubilados invalidez,0
+base,din_ing,2032,Aportes jubilados discapacidad,0
+base,din_ing,2032,Aportes jubilados vejez,0
+base,din_ing,2032,Aportes asegurados,11969238188.87
+base,din_ing,2033,Aportes afiliados,13129412043.36
+base,din_ing,2033,Aportes afiliados para sus hijos,0
+base,din_ing,2033,Aportes pensionistas orfandad,0
+base,din_ing,2033,Aportes pensionistas viudedad,257796744.42
+base,din_ing,2033,Aportes jubilados invalidez,0
+base,din_ing,2033,Aportes jubilados discapacidad,0
+base,din_ing,2033,Aportes jubilados vejez,0
+base,din_ing,2033,Aportes asegurados,13387208787.79
+base,din_ing,2034,Aportes afiliados,14487396287.28
+base,din_ing,2034,Aportes afiliados para sus hijos,0
+base,din_ing,2034,Aportes pensionistas orfandad,0
+base,din_ing,2034,Aportes pensionistas viudedad,293659826.37
+base,din_ing,2034,Aportes jubilados invalidez,0
+base,din_ing,2034,Aportes jubilados discapacidad,0
+base,din_ing,2034,Aportes jubilados vejez,0
+base,din_ing,2034,Aportes asegurados,14781056113.64
+base,din_total,2024,Aportes asegurados,0
+base,din_total,2024,Contribución estatal,0
+base,din_total,2024,Aportes extensión de cobertura,0
+base,din_total,2024,Beneficios,0
+base,din_total,2024,Gastos,0
+base,din_total,2024,Reserva inicial,286007633.39
+base,din_total,2024,Balance actuarial,286007633.39
+base,din_total,2025,Aportes asegurados,1540024608.66
+base,din_total,2025,Contribución estatal,0
+base,din_total,2025,Aportes extensión de cobertura,538489.32
+base,din_total,2025,Beneficios,2205189377.14
+base,din_total,2025,Gastos,60650855.6
+base,din_total,2025,Reserva inicial,286007633.39
+base,din_total,2025,Balance actuarial,-439269501.37
+base,din_total,2026,Aportes asegurados,3063675257.77
+base,din_total,2026,Contribución estatal,0
+base,din_total,2026,Aportes extensión de cobertura,1086539.7
+base,din_total,2026,Beneficios,4441507673.32
+base,din_total,2026,Gastos,120668569.96
+base,din_total,2026,Reserva inicial,286007633.39
+base,din_total,2026,Balance actuarial,-1211406812.42
+base,din_total,2027,Aportes asegurados,4582335833.39
+base,din_total,2027,Contribución estatal,0
+base,din_total,2027,Aportes extensión de cobertura,1645453.47
+base,din_total,2027,Beneficios,6704025472.06
+base,din_total,2027,Gastos,180406027.57
+base,din_total,2027,Reserva inicial,286007633.39
+base,din_total,2027,Balance actuarial,-2014442579.38
+base,din_total,2028,Aportes asegurados,6091448039.13
+base,din_total,2028,Contribución estatal,0
+base,din_total,2028,Aportes extensión de cobertura,2213051.36
+base,din_total,2028,Beneficios,8987894160.41
+base,din_total,2028,Gastos,239692078.04
+base,din_total,2028,Reserva inicial,286007633.39
+base,din_total,2028,Balance actuarial,-2847917514.57
+base,din_total,2029,Aportes asegurados,7587287586.69
+base,din_total,2029,Contribución estatal,0
+base,din_total,2029,Aportes extensión de cobertura,2787328.95
+base,din_total,2029,Beneficios,11288673971.34
+base,din_total,2029,Gastos,298379885.14
+base,din_total,2029,Reserva inicial,286007633.39
+base,din_total,2029,Balance actuarial,-3710971307.45
+base,din_total,2030,Aportes asegurados,9067128756.22
+base,din_total,2030,Contribución estatal,0
+base,din_total,2030,Aportes extensión de cobertura,3366508.91
+base,din_total,2030,Beneficios,13602771722.21
+base,din_total,2030,Gastos,356361402.37
+base,din_total,2030,Reserva inicial,286007633.39
+base,din_total,2030,Balance actuarial,-4602630226.06
+base,din_total,2031,Aportes asegurados,10528581874.17
+base,din_total,2031,Contribución estatal,0
+base,din_total,2031,Aportes extensión de cobertura,3948912.59
+base,din_total,2031,Beneficios,15927006654.21
+base,din_total,2031,Gastos,413545688.46
+base,din_total,2031,Reserva inicial,286007633.39
+base,din_total,2031,Balance actuarial,-5522013922.52
+base,din_total,2032,Aportes asegurados,11969238188.87
+base,din_total,2032,Contribución estatal,0
+base,din_total,2032,Aportes extensión de cobertura,4532906.87
+base,din_total,2032,Beneficios,18256732805.2
+base,din_total,2032,Gastos,469842244.9
+base,din_total,2032,Reserva inicial,286007633.39
+base,din_total,2032,Balance actuarial,-6466796320.96
+base,din_total,2033,Aportes asegurados,13387208787.79
+base,din_total,2033,Contribución estatal,0
+base,din_total,2033,Aportes extensión de cobertura,5117296.43
+base,din_total,2033,Beneficios,20589070080.68
+base,din_total,2033,Gastos,525176481.73
+base,din_total,2033,Reserva inicial,286007633.39
+base,din_total,2033,Balance actuarial,-7435912844.81
+base,din_total,2034,Aportes asegurados,14781056113.64
+base,din_total,2034,Contribución estatal,0
+base,din_total,2034,Aportes extensión de cobertura,5701112.09
+base,din_total,2034,Beneficios,22921494806.56
+base,din_total,2034,Gastos,579495851.49
+base,din_total,2034,Reserva inicial,286007633.39
+base,din_total,2034,Balance actuarial,-8428225798.92
+alternativo,cor_gas,2024,Beneficios activos,0
+alternativo,cor_gas,2024,Beneficios pensionistas,0
+alternativo,cor_gas,2024,Beneficios dependientes,0
+alternativo,cor_gas,2024,Beneficios por subsidios,0
+alternativo,cor_gas,2024,Beneficios totales,0
+alternativo,cor_gas,2025,Beneficios activos,1097028566.6
+alternativo,cor_gas,2025,Beneficios pensionistas,800358295.79
+alternativo,cor_gas,2025,Beneficios dependientes,345895777.73
+alternativo,cor_gas,2025,Beneficios por subsidios,99731073.1
+alternativo,cor_gas,2025,Beneficios totales,2343013713.21
+alternativo,cor_gas,2026,Beneficios activos,1169807527.78
+alternativo,cor_gas,2026,Beneficios pensionistas,882625307.17
+alternativo,cor_gas,2026,Beneficios dependientes,367244865.13
+alternativo,cor_gas,2026,Beneficios por subsidios,104916001.46
+alternativo,cor_gas,2026,Beneficios totales,2524593701.54
+alternativo,cor_gas,2027,Beneficios activos,1244276535.93
+alternativo,cor_gas,2027,Beneficios pensionistas,970101258.35
+alternativo,cor_gas,2027,Beneficios dependientes,388414625.51
+alternativo,cor_gas,2027,Beneficios por subsidios,111013719.2
+alternativo,cor_gas,2027,Beneficios totales,2713806138.98
+alternativo,cor_gas,2028,Beneficios activos,1320474998.21
+alternativo,cor_gas,2028,Beneficios pensionistas,1063604736.99
+alternativo,cor_gas,2028,Beneficios dependientes,409344221.26
+alternativo,cor_gas,2028,Beneficios por subsidios,117205265.95
+alternativo,cor_gas,2028,Beneficios totales,2910629222.4
+alternativo,cor_gas,2029,Beneficios activos,1398950993.7
+alternativo,cor_gas,2029,Beneficios pensionistas,1162896490.87
+alternativo,cor_gas,2029,Beneficios dependientes,430112342.73
+alternativo,cor_gas,2029,Beneficios por subsidios,123482753.87
+alternativo,cor_gas,2029,Beneficios totales,3115442581.18
+alternativo,cor_gas,2030,Beneficios activos,1480334202
+alternativo,cor_gas,2030,Beneficios pensionistas,1268411399.67
+alternativo,cor_gas,2030,Beneficios dependientes,450685832.89
+alternativo,cor_gas,2030,Beneficios por subsidios,129886977.65
+alternativo,cor_gas,2030,Beneficios totales,3329318412.21
+alternativo,cor_gas,2031,Beneficios activos,1564185451.95
+alternativo,cor_gas,2031,Beneficios pensionistas,1380940766.66
+alternativo,cor_gas,2031,Beneficios dependientes,471369747.81
+alternativo,cor_gas,2031,Beneficios por subsidios,136400852.6
+alternativo,cor_gas,2031,Beneficios totales,3552896819.03
+alternativo,cor_gas,2032,Beneficios activos,1648631140.01
+alternativo,cor_gas,2032,Beneficios pensionistas,1500495458.05
+alternativo,cor_gas,2032,Beneficios dependientes,491806041.3
+alternativo,cor_gas,2032,Beneficios por subsidios,142938904.53
+alternativo,cor_gas,2032,Beneficios totales,3783871543.9
+alternativo,cor_gas,2033,Beneficios activos,1735056805.9
+alternativo,cor_gas,2033,Beneficios pensionistas,1627407737.14
+alternativo,cor_gas,2033,Beneficios dependientes,512849327.75
+alternativo,cor_gas,2033,Beneficios por subsidios,149555611.78
+alternativo,cor_gas,2033,Beneficios totales,4024869482.58
+alternativo,cor_gas,2034,Beneficios activos,1825310399.93
+alternativo,cor_gas,2034,Beneficios pensionistas,1760849543.72
+alternativo,cor_gas,2034,Beneficios dependientes,534100213.84
+alternativo,cor_gas,2034,Beneficios por subsidios,156324011.19
+alternativo,cor_gas,2034,Beneficios totales,4276584168.68
+alternativo,cor_ing,2024,Aportes afiliados,0
+alternativo,cor_ing,2024,Aportes afiliados para sus hijos,0
+alternativo,cor_ing,2024,Aportes pensionistas orfandad,0
+alternativo,cor_ing,2024,Aportes pensionistas viudedad,0
+alternativo,cor_ing,2024,Aportes jubilados invalidez,0
+alternativo,cor_ing,2024,Aportes jubilados discapacidad,0
+alternativo,cor_ing,2024,Aportes jubilados vejez,0
+alternativo,cor_ing,2024,Aportes asegurados,0
+alternativo,cor_ing,2025,Aportes afiliados,1611038351.75
+alternativo,cor_ing,2025,Aportes afiliados para sus hijos,224796049.08
+alternativo,cor_ing,2025,Aportes pensionistas orfandad,0
+alternativo,cor_ing,2025,Aportes pensionistas viudedad,25237794.95
+alternativo,cor_ing,2025,Aportes jubilados invalidez,19052281.47
+alternativo,cor_ing,2025,Aportes jubilados discapacidad,16755125.12
+alternativo,cor_ing,2025,Aportes jubilados vejez,532316626.72
+alternativo,cor_ing,2025,Aportes asegurados,2429196229.09
+alternativo,cor_ing,2026,Aportes afiliados,1693859321.5
+alternativo,cor_ing,2026,Aportes afiliados para sus hijos,236352463.47
+alternativo,cor_ing,2026,Aportes pensionistas orfandad,0
+alternativo,cor_ing,2026,Aportes pensionistas viudedad,26199419.1
+alternativo,cor_ing,2026,Aportes jubilados invalidez,19758262.43
+alternativo,cor_ing,2026,Aportes jubilados discapacidad,19713731.85
+alternativo,cor_ing,2026,Aportes jubilados vejez,583962549.72
+alternativo,cor_ing,2026,Aportes asegurados,2579845748.07
+alternativo,cor_ing,2027,Aportes afiliados,1791321589.46
+alternativo,cor_ing,2027,Aportes afiliados para sus hijos,249951849.69
+alternativo,cor_ing,2027,Aportes pensionistas orfandad,0
+alternativo,cor_ing,2027,Aportes pensionistas viudedad,30255414.45
+alternativo,cor_ing,2027,Aportes jubilados invalidez,20592704.82
+alternativo,cor_ing,2027,Aportes jubilados discapacidad,22941815.62
+alternativo,cor_ing,2027,Aportes jubilados vejez,640801180.78
+alternativo,cor_ing,2027,Aportes asegurados,2755864554.83
+alternativo,cor_ing,2028,Aportes afiliados,1888897026.59
+alternativo,cor_ing,2028,Aportes afiliados para sus hijos,263567026.97
+alternativo,cor_ing,2028,Aportes pensionistas orfandad,0
+alternativo,cor_ing,2028,Aportes pensionistas viudedad,34359817.52
+alternativo,cor_ing,2028,Aportes jubilados invalidez,21482502.43
+alternativo,cor_ing,2028,Aportes jubilados discapacidad,26398726.08
+alternativo,cor_ing,2028,Aportes jubilados vejez,701645914.59
+alternativo,cor_ing,2028,Aportes asegurados,2936351014.17
+alternativo,cor_ing,2029,Aportes afiliados,1986701338.75
+alternativo,cor_ing,2029,Aportes afiliados para sus hijos,277214140.29
+alternativo,cor_ing,2029,Aportes pensionistas orfandad,0
+alternativo,cor_ing,2029,Aportes pensionistas viudedad,38786801.81
+alternativo,cor_ing,2029,Aportes jubilados invalidez,22421838
+alternativo,cor_ing,2029,Aportes jubilados discapacidad,30099272.45
+alternativo,cor_ing,2029,Aportes jubilados vejez,766215810.14
+alternativo,cor_ing,2029,Aportes asegurados,3121439201.44
+alternativo,cor_ing,2030,Aportes afiliados,2085466493.72
+alternativo,cor_ing,2030,Aportes afiliados para sus hijos,290995324.71
+alternativo,cor_ing,2030,Aportes pensionistas orfandad,0
+alternativo,cor_ing,2030,Aportes pensionistas viudedad,43597609.56
+alternativo,cor_ing,2030,Aportes jubilados invalidez,23410739.33
+alternativo,cor_ing,2030,Aportes jubilados discapacidad,34085309.57
+alternativo,cor_ing,2030,Aportes jubilados vejez,834532530.5
+alternativo,cor_ing,2030,Aportes asegurados,3312088007.39
+alternativo,cor_ing,2031,Aportes afiliados,2185341349.95
+alternativo,cor_ing,2031,Aportes afiliados para sus hijos,304931351.16
+alternativo,cor_ing,2031,Aportes pensionistas orfandad,0
+alternativo,cor_ing,2031,Aportes pensionistas viudedad,48680720.04
+alternativo,cor_ing,2031,Aportes jubilados invalidez,24449725.87
+alternativo,cor_ing,2031,Aportes jubilados discapacidad,38400111.85
+alternativo,cor_ing,2031,Aportes jubilados vejez,907013160.01
+alternativo,cor_ing,2031,Aportes asegurados,3508816418.88
+alternativo,cor_ing,2032,Aportes afiliados,2285879585.15
+alternativo,cor_ing,2032,Aportes afiliados para sus hijos,318959942.11
+alternativo,cor_ing,2032,Aportes pensionistas orfandad,0
+alternativo,cor_ing,2032,Aportes pensionistas viudedad,53991318.3
+alternativo,cor_ing,2032,Aportes jubilados invalidez,25536496.4
+alternativo,cor_ing,2032,Aportes jubilados discapacidad,43105372.68
+alternativo,cor_ing,2032,Aportes jubilados vejez,984005791.45
+alternativo,cor_ing,2032,Aportes asegurados,3711478506.1
+alternativo,cor_ing,2033,Aportes afiliados,2387230649.84
+alternativo,cor_ing,2033,Aportes afiliados para sus hijos,333101951.14
+alternativo,cor_ing,2033,Aportes pensionistas orfandad,0
+alternativo,cor_ing,2033,Aportes pensionistas viudedad,59733882.6
+alternativo,cor_ing,2033,Aportes jubilados invalidez,26674193.39
+alternativo,cor_ing,2033,Aportes jubilados discapacidad,48263488.96
+alternativo,cor_ing,2033,Aportes jubilados vejez,1065372906.09
+alternativo,cor_ing,2033,Aportes asegurados,3920377072.02
+alternativo,cor_ing,2034,Aportes afiliados,2489912688.03
+alternativo,cor_ing,2034,Aportes afiliados para sus hijos,347429677.4
+alternativo,cor_ing,2034,Aportes pensionistas orfandad,0
+alternativo,cor_ing,2034,Aportes pensionistas viudedad,65756243.61
+alternativo,cor_ing,2034,Aportes jubilados invalidez,27852676.5
+alternativo,cor_ing,2034,Aportes jubilados discapacidad,53943170.26
+alternativo,cor_ing,2034,Aportes jubilados vejez,1150764736.16
+alternativo,cor_ing,2034,Aportes asegurados,4135659191.96
+alternativo,cor_total,2024,Aportes asegurados,0
+alternativo,cor_total,2024,Contribución estatal,0
+alternativo,cor_total,2024,Aportes extensión de cobertura,0
+alternativo,cor_total,2024,Beneficios,0
+alternativo,cor_total,2024,Gastos,0
+alternativo,cor_total,2024,Balance corriente,0
+alternativo,cor_total,2024,Balance capitalizado,286007633.39
+alternativo,cor_total,2025,Aportes asegurados,2429196229.09
+alternativo,cor_total,2025,Contribución estatal,0
+alternativo,cor_total,2025,Aportes extensión de cobertura,572144.9
+alternativo,cor_total,2025,Beneficios,2343013713.21
+alternativo,cor_total,2025,Gastos,64441534.07
+alternativo,cor_total,2025,Balance corriente,22313126.71
+alternativo,cor_total,2025,Balance capitalizado,326196237.19
+alternativo,cor_total,2026,Aportes asegurados,2579845748.07
+alternativo,cor_total,2026,Contribución estatal,0
+alternativo,cor_total,2026,Aportes extensión de cobertura,618697.5
+alternativo,cor_total,2026,Beneficios,2524593701.54
+alternativo,cor_total,2026,Gastos,67754372.86
+alternativo,cor_total,2026,Balance corriente,-11883628.83
+alternativo,cor_total,2026,Balance capitalizado,334699873.18
+alternativo,cor_total,2027,Aportes asegurados,2755864554.83
+alternativo,cor_total,2027,Contribución estatal,0
+alternativo,cor_total,2027,Aportes extensión de cobertura,670396.33
+alternativo,cor_total,2027,Beneficios,2713806138.98
+alternativo,cor_total,2027,Gastos,71652863.58
+alternativo,cor_total,2027,Balance corriente,-28924051.4
+alternativo,cor_total,2027,Balance capitalizado,326694563.85
+alternativo,cor_total,2028,Aportes asegurados,2936351014.17
+alternativo,cor_total,2028,Contribución estatal,0
+alternativo,cor_total,2028,Aportes extensión de cobertura,723363.4
+alternativo,cor_total,2028,Beneficios,2910629222.4
+alternativo,cor_total,2028,Gastos,75555881.06
+alternativo,cor_total,2028,Balance corriente,-49110725.9
+alternativo,cor_total,2028,Balance capitalizado,298002248.19
+alternativo,cor_total,2029,Aportes asegurados,3121439201.44
+alternativo,cor_total,2029,Contribución estatal,0
+alternativo,cor_total,2029,Aportes extensión de cobertura,777618.45
+alternativo,cor_total,2029,Beneficios,3115442581.18
+alternativo,cor_total,2029,Gastos,79468053.55
+alternativo,cor_total,2029,Balance corriente,-72693814.83
+alternativo,cor_total,2029,Balance capitalizado,243933573.87
+alternativo,cor_total,2030,Aportes asegurados,3312088007.39
+alternativo,cor_total,2030,Contribución estatal,0
+alternativo,cor_total,2030,Aportes extensión de cobertura,833272.71
+alternativo,cor_total,2030,Beneficios,3329318412.21
+alternativo,cor_total,2030,Gastos,83418659.75
+alternativo,cor_total,2030,Balance corriente,-99815791.85
+alternativo,cor_total,2030,Balance capitalizado,159363630.39
+alternativo,cor_total,2031,Aportes asegurados,3508816418.88
+alternativo,cor_total,2031,Contribución estatal,0
+alternativo,cor_total,2031,Aportes extensión de cobertura,890280.12
+alternativo,cor_total,2031,Beneficios,3552896819.03
+alternativo,cor_total,2031,Gastos,87413654
+alternativo,cor_total,2031,Balance corriente,-130603774.02
+alternativo,cor_total,2031,Balance capitalizado,38720083.26
+alternativo,cor_total,2032,Aportes asegurados,3711478506.1
+alternativo,cor_total,2032,Contribución estatal,0
+alternativo,cor_total,2032,Aportes extensión de cobertura,948506.06
+alternativo,cor_total,2032,Beneficios,3783871543.9
+alternativo,cor_total,2032,Gastos,91435183.41
+alternativo,cor_total,2032,Balance corriente,-162879715.15
+alternativo,cor_total,2032,Balance capitalizado,-121739626.68
+alternativo,cor_total,2033,Aportes asegurados,3920377072.02
+alternativo,cor_total,2033,Contribución estatal,0
+alternativo,cor_total,2033,Aportes extensión de cobertura,1008469.79
+alternativo,cor_total,2033,Beneficios,4024869482.58
+alternativo,cor_total,2033,Gastos,95489225.99
+alternativo,cor_total,2033,Balance corriente,-198973166.76
+alternativo,cor_total,2033,Balance capitalizado,-328321520.11
+alternativo,cor_total,2034,Aportes asegurados,4135659191.96
+alternativo,cor_total,2034,Contribución estatal,0
+alternativo,cor_total,2034,Aportes extensión de cobertura,1070446.9
+alternativo,cor_total,2034,Beneficios,4276584168.68
+alternativo,cor_total,2034,Gastos,99596507.52
+alternativo,cor_total,2034,Balance corriente,-239451037.34
+alternativo,cor_total,2034,Balance capitalizado,-588292652.45
+alternativo,din_gas,2024,Beneficios activos,0
+alternativo,din_gas,2024,Beneficios pensionistas,0
+alternativo,din_gas,2024,Beneficios dependientes,0
+alternativo,din_gas,2024,Beneficios por subsidios,0
+alternativo,din_gas,2024,Beneficios totales,0
+alternativo,din_gas,2025,Beneficios activos,1032497474.45
+alternativo,din_gas,2025,Beneficios pensionistas,753278396.03
+alternativo,din_gas,2025,Beneficios dependientes,325548967.28
+alternativo,din_gas,2025,Beneficios por subsidios,93864539.39
+alternativo,din_gas,2025,Beneficios totales,2205189377.14
+alternativo,din_gas,2026,Beneficios activos,2068728364.11
+alternativo,din_gas,2026,Beneficios pensionistas,1535119498.58
+alternativo,din_gas,2026,Beneficios dependientes,650859297.64
+alternativo,din_gas,2026,Beneficios por subsidios,186800513
+alternativo,din_gas,2026,Beneficios totales,4441507673.32
+alternativo,din_gas,2027,Beneficios activos,3106089791.17
+alternativo,din_gas,2027,Beneficios pensionistas,2343899216.51
+alternativo,din_gas,2027,Beneficios dependientes,974683092.89
+alternativo,din_gas,2027,Beneficios por subsidios,279353371.5
+alternativo,din_gas,2027,Beneficios totales,6704025472.06
+alternativo,din_gas,2028,Beneficios activos,4142220219.24
+alternativo,din_gas,2028,Beneficios pensionistas,3178472557.86
+alternativo,din_gas,2028,Beneficios dependientes,1295881149.48
+alternativo,din_gas,2028,Beneficios por subsidios,371320233.83
+alternativo,din_gas,2028,Beneficios totales,8987894160.41
+alternativo,din_gas,2029,Beneficios activos,5175356962.71
+alternativo,din_gas,2029,Beneficios pensionistas,4037281121.55
+alternativo,din_gas,2029,Beneficios dependientes,1613522630.2
+alternativo,din_gas,2029,Beneficios por subsidios,462513256.88
+alternativo,din_gas,2029,Beneficios totales,11288673971.34
+alternativo,din_gas,2030,Beneficios activos,6204287699.65
+alternativo,din_gas,2030,Beneficios pensionistas,4918911414.52
+alternativo,din_gas,2030,Beneficios dependientes,1926779262.07
+alternativo,din_gas,2030,Beneficios por subsidios,552793345.96
+alternativo,din_gas,2030,Beneficios totales,13602771722.21
+alternativo,din_gas,2031,Beneficios activos,7227546930.84
+alternativo,din_gas,2031,Beneficios pensionistas,5822295591.55
+alternativo,din_gas,2031,Beneficios dependientes,2235140041.89
+alternativo,din_gas,2031,Beneficios por subsidios,642024089.92
+alternativo,din_gas,2031,Beneficios totales,15927006654.21
+alternativo,din_gas,2032,Beneficios activos,8242607573.28
+alternativo,din_gas,2032,Beneficios pensionistas,6746149233.91
+alternativo,din_gas,2032,Beneficios dependientes,2537944559
+alternativo,din_gas,2032,Beneficios por subsidios,730031439.02
+alternativo,din_gas,2032,Beneficios totales,18256732805.2
+alternativo,din_gas,2033,Beneficios activos,9248040837.88
+alternativo,din_gas,2033,Beneficios pensionistas,7689201858.15
+alternativo,din_gas,2033,Beneficios dependientes,2835131240.2
+alternativo,din_gas,2033,Beneficios por subsidios,816696144.45
+alternativo,din_gas,2033,Beneficios totales,20589070080.68
+alternativo,din_gas,2034,Beneficios activos,10243554767.05
+alternativo,din_gas,2034,Beneficios pensionistas,8649559202.31
+alternativo,din_gas,2034,Beneficios dependientes,3126426464.55
+alternativo,din_gas,2034,Beneficios por subsidios,901954372.64
+alternativo,din_gas,2034,Beneficios totales,22921494806.56
+alternativo,din_ing,2024,Aportes afiliados,0
+alternativo,din_ing,2024,Aportes afiliados para sus hijos,0
+alternativo,din_ing,2024,Aportes pensionistas orfandad,0
+alternativo,din_ing,2024,Aportes pensionistas viudedad,0
+alternativo,din_ing,2024,Aportes jubilados invalidez,0
+alternativo,din_ing,2024,Aportes jubilados discapacidad,0
+alternativo,din_ing,2024,Aportes jubilados vejez,0
+alternativo,din_ing,2024,Aportes asegurados,0
+alternativo,din_ing,2025,Aportes afiliados,1516271389.88
+alternativo,din_ing,2025,Aportes afiliados para sus hijos,211572752.08
+alternativo,din_ing,2025,Aportes pensionistas orfandad,0
+alternativo,din_ing,2025,Aportes pensionistas viudedad,23753218.78
+alternativo,din_ing,2025,Aportes jubilados invalidez,17931559.03
+alternativo,din_ing,2025,Aportes jubilados discapacidad,15769529.53
+alternativo,din_ing,2025,Aportes jubilados vejez,501003883.97
+alternativo,din_ing,2025,Aportes asegurados,2286302333.26
+alternativo,din_ing,2026,Aportes afiliados,3016714249.07
+alternativo,din_ing,2026,Aportes afiliados para sus hijos,420936871.96
+alternativo,din_ing,2026,Aportes pensionistas orfandad,0
+alternativo,din_ing,2026,Aportes pensionistas viudedad,46961008.7
+alternativo,din_ing,2026,Aportes jubilados invalidez,35433687.7
+alternativo,din_ing,2026,Aportes jubilados discapacidad,33232212.41
+alternativo,din_ing,2026,Aportes jubilados vejez,1018285588.91
+alternativo,din_ing,2026,Aportes asegurados,4571563618.75
+alternativo,din_ing,2027,Aportes afiliados,4510150689.22
+alternativo,din_ing,2027,Aportes afiliados para sus hijos,629323351.98
+alternativo,din_ing,2027,Aportes pensionistas orfandad,0
+alternativo,din_ing,2027,Aportes pensionistas viudedad,72185144.18
+alternativo,din_ing,2027,Aportes jubilados invalidez,52601959.41
+alternativo,din_ing,2027,Aportes jubilados discapacidad,52358953.05
+alternativo,din_ing,2027,Aportes jubilados vejez,1552525694.04
+alternativo,din_ing,2027,Aportes asegurados,6869145791.88
+alternativo,din_ing,2028,Aportes afiliados,5992301950.99
+alternativo,din_ing,2028,Aportes afiliados para sus hijos,836135155.95
+alternativo,din_ing,2028,Aportes pensionistas orfandad,0
+alternativo,din_ing,2028,Aportes pensionistas viudedad,99146088.14
+alternativo,din_ing,2028,Aportes jubilados invalidez,69458525.78
+alternativo,din_ing,2028,Aportes jubilados discapacidad,73073107.72
+alternativo,din_ing,2028,Aportes jubilados vejez,2103082639.7
+alternativo,din_ing,2028,Aportes asegurados,9173197468.28
+alternativo,din_ing,2029,Aportes afiliados,7459497128.38
+alternativo,din_ing,2029,Aportes afiliados para sus hijos,1040860064.42
+alternativo,din_ing,2029,Aportes pensionistas orfandad,0
+alternativo,din_ing,2029,Aportes pensionistas viudedad,127790458.31
+alternativo,din_ing,2029,Aportes jubilados invalidez,86017236.41
+alternativo,din_ing,2029,Aportes jubilados discapacidad,95301666.45
+alternativo,din_ing,2029,Aportes jubilados vejez,2668939278.31
+alternativo,din_ing,2029,Aportes asegurados,11478405832.28
+alternativo,din_ing,2030,Aportes afiliados,8909035059.31
+alternativo,din_ing,2030,Aportes afiliados para sus hijos,1243121171.07
+alternativo,din_ing,2030,Aportes pensionistas orfandad,0
+alternativo,din_ing,2030,Aportes pensionistas viudedad,158093696.91
+alternativo,din_ing,2030,Aportes jubilados invalidez,102289257.44
+alternativo,din_ing,2030,Aportes jubilados discapacidad,118993223.83
+alternativo,din_ing,2030,Aportes jubilados vejez,3248994897.14
+alternativo,din_ing,2030,Aportes asegurados,13780527305.7
+alternativo,din_ing,2031,Aportes afiliados,10338642211.61
+alternativo,din_ing,2031,Aportes afiliados para sus hijos,1442601238.83
+alternativo,din_ing,2031,Aportes pensionistas orfandad,0
+alternativo,din_ing,2031,Aportes pensionistas viudedad,189939662.56
+alternativo,din_ing,2031,Aportes jubilados invalidez,118283785.24
+alternativo,din_ing,2031,Aportes jubilados discapacidad,144113818.63
+alternativo,din_ing,2031,Aportes jubilados vejez,3842344993.6
+alternativo,din_ing,2031,Aportes asegurados,16075925710.47
+alternativo,din_ing,2032,Aportes afiliados,11746056122.41
+alternativo,din_ing,2032,Aportes afiliados para sus hijos,1638984575.22
+alternativo,din_ing,2032,Aportes pensionistas orfandad,0
+alternativo,din_ing,2032,Aportes pensionistas viudedad,223182066.46
+alternativo,din_ing,2032,Aportes jubilados invalidez,134006582.06
+alternativo,din_ing,2032,Aportes jubilados discapacidad,170653756.05
+alternativo,din_ing,2032,Aportes jubilados vejez,4448196433.98
+alternativo,din_ing,2032,Aportes asegurados,18361079536.18
+alternativo,din_ing,2033,Aportes afiliados,13129412043.36
+alternativo,din_ing,2033,Aportes afiliados para sus hijos,1832010982.79
+alternativo,din_ing,2033,Aportes pensionistas orfandad,0
+alternativo,din_ing,2033,Aportes pensionistas viudedad,257796744.42
+alternativo,din_ing,2033,Aportes jubilados invalidez,149463782.8
+alternativo,din_ing,2033,Aportes jubilados discapacidad,198621553.47
+alternativo,din_ing,2033,Aportes jubilados vejez,5065560289.35
+alternativo,din_ing,2033,Aportes asegurados,20632865396.21
+alternativo,din_ing,2034,Aportes afiliados,14487396287.28
+alternativo,din_ing,2034,Aportes afiliados para sus hijos,2021497156.36
+alternativo,din_ing,2034,Aportes pensionistas orfandad,0
+alternativo,din_ing,2034,Aportes pensionistas viudedad,293659826.37
+alternativo,din_ing,2034,Aportes jubilados invalidez,164654474.44
+alternativo,din_ing,2034,Aportes jubilados discapacidad,228041852.28
+alternativo,din_ing,2034,Aportes jubilados vejez,5693180843.15
+alternativo,din_ing,2034,Aportes asegurados,22888430439.87
+alternativo,din_total,2024,Aportes asegurados,0
+alternativo,din_total,2024,Contribución estatal,0
+alternativo,din_total,2024,Aportes extensión de cobertura,0
+alternativo,din_total,2024,Beneficios,0
+alternativo,din_total,2024,Gastos,0
+alternativo,din_total,2024,Reserva inicial,286007633.39
+alternativo,din_total,2024,Balance actuarial,286007633.39
+alternativo,din_total,2025,Aportes asegurados,2286302333.26
+alternativo,din_total,2025,Contribución estatal,0
+alternativo,din_total,2025,Aportes extensión de cobertura,538489.32
+alternativo,din_total,2025,Beneficios,2205189377.14
+alternativo,din_total,2025,Gastos,60650855.6
+alternativo,din_total,2025,Reserva inicial,286007633.39
+alternativo,din_total,2025,Balance actuarial,307008223.24
+alternativo,din_total,2026,Aportes asegurados,4571563618.75
+alternativo,din_total,2026,Contribución estatal,0
+alternativo,din_total,2026,Aportes extensión de cobertura,1086539.7
+alternativo,din_total,2026,Beneficios,4441507673.32
+alternativo,din_total,2026,Gastos,120668569.96
+alternativo,din_total,2026,Reserva inicial,286007633.39
+alternativo,din_total,2026,Balance actuarial,296481548.56
+alternativo,din_total,2027,Aportes asegurados,6869145791.88
+alternativo,din_total,2027,Contribución estatal,0
+alternativo,din_total,2027,Aportes extensión de cobertura,1645453.47
+alternativo,din_total,2027,Beneficios,6704025472.06
+alternativo,din_total,2027,Gastos,180406027.57
+alternativo,din_total,2027,Reserva inicial,286007633.39
+alternativo,din_total,2027,Balance actuarial,272367379.11
+alternativo,din_total,2028,Aportes asegurados,9173197468.28
+alternativo,din_total,2028,Contribución estatal,0
+alternativo,din_total,2028,Aportes extensión de cobertura,2213051.36
+alternativo,din_total,2028,Beneficios,8987894160.41
+alternativo,din_total,2028,Gastos,239692078.04
+alternativo,din_total,2028,Reserva inicial,286007633.39
+alternativo,din_total,2028,Balance actuarial,233831914.58
+alternativo,din_total,2029,Aportes asegurados,11478405832.28
+alternativo,din_total,2029,Contribución estatal,0
+alternativo,din_total,2029,Aportes extensión de cobertura,2787328.95
+alternativo,din_total,2029,Beneficios,11288673971.34
+alternativo,din_total,2029,Gastos,298379885.14
+alternativo,din_total,2029,Reserva inicial,286007633.39
+alternativo,din_total,2029,Balance actuarial,180146938.15
+alternativo,din_total,2030,Aportes asegurados,13780527305.7
+alternativo,din_total,2030,Contribución estatal,0
+alternativo,din_total,2030,Aportes extensión de cobertura,3366508.91
+alternativo,din_total,2030,Beneficios,13602771722.21
+alternativo,din_total,2030,Gastos,356361402.37
+alternativo,din_total,2030,Reserva inicial,286007633.39
+alternativo,din_total,2030,Balance actuarial,110768323.42
+alternativo,din_total,2031,Aportes asegurados,16075925710.47
+alternativo,din_total,2031,Contribución estatal,0
+alternativo,din_total,2031,Aportes extensión de cobertura,3948912.59
+alternativo,din_total,2031,Beneficios,15927006654.21
+alternativo,din_total,2031,Gastos,413545688.46
+alternativo,din_total,2031,Reserva inicial,286007633.39
+alternativo,din_total,2031,Balance actuarial,25329913.78
+alternativo,din_total,2032,Aportes asegurados,18361079536.18
+alternativo,din_total,2032,Contribución estatal,0
+alternativo,din_total,2032,Aportes extensión de cobertura,4532906.87
+alternativo,din_total,2032,Beneficios,18256732805.2
+alternativo,din_total,2032,Gastos,469842244.9
+alternativo,din_total,2032,Reserva inicial,286007633.39
+alternativo,din_total,2032,Balance actuarial,-74954973.66
+alternativo,din_total,2033,Aportes asegurados,20632865396.21
+alternativo,din_total,2033,Contribución estatal,0
+alternativo,din_total,2033,Aportes extensión de cobertura,5117296.43
+alternativo,din_total,2033,Beneficios,20589070080.68
+alternativo,din_total,2033,Gastos,525176481.73
+alternativo,din_total,2033,Reserva inicial,286007633.39
+alternativo,din_total,2033,Balance actuarial,-190256236.38
+alternativo,din_total,2034,Aportes asegurados,22888430439.87
+alternativo,din_total,2034,Contribución estatal,0
+alternativo,din_total,2034,Aportes extensión de cobertura,5701112.09
+alternativo,din_total,2034,Beneficios,22921494806.56
+alternativo,din_total,2034,Gastos,579495851.49
+alternativo,din_total,2034,Reserva inicial,286007633.39
+alternativo,din_total,2034,Balance actuarial,-320851472.7
+pesimista,cor_gas,2024,Beneficios activos,0
+pesimista,cor_gas,2024,Beneficios pensionistas,0
+pesimista,cor_gas,2024,Beneficios dependientes,0
+pesimista,cor_gas,2024,Beneficios por subsidios,0
+pesimista,cor_gas,2024,Beneficios totales,0
+pesimista,cor_gas,2025,Beneficios activos,1097028566.6
+pesimista,cor_gas,2025,Beneficios pensionistas,800358295.79
+pesimista,cor_gas,2025,Beneficios dependientes,345895777.73
+pesimista,cor_gas,2025,Beneficios por subsidios,99731073.1
+pesimista,cor_gas,2025,Beneficios totales,2343013713.21
+pesimista,cor_gas,2026,Beneficios activos,1169807527.78
+pesimista,cor_gas,2026,Beneficios pensionistas,882625307.17
+pesimista,cor_gas,2026,Beneficios dependientes,367244865.13
+pesimista,cor_gas,2026,Beneficios por subsidios,104916001.46
+pesimista,cor_gas,2026,Beneficios totales,2524593701.54
+pesimista,cor_gas,2027,Beneficios activos,1244276535.93
+pesimista,cor_gas,2027,Beneficios pensionistas,970101258.35
+pesimista,cor_gas,2027,Beneficios dependientes,388414625.51
+pesimista,cor_gas,2027,Beneficios por subsidios,111013719.2
+pesimista,cor_gas,2027,Beneficios totales,2713806138.98
+pesimista,cor_gas,2028,Beneficios activos,1320474998.21
+pesimista,cor_gas,2028,Beneficios pensionistas,1063604736.99
+pesimista,cor_gas,2028,Beneficios dependientes,409344221.26
+pesimista,cor_gas,2028,Beneficios por subsidios,117205265.95
+pesimista,cor_gas,2028,Beneficios totales,2910629222.4
+pesimista,cor_gas,2029,Beneficios activos,1398950993.7
+pesimista,cor_gas,2029,Beneficios pensionistas,1162896490.87
+pesimista,cor_gas,2029,Beneficios dependientes,430112342.73
+pesimista,cor_gas,2029,Beneficios por subsidios,123482753.87
+pesimista,cor_gas,2029,Beneficios totales,3115442581.18
+pesimista,cor_gas,2030,Beneficios activos,1480334202
+pesimista,cor_gas,2030,Beneficios pensionistas,1268411399.67
+pesimista,cor_gas,2030,Beneficios dependientes,450685832.89
+pesimista,cor_gas,2030,Beneficios por subsidios,129886977.65
+pesimista,cor_gas,2030,Beneficios totales,3329318412.21
+pesimista,cor_gas,2031,Beneficios activos,1564185451.95
+pesimista,cor_gas,2031,Beneficios pensionistas,1380940766.66
+pesimista,cor_gas,2031,Beneficios dependientes,471369747.81
+pesimista,cor_gas,2031,Beneficios por subsidios,136400852.6
+pesimista,cor_gas,2031,Beneficios totales,3552896819.03
+pesimista,cor_gas,2032,Beneficios activos,1648631140.01
+pesimista,cor_gas,2032,Beneficios pensionistas,1500495458.05
+pesimista,cor_gas,2032,Beneficios dependientes,491806041.3
+pesimista,cor_gas,2032,Beneficios por subsidios,142938904.53
+pesimista,cor_gas,2032,Beneficios totales,3783871543.9
+pesimista,cor_gas,2033,Beneficios activos,1735056805.9
+pesimista,cor_gas,2033,Beneficios pensionistas,1627407737.14
+pesimista,cor_gas,2033,Beneficios dependientes,512849327.75
+pesimista,cor_gas,2033,Beneficios por subsidios,149555611.78
+pesimista,cor_gas,2033,Beneficios totales,4024869482.58
+pesimista,cor_gas,2034,Beneficios activos,1825310399.93
+pesimista,cor_gas,2034,Beneficios pensionistas,1760849543.72
+pesimista,cor_gas,2034,Beneficios dependientes,534100213.84
+pesimista,cor_gas,2034,Beneficios por subsidios,156324011.19
+pesimista,cor_gas,2034,Beneficios totales,4276584168.68
+pesimista,cor_ing,2024,Aportes afiliados,0
+pesimista,cor_ing,2024,Aportes afiliados para sus hijos,0
+pesimista,cor_ing,2024,Aportes pensionistas orfandad,0
+pesimista,cor_ing,2024,Aportes pensionistas viudedad,0
+pesimista,cor_ing,2024,Aportes jubilados invalidez,0
+pesimista,cor_ing,2024,Aportes jubilados discapacidad,0
+pesimista,cor_ing,2024,Aportes jubilados vejez,0
+pesimista,cor_ing,2024,Aportes asegurados,0
+pesimista,cor_ing,2025,Aportes afiliados,1611038351.75
+pesimista,cor_ing,2025,Aportes afiliados para sus hijos,0
+pesimista,cor_ing,2025,Aportes pensionistas orfandad,0
+pesimista,cor_ing,2025,Aportes pensionistas viudedad,25237794.95
+pesimista,cor_ing,2025,Aportes jubilados invalidez,0
+pesimista,cor_ing,2025,Aportes jubilados discapacidad,0
+pesimista,cor_ing,2025,Aportes jubilados vejez,0
+pesimista,cor_ing,2025,Aportes asegurados,1636276146.7
+pesimista,cor_ing,2026,Aportes afiliados,1693859321.5
+pesimista,cor_ing,2026,Aportes afiliados para sus hijos,0
+pesimista,cor_ing,2026,Aportes pensionistas orfandad,0
+pesimista,cor_ing,2026,Aportes pensionistas viudedad,26199419.1
+pesimista,cor_ing,2026,Aportes jubilados invalidez,0
+pesimista,cor_ing,2026,Aportes jubilados discapacidad,0
+pesimista,cor_ing,2026,Aportes jubilados vejez,0
+pesimista,cor_ing,2026,Aportes asegurados,1720058740.6
+pesimista,cor_ing,2027,Aportes afiliados,1791321589.46
+pesimista,cor_ing,2027,Aportes afiliados para sus hijos,0
+pesimista,cor_ing,2027,Aportes pensionistas orfandad,0
+pesimista,cor_ing,2027,Aportes pensionistas viudedad,30255414.45
+pesimista,cor_ing,2027,Aportes jubilados invalidez,0
+pesimista,cor_ing,2027,Aportes jubilados discapacidad,0
+pesimista,cor_ing,2027,Aportes jubilados vejez,0
+pesimista,cor_ing,2027,Aportes asegurados,1821577003.91
+pesimista,cor_ing,2028,Aportes afiliados,1888897026.59
+pesimista,cor_ing,2028,Aportes afiliados para sus hijos,0
+pesimista,cor_ing,2028,Aportes pensionistas orfandad,0
+pesimista,cor_ing,2028,Aportes pensionistas viudedad,34359817.52
+pesimista,cor_ing,2028,Aportes jubilados invalidez,0
+pesimista,cor_ing,2028,Aportes jubilados discapacidad,0
+pesimista,cor_ing,2028,Aportes jubilados vejez,0
+pesimista,cor_ing,2028,Aportes asegurados,1923256844.1
+pesimista,cor_ing,2029,Aportes afiliados,1986701338.75
+pesimista,cor_ing,2029,Aportes afiliados para sus hijos,0
+pesimista,cor_ing,2029,Aportes pensionistas orfandad,0
+pesimista,cor_ing,2029,Aportes pensionistas viudedad,38786801.81
+pesimista,cor_ing,2029,Aportes jubilados invalidez,0
+pesimista,cor_ing,2029,Aportes jubilados discapacidad,0
+pesimista,cor_ing,2029,Aportes jubilados vejez,0
+pesimista,cor_ing,2029,Aportes asegurados,2025488140.57
+pesimista,cor_ing,2030,Aportes afiliados,2085466493.72
+pesimista,cor_ing,2030,Aportes afiliados para sus hijos,0
+pesimista,cor_ing,2030,Aportes pensionistas orfandad,0
+pesimista,cor_ing,2030,Aportes pensionistas viudedad,43597609.56
+pesimista,cor_ing,2030,Aportes jubilados invalidez,0
+pesimista,cor_ing,2030,Aportes jubilados discapacidad,0
+pesimista,cor_ing,2030,Aportes jubilados vejez,0
+pesimista,cor_ing,2030,Aportes asegurados,2129064103.28
+pesimista,cor_ing,2031,Aportes afiliados,2185341349.95
+pesimista,cor_ing,2031,Aportes afiliados para sus hijos,0
+pesimista,cor_ing,2031,Aportes pensionistas orfandad,0
+pesimista,cor_ing,2031,Aportes pensionistas viudedad,48680720.04
+pesimista,cor_ing,2031,Aportes jubilados invalidez,0
+pesimista,cor_ing,2031,Aportes jubilados discapacidad,0
+pesimista,cor_ing,2031,Aportes jubilados vejez,0
+pesimista,cor_ing,2031,Aportes asegurados,2234022070
+pesimista,cor_ing,2032,Aportes afiliados,2285879585.15
+pesimista,cor_ing,2032,Aportes afiliados para sus hijos,0
+pesimista,cor_ing,2032,Aportes pensionistas orfandad,0
+pesimista,cor_ing,2032,Aportes pensionistas viudedad,53991318.3
+pesimista,cor_ing,2032,Aportes jubilados invalidez,0
+pesimista,cor_ing,2032,Aportes jubilados discapacidad,0
+pesimista,cor_ing,2032,Aportes jubilados vejez,0
+pesimista,cor_ing,2032,Aportes asegurados,2339870903.45
+pesimista,cor_ing,2033,Aportes afiliados,2387230649.84
+pesimista,cor_ing,2033,Aportes afiliados para sus hijos,0
+pesimista,cor_ing,2033,Aportes pensionistas orfandad,0
+pesimista,cor_ing,2033,Aportes pensionistas viudedad,59733882.6
+pesimista,cor_ing,2033,Aportes jubilados invalidez,0
+pesimista,cor_ing,2033,Aportes jubilados discapacidad,0
+pesimista,cor_ing,2033,Aportes jubilados vejez,0
+pesimista,cor_ing,2033,Aportes asegurados,2446964532.44
+pesimista,cor_ing,2034,Aportes afiliados,2489912688.03
+pesimista,cor_ing,2034,Aportes afiliados para sus hijos,0
+pesimista,cor_ing,2034,Aportes pensionistas orfandad,0
+pesimista,cor_ing,2034,Aportes pensionistas viudedad,65756243.61
+pesimista,cor_ing,2034,Aportes jubilados invalidez,0
+pesimista,cor_ing,2034,Aportes jubilados discapacidad,0
+pesimista,cor_ing,2034,Aportes jubilados vejez,0
+pesimista,cor_ing,2034,Aportes asegurados,2555668931.64
+pesimista,cor_total,2024,Aportes asegurados,0
+pesimista,cor_total,2024,Contribución estatal,0
+pesimista,cor_total,2024,Aportes extensión de cobertura,0
+pesimista,cor_total,2024,Beneficios,0
+pesimista,cor_total,2024,Gastos,0
+pesimista,cor_total,2024,Balance corriente,0
+pesimista,cor_total,2024,Balance capitalizado,0
+pesimista,cor_total,2025,Aportes asegurados,1636276146.7
+pesimista,cor_total,2025,Contribución estatal,0
+pesimista,cor_total,2025,Aportes extensión de cobertura,572144.9
+pesimista,cor_total,2025,Beneficios,2343013713.21
+pesimista,cor_total,2025,Gastos,64441534.07
+pesimista,cor_total,2025,Balance corriente,-770606955.68
+pesimista,cor_total,2025,Balance capitalizado,-770606955.68
+pesimista,cor_total,2026,Aportes asegurados,1720058740.6
+pesimista,cor_total,2026,Contribución estatal,0
+pesimista,cor_total,2026,Aportes extensión de cobertura,618697.5
+pesimista,cor_total,2026,Beneficios,2524593701.54
+pesimista,cor_total,2026,Gastos,67754372.86
+pesimista,cor_total,2026,Balance corriente,-871670636.3
+pesimista,cor_total,2026,Balance capitalizado,-1690440526.71
+pesimista,cor_total,2027,Aportes asegurados,1821577003.91
+pesimista,cor_total,2027,Contribución estatal,0
+pesimista,cor_total,2027,Aportes extensión de cobertura,670396.33
+pesimista,cor_total,2027,Beneficios,2713806138.98
+pesimista,cor_total,2027,Gastos,71652863.58
+pesimista,cor_total,2027,Balance corriente,-963211602.31
+pesimista,cor_total,2027,Balance capitalizado,-2759304661.95
+pesimista,cor_total,2028,Aportes asegurados,1923256844.1
+pesimista,cor_total,2028,Contribución estatal,0
+pesimista,cor_total,2028,Aportes extensión de cobertura,723363.4
+pesimista,cor_total,2028,Beneficios,2910629222.4
+pesimista,cor_total,2028,Gastos,75555881.06
+pesimista,cor_total,2028,Balance corriente,-1062204895.97
+pesimista,cor_total,2028,Balance capitalizado,-3993966099.29
+pesimista,cor_total,2029,Aportes asegurados,2025488140.57
+pesimista,cor_total,2029,Contribución estatal,0
+pesimista,cor_total,2029,Aportes extensión de cobertura,777618.45
+pesimista,cor_total,2029,Beneficios,3115442581.18
+pesimista,cor_total,2029,Gastos,79468053.55
+pesimista,cor_total,2029,Balance corriente,-1168644875.71
+pesimista,cor_total,2029,Balance capitalizado,-5412233856.2
+pesimista,cor_total,2030,Aportes asegurados,2129064103.28
+pesimista,cor_total,2030,Contribución estatal,0
+pesimista,cor_total,2030,Aportes extensión de cobertura,833272.71
+pesimista,cor_total,2030,Beneficios,3329318412.21
+pesimista,cor_total,2030,Gastos,83418659.75
+pesimista,cor_total,2030,Balance corriente,-1282839695.96
+pesimista,cor_total,2030,Balance capitalizado,-7033338168.18
+pesimista,cor_total,2031,Aportes asegurados,2234022070
+pesimista,cor_total,2031,Contribución estatal,0
+pesimista,cor_total,2031,Aportes extensión de cobertura,890280.12
+pesimista,cor_total,2031,Beneficios,3552896819.03
+pesimista,cor_total,2031,Gastos,87413654
+pesimista,cor_total,2031,Balance corriente,-1405398122.9
+pesimista,cor_total,2031,Balance capitalizado,-8878319926.59
+pesimista,cor_total,2032,Aportes asegurados,2339870903.45
+pesimista,cor_total,2032,Contribución estatal,0
+pesimista,cor_total,2032,Aportes extensión de cobertura,948506.06
+pesimista,cor_total,2032,Beneficios,3783871543.9
+pesimista,cor_total,2032,Gastos,91435183.41
+pesimista,cor_total,2032,Balance corriente,-1534487317.8
+pesimista,cor_total,2032,Balance capitalizado,-10967702239.8
+pesimista,cor_total,2033,Aportes asegurados,2446964532.44
+pesimista,cor_total,2033,Contribución estatal,0
+pesimista,cor_total,2033,Aportes extensión de cobertura,1008469.79
+pesimista,cor_total,2033,Beneficios,4024869482.58
+pesimista,cor_total,2033,Gastos,95489225.99
+pesimista,cor_total,2033,Balance corriente,-1672385706.34
+pesimista,cor_total,2033,Balance capitalizado,-13325569336.13
+pesimista,cor_total,2034,Aportes asegurados,2555668931.64
+pesimista,cor_total,2034,Contribución estatal,0
+pesimista,cor_total,2034,Aportes extensión de cobertura,1070446.9
+pesimista,cor_total,2034,Beneficios,4276584168.68
+pesimista,cor_total,2034,Gastos,99596507.52
+pesimista,cor_total,2034,Balance corriente,-1819441297.66
+pesimista,cor_total,2034,Balance capitalizado,-15977858717.3
+pesimista,din_gas,2024,Beneficios activos,0
+pesimista,din_gas,2024,Beneficios pensionistas,0
+pesimista,din_gas,2024,Beneficios dependientes,0
+pesimista,din_gas,2024,Beneficios por subsidios,0
+pesimista,din_gas,2024,Beneficios totales,0
+pesimista,din_gas,2025,Beneficios activos,1032497474.45
+pesimista,din_gas,2025,Beneficios pensionistas,753278396.03
+pesimista,din_gas,2025,Beneficios dependientes,325548967.28
+pesimista,din_gas,2025,Beneficios por subsidios,93864539.39
+pesimista,din_gas,2025,Beneficios totales,2205189377.14
+pesimista,din_gas,2026,Beneficios activos,2068728364.11
+pesimista,din_gas,2026,Beneficios pensionistas,1535119498.58
+pesimista,din_gas,2026,Beneficios dependientes,650859297.64
+pesimista,din_gas,2026,Beneficios por subsidios,186800513
+pesimista,din_gas,2026,Beneficios totales,4441507673.32
+pesimista,din_gas,2027,Beneficios activos,3106089791.17
+pesimista,din_gas,2027,Beneficios pensionistas,2343899216.51
+pesimista,din_gas,2027,Beneficios dependientes,974683092.89
+pesimista,din_gas,2027,Beneficios por subsidios,279353371.5
+pesimista,din_gas,2027,Beneficios totales,6704025472.06
+pesimista,din_gas,2028,Beneficios activos,4142220219.24
+pesimista,din_gas,2028,Beneficios pensionistas,3178472557.86
+pesimista,din_gas,2028,Beneficios dependientes,1295881149.48
+pesimista,din_gas,2028,Beneficios por subsidios,371320233.83
+pesimista,din_gas,2028,Beneficios totales,8987894160.41
+pesimista,din_gas,2029,Beneficios activos,5175356962.71
+pesimista,din_gas,2029,Beneficios pensionistas,4037281121.55
+pesimista,din_gas,2029,Beneficios dependientes,1613522630.2
+pesimista,din_gas,2029,Beneficios por subsidios,462513256.88
+pesimista,din_gas,2029,Beneficios totales,11288673971.34
+pesimista,din_gas,2030,Beneficios activos,6204287699.65
+pesimista,din_gas,2030,Beneficios pensionistas,4918911414.52
+pesimista,din_gas,2030,Beneficios dependientes,1926779262.07
+pesimista,din_gas,2030,Beneficios por subsidios,552793345.96
+pesimista,din_gas,2030,Beneficios totales,13602771722.21
+pesimista,din_gas,2031,Beneficios activos,7227546930.84
+pesimista,din_gas,2031,Beneficios pensionistas,5822295591.55
+pesimista,din_gas,2031,Beneficios dependientes,2235140041.89
+pesimista,din_gas,2031,Beneficios por subsidios,642024089.92
+pesimista,din_gas,2031,Beneficios totales,15927006654.21
+pesimista,din_gas,2032,Beneficios activos,8242607573.28
+pesimista,din_gas,2032,Beneficios pensionistas,6746149233.91
+pesimista,din_gas,2032,Beneficios dependientes,2537944559
+pesimista,din_gas,2032,Beneficios por subsidios,730031439.02
+pesimista,din_gas,2032,Beneficios totales,18256732805.2
+pesimista,din_gas,2033,Beneficios activos,9248040837.88
+pesimista,din_gas,2033,Beneficios pensionistas,7689201858.15
+pesimista,din_gas,2033,Beneficios dependientes,2835131240.2
+pesimista,din_gas,2033,Beneficios por subsidios,816696144.45
+pesimista,din_gas,2033,Beneficios totales,20589070080.68
+pesimista,din_gas,2034,Beneficios activos,10243554767.05
+pesimista,din_gas,2034,Beneficios pensionistas,8649559202.31
+pesimista,din_gas,2034,Beneficios dependientes,3126426464.55
+pesimista,din_gas,2034,Beneficios por subsidios,901954372.64
+pesimista,din_gas,2034,Beneficios totales,22921494806.56
+pesimista,din_ing,2024,Aportes afiliados,0
+pesimista,din_ing,2024,Aportes afiliados para sus hijos,0
+pesimista,din_ing,2024,Aportes pensionistas orfandad,0
+pesimista,din_ing,2024,Aportes pensionistas viudedad,0
+pesimista,din_ing,2024,Aportes jubilados invalidez,0
+pesimista,din_ing,2024,Aportes jubilados discapacidad,0
+pesimista,din_ing,2024,Aportes jubilados vejez,0
+pesimista,din_ing,2024,Aportes asegurados,0
+pesimista,din_ing,2025,Aportes afiliados,1516271389.88
+pesimista,din_ing,2025,Aportes afiliados para sus hijos,0
+pesimista,din_ing,2025,Aportes pensionistas orfandad,0
+pesimista,din_ing,2025,Aportes pensionistas viudedad,23753218.78
+pesimista,din_ing,2025,Aportes jubilados invalidez,0
+pesimista,din_ing,2025,Aportes jubilados discapacidad,0
+pesimista,din_ing,2025,Aportes jubilados vejez,0
+pesimista,din_ing,2025,Aportes asegurados,1540024608.66
+pesimista,din_ing,2026,Aportes afiliados,3016714249.07
+pesimista,din_ing,2026,Aportes afiliados para sus hijos,0
+pesimista,din_ing,2026,Aportes pensionistas orfandad,0
+pesimista,din_ing,2026,Aportes pensionistas viudedad,46961008.7
+pesimista,din_ing,2026,Aportes jubilados invalidez,0
+pesimista,din_ing,2026,Aportes jubilados discapacidad,0
+pesimista,din_ing,2026,Aportes jubilados vejez,0
+pesimista,din_ing,2026,Aportes asegurados,3063675257.77
+pesimista,din_ing,2027,Aportes afiliados,4510150689.22
+pesimista,din_ing,2027,Aportes afiliados para sus hijos,0
+pesimista,din_ing,2027,Aportes pensionistas orfandad,0
+pesimista,din_ing,2027,Aportes pensionistas viudedad,72185144.18
+pesimista,din_ing,2027,Aportes jubilados invalidez,0
+pesimista,din_ing,2027,Aportes jubilados discapacidad,0
+pesimista,din_ing,2027,Aportes jubilados vejez,0
+pesimista,din_ing,2027,Aportes asegurados,4582335833.39
+pesimista,din_ing,2028,Aportes afiliados,5992301950.99
+pesimista,din_ing,2028,Aportes afiliados para sus hijos,0
+pesimista,din_ing,2028,Aportes pensionistas orfandad,0
+pesimista,din_ing,2028,Aportes pensionistas viudedad,99146088.14
+pesimista,din_ing,2028,Aportes jubilados invalidez,0
+pesimista,din_ing,2028,Aportes jubilados discapacidad,0
+pesimista,din_ing,2028,Aportes jubilados vejez,0
+pesimista,din_ing,2028,Aportes asegurados,6091448039.13
+pesimista,din_ing,2029,Aportes afiliados,7459497128.38
+pesimista,din_ing,2029,Aportes afiliados para sus hijos,0
+pesimista,din_ing,2029,Aportes pensionistas orfandad,0
+pesimista,din_ing,2029,Aportes pensionistas viudedad,127790458.31
+pesimista,din_ing,2029,Aportes jubilados invalidez,0
+pesimista,din_ing,2029,Aportes jubilados discapacidad,0
+pesimista,din_ing,2029,Aportes jubilados vejez,0
+pesimista,din_ing,2029,Aportes asegurados,7587287586.69
+pesimista,din_ing,2030,Aportes afiliados,8909035059.31
+pesimista,din_ing,2030,Aportes afiliados para sus hijos,0
+pesimista,din_ing,2030,Aportes pensionistas orfandad,0
+pesimista,din_ing,2030,Aportes pensionistas viudedad,158093696.91
+pesimista,din_ing,2030,Aportes jubilados invalidez,0
+pesimista,din_ing,2030,Aportes jubilados discapacidad,0
+pesimista,din_ing,2030,Aportes jubilados vejez,0
+pesimista,din_ing,2030,Aportes asegurados,9067128756.22
+pesimista,din_ing,2031,Aportes afiliados,10338642211.61
+pesimista,din_ing,2031,Aportes afiliados para sus hijos,0
+pesimista,din_ing,2031,Aportes pensionistas orfandad,0
+pesimista,din_ing,2031,Aportes pensionistas viudedad,189939662.56
+pesimista,din_ing,2031,Aportes jubilados invalidez,0
+pesimista,din_ing,2031,Aportes jubilados discapacidad,0
+pesimista,din_ing,2031,Aportes jubilados vejez,0
+pesimista,din_ing,2031,Aportes asegurados,10528581874.17
+pesimista,din_ing,2032,Aportes afiliados,11746056122.41
+pesimista,din_ing,2032,Aportes afiliados para sus hijos,0
+pesimista,din_ing,2032,Aportes pensionistas orfandad,0
+pesimista,din_ing,2032,Aportes pensionistas viudedad,223182066.46
+pesimista,din_ing,2032,Aportes jubilados invalidez,0
+pesimista,din_ing,2032,Aportes jubilados discapacidad,0
+pesimista,din_ing,2032,Aportes jubilados vejez,0
+pesimista,din_ing,2032,Aportes asegurados,11969238188.87
+pesimista,din_ing,2033,Aportes afiliados,13129412043.36
+pesimista,din_ing,2033,Aportes afiliados para sus hijos,0
+pesimista,din_ing,2033,Aportes pensionistas orfandad,0
+pesimista,din_ing,2033,Aportes pensionistas viudedad,257796744.42
+pesimista,din_ing,2033,Aportes jubilados invalidez,0
+pesimista,din_ing,2033,Aportes jubilados discapacidad,0
+pesimista,din_ing,2033,Aportes jubilados vejez,0
+pesimista,din_ing,2033,Aportes asegurados,13387208787.79
+pesimista,din_ing,2034,Aportes afiliados,14487396287.28
+pesimista,din_ing,2034,Aportes afiliados para sus hijos,0
+pesimista,din_ing,2034,Aportes pensionistas orfandad,0
+pesimista,din_ing,2034,Aportes pensionistas viudedad,293659826.37
+pesimista,din_ing,2034,Aportes jubilados invalidez,0
+pesimista,din_ing,2034,Aportes jubilados discapacidad,0
+pesimista,din_ing,2034,Aportes jubilados vejez,0
+pesimista,din_ing,2034,Aportes asegurados,14781056113.64
+pesimista,din_total,2024,Aportes asegurados,0
+pesimista,din_total,2024,Contribución estatal,0
+pesimista,din_total,2024,Aportes extensión de cobertura,0
+pesimista,din_total,2024,Beneficios,0
+pesimista,din_total,2024,Gastos,0
+pesimista,din_total,2024,Reserva inicial,0
+pesimista,din_total,2024,Balance actuarial,0
+pesimista,din_total,2025,Aportes asegurados,1540024608.66
+pesimista,din_total,2025,Contribución estatal,0
+pesimista,din_total,2025,Aportes extensión de cobertura,538489.32
+pesimista,din_total,2025,Beneficios,2205189377.14
+pesimista,din_total,2025,Gastos,60650855.6
+pesimista,din_total,2025,Reserva inicial,0
+pesimista,din_total,2025,Balance actuarial,-725277134.76
+pesimista,din_total,2026,Aportes asegurados,3063675257.77
+pesimista,din_total,2026,Contribución estatal,0
+pesimista,din_total,2026,Aportes extensión de cobertura,1086539.7
+pesimista,din_total,2026,Beneficios,4441507673.32
+pesimista,din_total,2026,Gastos,120668569.96
+pesimista,din_total,2026,Reserva inicial,0
+pesimista,din_total,2026,Balance actuarial,-1497414445.81
+pesimista,din_total,2027,Aportes asegurados,4582335833.39
+pesimista,din_total,2027,Contribución estatal,0
+pesimista,din_total,2027,Aportes extensión de cobertura,1645453.47
+pesimista,din_total,2027,Beneficios,6704025472.06
+pesimista,din_total,2027,Gastos,180406027.57
+pesimista,din_total,2027,Reserva inicial,0
+pesimista,din_total,2027,Balance actuarial,-2300450212.77
+pesimista,din_total,2028,Aportes asegurados,6091448039.13
+pesimista,din_total,2028,Contribución estatal,0
+pesimista,din_total,2028,Aportes extensión de cobertura,2213051.36
+pesimista,din_total,2028,Beneficios,8987894160.41
+pesimista,din_total,2028,Gastos,239692078.04
+pesimista,din_total,2028,Reserva inicial,0
+pesimista,din_total,2028,Balance actuarial,-3133925147.96
+pesimista,din_total,2029,Aportes asegurados,7587287586.69
+pesimista,din_total,2029,Contribución estatal,0
+pesimista,din_total,2029,Aportes extensión de cobertura,2787328.95
+pesimista,din_total,2029,Beneficios,11288673971.34
+pesimista,din_total,2029,Gastos,298379885.14
+pesimista,din_total,2029,Reserva inicial,0
+pesimista,din_total,2029,Balance actuarial,-3996978940.84
+pesimista,din_total,2030,Aportes asegurados,9067128756.22
+pesimista,din_total,2030,Contribución estatal,0
+pesimista,din_total,2030,Aportes extensión de cobertura,3366508.91
+pesimista,din_total,2030,Beneficios,13602771722.21
+pesimista,din_total,2030,Gastos,356361402.37
+pesimista,din_total,2030,Reserva inicial,0
+pesimista,din_total,2030,Balance actuarial,-4888637859.45
+pesimista,din_total,2031,Aportes asegurados,10528581874.17
+pesimista,din_total,2031,Contribución estatal,0
+pesimista,din_total,2031,Aportes extensión de cobertura,3948912.59
+pesimista,din_total,2031,Beneficios,15927006654.21
+pesimista,din_total,2031,Gastos,413545688.46
+pesimista,din_total,2031,Reserva inicial,0
+pesimista,din_total,2031,Balance actuarial,-5808021555.91
+pesimista,din_total,2032,Aportes asegurados,11969238188.87
+pesimista,din_total,2032,Contribución estatal,0
+pesimista,din_total,2032,Aportes extensión de cobertura,4532906.87
+pesimista,din_total,2032,Beneficios,18256732805.2
+pesimista,din_total,2032,Gastos,469842244.9
+pesimista,din_total,2032,Reserva inicial,0
+pesimista,din_total,2032,Balance actuarial,-6752803954.35
+pesimista,din_total,2033,Aportes asegurados,13387208787.79
+pesimista,din_total,2033,Contribución estatal,0
+pesimista,din_total,2033,Aportes extensión de cobertura,5117296.43
+pesimista,din_total,2033,Beneficios,20589070080.68
+pesimista,din_total,2033,Gastos,525176481.73
+pesimista,din_total,2033,Reserva inicial,0
+pesimista,din_total,2033,Balance actuarial,-7721920478.2
+pesimista,din_total,2034,Aportes asegurados,14781056113.64
+pesimista,din_total,2034,Contribución estatal,0
+pesimista,din_total,2034,Aportes extensión de cobertura,5701112.09
+pesimista,din_total,2034,Beneficios,22921494806.56
+pesimista,din_total,2034,Gastos,579495851.49
+pesimista,din_total,2034,Reserva inicial,0
+pesimista,din_total,2034,Balance actuarial,-8714233432.31
+reforma_integral,cor_gas,2024,Beneficios activos,0
+reforma_integral,cor_gas,2024,Beneficios pensionistas,0
+reforma_integral,cor_gas,2024,Beneficios dependientes,0
+reforma_integral,cor_gas,2024,Beneficios por subsidios,0
+reforma_integral,cor_gas,2024,Beneficios totales,0
+reforma_integral,cor_gas,2025,Beneficios activos,1097028566.6
+reforma_integral,cor_gas,2025,Beneficios pensionistas,800358295.79
+reforma_integral,cor_gas,2025,Beneficios dependientes,345895777.73
+reforma_integral,cor_gas,2025,Beneficios por subsidios,99731073.1
+reforma_integral,cor_gas,2025,Beneficios totales,2343013713.21
+reforma_integral,cor_gas,2026,Beneficios activos,1169807527.78
+reforma_integral,cor_gas,2026,Beneficios pensionistas,882625307.17
+reforma_integral,cor_gas,2026,Beneficios dependientes,367244865.13
+reforma_integral,cor_gas,2026,Beneficios por subsidios,104916001.46
+reforma_integral,cor_gas,2026,Beneficios totales,2524593701.54
+reforma_integral,cor_gas,2027,Beneficios activos,1244737699.72
+reforma_integral,cor_gas,2027,Beneficios pensionistas,969588964.84
+reforma_integral,cor_gas,2027,Beneficios dependientes,388414625.51
+reforma_integral,cor_gas,2027,Beneficios por subsidios,111039253.78
+reforma_integral,cor_gas,2027,Beneficios totales,2713780543.85
+reforma_integral,cor_gas,2028,Beneficios activos,1533183373.36
+reforma_integral,cor_gas,2028,Beneficios pensionistas,1062800340.26
+reforma_integral,cor_gas,2028,Beneficios dependientes,409344221.26
+reforma_integral,cor_gas,2028,Beneficios por subsidios,141341524.59
+reforma_integral,cor_gas,2028,Beneficios totales,3146669459.46
+reforma_integral,cor_gas,2029,Beneficios activos,1733543886.46
+reforma_integral,cor_gas,2029,Beneficios pensionistas,1164235171.93
+reforma_integral,cor_gas,2029,Beneficios dependientes,430112342.73
+reforma_integral,cor_gas,2029,Beneficios por subsidios,152079241.91
+reforma_integral,cor_gas,2029,Beneficios totales,3479970643.04
+reforma_integral,cor_gas,2030,Beneficios activos,1925480069.43
+reforma_integral,cor_gas,2030,Beneficios pensionistas,1272228422.02
+reforma_integral,cor_gas,2030,Beneficios dependientes,450685832.89
+reforma_integral,cor_gas,2030,Beneficios por subsidios,161801102.99
+reforma_integral,cor_gas,2030,Beneficios totales,3810195427.33
+reforma_integral,cor_gas,2031,Beneficios activos,2113092550.32
+reforma_integral,cor_gas,2031,Beneficios pensionistas,1387232980.53
+reforma_integral,cor_gas,2031,Beneficios dependientes,471369747.81
+reforma_integral,cor_gas,2031,Beneficios por subsidios,171426272.75
+reforma_integral,cor_gas,2031,Beneficios totales,4143121551.41
+reforma_integral,cor_gas,2032,Beneficios activos,2296649085.98
+reforma_integral,cor_gas,2032,Beneficios pensionistas,1510047712.04
+reforma_integral,cor_gas,2032,Beneficios dependientes,491806041.3
+reforma_integral,cor_gas,2032,Beneficios por subsidios,180979021.36
+reforma_integral,cor_gas,2032,Beneficios totales,4479481860.69
+reforma_integral,cor_gas,2033,Beneficios activos,2477783334.28
+reforma_integral,cor_gas,2033,Beneficios pensionistas,1641326485.5
+reforma_integral,cor_gas,2033,Beneficios dependientes,512849327.75
+reforma_integral,cor_gas,2033,Beneficios por subsidios,190546910.58
+reforma_integral,cor_gas,2033,Beneficios totales,4822506058.11
+reforma_integral,cor_gas,2034,Beneficios activos,2657473450.43
+reforma_integral,cor_gas,2034,Beneficios pensionistas,1780781343.1
+reforma_integral,cor_gas,2034,Beneficios dependientes,534100213.84
+reforma_integral,cor_gas,2034,Beneficios por subsidios,200250201.02
+reforma_integral,cor_gas,2034,Beneficios totales,5172605208.39
+reforma_integral,cor_ing,2024,Aportes trabajadores,0
+reforma_integral,cor_ing,2024,Aportes empleadores,0
+reforma_integral,cor_ing,2024,Aportes Estado,0
+reforma_integral,cor_ing,2024,Aportes totales,0
+reforma_integral,cor_ing,2025,Aportes trabajadores,1611038351.75
+reforma_integral,cor_ing,2025,Aportes empleadores,0
+reforma_integral,cor_ing,2025,Aportes Estado,0
+reforma_integral,cor_ing,2025,Aportes totales,1611038351.75
+reforma_integral,cor_ing,2026,Aportes trabajadores,1693859321.5
+reforma_integral,cor_ing,2026,Aportes empleadores,0
+reforma_integral,cor_ing,2026,Aportes Estado,0
+reforma_integral,cor_ing,2026,Aportes totales,1693859321.5
+reforma_integral,cor_ing,2027,Aportes trabajadores,1791756737.09
+reforma_integral,cor_ing,2027,Aportes empleadores,0
+reforma_integral,cor_ing,2027,Aportes Estado,0
+reforma_integral,cor_ing,2027,Aportes totales,1791756737.09
+reforma_integral,cor_ing,2028,Aportes trabajadores,593696488.78
+reforma_integral,cor_ing,2028,Aportes empleadores,1526648114.01
+reforma_integral,cor_ing,2028,Aportes Estado,642799205.9
+reforma_integral,cor_ing,2028,Aportes totales,2763143808.69
+reforma_integral,cor_ing,2029,Aportes trabajadores,738092971.68
+reforma_integral,cor_ing,2029,Aportes empleadores,1899994165.81
+reforma_integral,cor_ing,2029,Aportes Estado,799997543.5
+reforma_integral,cor_ing,2029,Aportes totales,3438084681
+reforma_integral,cor_ing,2030,Aportes trabajadores,890468633.45
+reforma_integral,cor_ing,2030,Aportes empleadores,2294088682.78
+reforma_integral,cor_ing,2030,Aportes Estado,965932076.96
+reforma_integral,cor_ing,2030,Aportes totales,4150489393.19
+reforma_integral,cor_ing,2031,Aportes trabajadores,1054225070.33
+reforma_integral,cor_ing,2031,Aportes empleadores,2717675683.8
+reforma_integral,cor_ing,2031,Aportes Estado,1144284498.44
+reforma_integral,cor_ing,2031,Aportes totales,4916185252.57
+reforma_integral,cor_ing,2032,Aportes trabajadores,1229497755.64
+reforma_integral,cor_ing,2032,Aportes empleadores,3171102808.67
+reforma_integral,cor_ing,2032,Aportes Estado,1335201182.6
+reforma_integral,cor_ing,2032,Aportes totales,5735801746.91
+reforma_integral,cor_ing,2033,Aportes trabajadores,1416583626.44
+reforma_integral,cor_ing,2033,Aportes empleadores,3655135529.94
+reforma_integral,cor_ing,2033,Aportes Estado,1539004433.66
+reforma_integral,cor_ing,2033,Aportes totales,6610723590.04
+reforma_integral,cor_ing,2034,Aportes trabajadores,1615994439.26
+reforma_integral,cor_ing,2034,Aportes empleadores,4171095080.95
+reforma_integral,cor_ing,2034,Aportes Estado,1756250560.4
+reforma_integral,cor_ing,2034,Aportes totales,7543340080.61
+reforma_integral,cor_total,2024,Aportes,0
+reforma_integral,cor_total,2024,Transferencia del Seguro de Desempleo,0
+reforma_integral,cor_total,2024,Beneficios,0
+reforma_integral,cor_total,2024,Gastos,0
+reforma_integral,cor_total,2024,Balance corriente,0
+reforma_integral,cor_total,2024,Balance capitalizado,0
+reforma_integral,cor_total,2025,Aportes,1611038351.75
+reforma_integral,cor_total,2025,Transferencia del Seguro de Desempleo,0
+reforma_integral,cor_total,2025,Beneficios,2343013713.21
+reforma_integral,cor_total,2025,Gastos,64441534.07
+reforma_integral,cor_total,2025,Balance corriente,-796416895.54
+reforma_integral,cor_total,2025,Balance capitalizado,-796416895.54
+reforma_integral,cor_total,2026,Aportes,1693859321.5
+reforma_integral,cor_total,2026,Transferencia del Seguro de Desempleo,0
+reforma_integral,cor_total,2026,Beneficios,2524593701.54
+reforma_integral,cor_total,2026,Gastos,67754372.86
+reforma_integral,cor_total,2026,Balance corriente,-898488752.89
+reforma_integral,cor_total,2026,Balance capitalizado,-1744681704.4
+reforma_integral,cor_total,2027,Aportes,1791756737.09
+reforma_integral,cor_total,2027,Transferencia del Seguro de Desempleo,0
+reforma_integral,cor_total,2027,Beneficios,2713780543.85
+reforma_integral,cor_total,2027,Gastos,71670269.48
+reforma_integral,cor_total,2027,Balance corriente,-993694076.24
+reforma_integral,cor_total,2027,Balance capitalizado,-2847418387.17
+reforma_integral,cor_total,2028,Aportes,2763143808.69
+reforma_integral,cor_total,2028,Transferencia del Seguro de Desempleo,6684184.41
+reforma_integral,cor_total,2028,Beneficios,3146669459.46
+reforma_integral,cor_total,2028,Gastos,110525752.35
+reforma_integral,cor_total,2028,Balance corriente,-487367218.7
+reforma_integral,cor_total,2028,Balance capitalizado,-3512749255.07
+reforma_integral,cor_total,2029,Aportes,3438084681
+reforma_integral,cor_total,2029,Transferencia del Seguro de Desempleo,7673642.88
+reforma_integral,cor_total,2029,Beneficios,3479970643.04
+reforma_integral,cor_total,2029,Gastos,137523387.24
+reforma_integral,cor_total,2029,Balance corriente,-171735706.4
+reforma_integral,cor_total,2029,Balance capitalizado,-3904031789.91
+reforma_integral,cor_total,2030,Aportes,4150489393.19
+reforma_integral,cor_total,2030,Transferencia del Seguro de Desempleo,8713023.19
+reforma_integral,cor_total,2030,Beneficios,3810195427.33
+reforma_integral,cor_total,2030,Gastos,166019575.73
+reforma_integral,cor_total,2030,Balance corriente,182987413.32
+reforma_integral,cor_total,2030,Balance capitalizado,-3965046363.46
+reforma_integral,cor_total,2031,Aportes,4916185252.57
+reforma_integral,cor_total,2031,Transferencia del Seguro de Desempleo,9796607.12
+reforma_integral,cor_total,2031,Beneficios,4143121551.41
+reforma_integral,cor_total,2031,Gastos,196647410.1
+reforma_integral,cor_total,2031,Balance corriente,586212898.18
+reforma_integral,cor_total,2031,Balance capitalizado,-3626648863
+reforma_integral,cor_total,2032,Aportes,5735801746.91
+reforma_integral,cor_total,2032,Transferencia del Seguro de Desempleo,10930959.21
+reforma_integral,cor_total,2032,Beneficios,4479481860.69
+reforma_integral,cor_total,2032,Gastos,229432069.88
+reforma_integral,cor_total,2032,Balance corriente,1037818775.56
+reforma_integral,cor_total,2032,Balance capitalizado,-2815495641.38
+reforma_integral,cor_total,2033,Aportes,6610723590.04
+reforma_integral,cor_total,2033,Transferencia del Seguro de Desempleo,12117098.27
+reforma_integral,cor_total,2033,Beneficios,4822506058.11
+reforma_integral,cor_total,2033,Gastos,264428943.6
+reforma_integral,cor_total,2033,Balance corriente,1535905686.59
+reforma_integral,cor_total,2033,Balance capitalizado,-1455558432.37
+reforma_integral,cor_total,2034,Aportes,7543340080.61
+reforma_integral,cor_total,2034,Transferencia del Seguro de Desempleo,13353818.33
+reforma_integral,cor_total,2034,Beneficios,5172605208.39
+reforma_integral,cor_total,2034,Gastos,301733603.22
+reforma_integral,cor_total,2034,Balance corriente,2082355087.32
+reforma_integral,cor_total,2034,Balance capitalizado,535824252.93
+reforma_integral,din_gas,2024,Beneficios activos,0
+reforma_integral,din_gas,2024,Beneficios pensionistas,0
+reforma_integral,din_gas,2024,Beneficios dependientes,0
+reforma_integral,din_gas,2024,Beneficios por subsidios,0
+reforma_integral,din_gas,2024,Beneficios totales,0
+reforma_integral,din_gas,2025,Beneficios activos,1032497474.45
+reforma_integral,din_gas,2025,Beneficios pensionistas,753278396.03
+reforma_integral,din_gas,2025,Beneficios dependientes,325548967.28
+reforma_integral,din_gas,2025,Beneficios por subsidios,93864539.39
+reforma_integral,din_gas,2025,Beneficios totales,2205189377.14
+reforma_integral,din_gas,2026,Beneficios activos,2068728364.11
+reforma_integral,din_gas,2026,Beneficios pensionistas,1535119498.58
+reforma_integral,din_gas,2026,Beneficios dependientes,650859297.64
+reforma_integral,din_gas,2026,Beneficios por subsidios,186800513
+reforma_integral,din_gas,2026,Beneficios totales,4441507673.32
+reforma_integral,din_gas,2027,Beneficios activos,3106474266.42
+reforma_integral,din_gas,2027,Beneficios pensionistas,2343472114.08
+reforma_integral,din_gas,2027,Beneficios dependientes,974683092.89
+reforma_integral,din_gas,2027,Beneficios por subsidios,279374659.85
+reforma_integral,din_gas,2027,Beneficios totales,6704004133.24
+reforma_integral,din_gas,2028,Beneficios activos,4309509497.75
+reforma_integral,din_gas,2028,Beneficios pensionistas,3177414273.53
+reforma_integral,din_gas,2028,Beneficios dependientes,1295881149.48
+reforma_integral,din_gas,2028,Beneficios por subsidios,390280397.99
+reforma_integral,din_gas,2028,Beneficios totales,9173085318.75
+reforma_integral,din_gas,2029,Beneficios activos,5589745827.39
+reforma_integral,din_gas,2029,Beneficios pensionistas,4037211464.12
+reforma_integral,din_gas,2029,Beneficios dependientes,1613522630.2
+reforma_integral,din_gas,2029,Beneficios por subsidios,502592161.19
+reforma_integral,din_gas,2029,Beneficios totales,11743072082.91
+reforma_integral,din_gas,2030,Beneficios activos,6928082551.71
+reforma_integral,din_gas,2030,Beneficios pensionistas,4921494841.53
+reforma_integral,din_gas,2030,Beneficios dependientes,1926779262.07
+reforma_integral,din_gas,2030,Beneficios por subsidios,615054690.2
+reforma_integral,din_gas,2030,Beneficios totales,14391411345.51
+reforma_integral,din_gas,2031,Beneficios activos,8310425966.16
+reforma_integral,din_gas,2031,Beneficios pensionistas,5828995260.6
+reforma_integral,din_gas,2031,Beneficios dependientes,2235140041.89
+reforma_integral,din_gas,2031,Beneficios por subsidios,727198372.3
+reforma_integral,din_gas,2031,Beneficios totales,17101759640.95
+reforma_integral,din_gas,2032,Beneficios activos,9724470648.49
+reforma_integral,din_gas,2032,Beneficios pensionistas,6758730216.76
+reforma_integral,din_gas,2032,Beneficios dependientes,2537944559
+reforma_integral,din_gas,2032,Beneficios por subsidios,838626985.55
+reforma_integral,din_gas,2032,Beneficios totales,19859772409.8
+reforma_integral,din_gas,2033,Beneficios activos,11160300171.93
+reforma_integral,din_gas,2033,Beneficios pensionistas,7709848497.72
+reforma_integral,din_gas,2033,Beneficios dependientes,2835131240.2
+reforma_integral,din_gas,2033,Beneficios por subsidios,949045388.98
+reforma_integral,din_gas,2033,Beneficios totales,22654325298.84
+reforma_integral,din_gas,2034,Beneficios activos,12609671104.36
+reforma_integral,din_gas,2034,Beneficios pensionistas,8681076532.11
+reforma_integral,din_gas,2034,Beneficios dependientes,3126426464.55
+reforma_integral,din_gas,2034,Beneficios por subsidios,1058260711.72
+reforma_integral,din_gas,2034,Beneficios totales,25475434812.74
+reforma_integral,din_ing,2024,Aportes trabajadores,0
+reforma_integral,din_ing,2024,Aportes empleadores,0
+reforma_integral,din_ing,2024,Aportes Estado,0
+reforma_integral,din_ing,2024,Aportes totales,0
+reforma_integral,din_ing,2025,Aportes trabajadores,1516271389.88
+reforma_integral,din_ing,2025,Aportes empleadores,0
+reforma_integral,din_ing,2025,Aportes Estado,0
+reforma_integral,din_ing,2025,Aportes totales,1516271389.88
+reforma_integral,din_ing,2026,Aportes trabajadores,3016714249.07
+reforma_integral,din_ing,2026,Aportes empleadores,0
+reforma_integral,din_ing,2026,Aportes Estado,0
+reforma_integral,din_ing,2026,Aportes totales,3016714249.07
+reforma_integral,din_ing,2027,Aportes trabajadores,4510513474.62
+reforma_integral,din_ing,2027,Aportes empleadores,0
+reforma_integral,din_ing,2027,Aportes Estado,0
+reforma_integral,din_ing,2027,Aportes totales,4510513474.62
+reforma_integral,din_ing,2028,Aportes trabajadores,4976366291.14
+reforma_integral,din_ing,2028,Aportes empleadores,1197907242.49
+reforma_integral,din_ing,2028,Aportes Estado,504381996.84
+reforma_integral,din_ing,2028,Aportes totales,6678655530.46
+reforma_integral,din_ing,2029,Aportes trabajadores,5521453983.68
+reforma_integral,din_ing,2029,Aportes empleadores,2601068463.94
+reforma_integral,din_ing,2029,Aportes Estado,1095186721.66
+reforma_integral,din_ing,2029,Aportes totales,9217709169.29
+reforma_integral,din_ing,2030,Aportes trabajadores,6140388914.73
+reforma_integral,din_ing,2030,Aportes empleadores,4195612693.07
+reforma_integral,din_ing,2030,Aportes Estado,1766573765.5
+reforma_integral,din_ing,2030,Aportes totales,12102575373.3
+reforma_integral,din_ing,2031,Aportes trabajadores,6830042135.59
+reforma_integral,din_ing,2031,Aportes empleadores,5973462453.39
+reforma_integral,din_ing,2031,Aportes Estado,2515142085.64
+reforma_integral,din_ing,2031,Aportes totales,15318646674.62
+reforma_integral,din_ing,2032,Aportes trabajadores,7587042747.45
+reforma_integral,din_ing,2032,Aportes empleadores,7925907470.39
+reforma_integral,din_ing,2032,Aportes Estado,3337224198.06
+reforma_integral,din_ing,2032,Aportes totales,18850174415.9
+reforma_integral,din_ing,2033,Aportes trabajadores,8407926706.56
+reforma_integral,din_ing,2033,Aportes empleadores,10043990772.3
+reforma_integral,din_ing,2033,Aportes Estado,4229048746.23
+reforma_integral,din_ing,2033,Aportes totales,22680966225.08
+reforma_integral,din_ing,2034,Aportes trabajadores,9289280899.14
+reforma_integral,din_ing,2034,Aportes empleadores,12318882348.63
+reforma_integral,din_ing,2034,Aportes Estado,5186897831
+reforma_integral,din_ing,2034,Aportes totales,26795061078.77
+reforma_integral,din_total,2024,Aportes,0
+reforma_integral,din_total,2024,Transferencia del Seguro de Desempleo,0
+reforma_integral,din_total,2024,Beneficios,0
+reforma_integral,din_total,2024,Gastos,0
+reforma_integral,din_total,2024,Reserva inicial,0
+reforma_integral,din_total,2024,Balance actuarial,0
+reforma_integral,din_total,2025,Aportes,1516271389.88
+reforma_integral,din_total,2025,Transferencia del Seguro de Desempleo,0
+reforma_integral,din_total,2025,Beneficios,2205189377.14
+reforma_integral,din_total,2025,Gastos,60650855.6
+reforma_integral,din_total,2025,Reserva inicial,0
+reforma_integral,din_total,2025,Balance actuarial,-749568842.86
+reforma_integral,din_total,2026,Aportes,3016714249.07
+reforma_integral,din_total,2026,Transferencia del Seguro de Desempleo,0
+reforma_integral,din_total,2026,Beneficios,4441507673.32
+reforma_integral,din_total,2026,Gastos,120668569.96
+reforma_integral,din_total,2026,Reserva inicial,0
+reforma_integral,din_total,2026,Balance actuarial,-1545461994.21
+reforma_integral,din_total,2027,Aportes,4510513474.62
+reforma_integral,din_total,2027,Transferencia del Seguro de Desempleo,0
+reforma_integral,din_total,2027,Beneficios,6704004133.24
+reforma_integral,din_total,2027,Gastos,180420538.98
+reforma_integral,din_total,2027,Reserva inicial,0
+reforma_integral,din_total,2027,Balance actuarial,-2373911197.61
+reforma_integral,din_total,2028,Aportes,6678655530.46
+reforma_integral,din_total,2028,Transferencia del Seguro de Desempleo,5244845.12
+reforma_integral,din_total,2028,Beneficios,9173085318.75
+reforma_integral,din_total,2028,Gastos,267146221.22
+reforma_integral,din_total,2028,Reserva inicial,0
+reforma_integral,din_total,2028,Balance actuarial,-2756331164.38
+reforma_integral,din_total,2029,Aportes,9217709169.29
+reforma_integral,din_total,2029,Transferencia del Seguro de Desempleo,10911893.11
+reforma_integral,din_total,2029,Beneficios,11743072082.91
+reforma_integral,din_total,2029,Gastos,368708366.77
+reforma_integral,din_total,2029,Reserva inicial,0
+reforma_integral,din_total,2029,Balance actuarial,-2883159387.28
+reforma_integral,din_total,2030,Aportes,12102575373.3
+reforma_integral,din_total,2030,Transferencia del Seguro de Desempleo,16968023.79
+reforma_integral,din_total,2030,Beneficios,14391411345.51
+reforma_integral,din_total,2030,Gastos,484103014.93
+reforma_integral,din_total,2030,Reserva inicial,0
+reforma_integral,din_total,2030,Balance actuarial,-2755970963.35
+reforma_integral,din_total,2031,Aportes,15318646674.62
+reforma_integral,din_total,2031,Transferencia del Seguro de Desempleo,23376770.7
+reforma_integral,din_total,2031,Beneficios,17101759640.95
+reforma_integral,din_total,2031,Gastos,612745866.98
+reforma_integral,din_total,2031,Reserva inicial,0
+reforma_integral,din_total,2031,Balance actuarial,-2372482062.62
+reforma_integral,din_total,2032,Aportes,18850174415.9
+reforma_integral,din_total,2032,Transferencia del Seguro de Desempleo,30106952
+reforma_integral,din_total,2032,Beneficios,19859772409.8
+reforma_integral,din_total,2032,Gastos,754006976.64
+reforma_integral,din_total,2032,Reserva inicial,0
+reforma_integral,din_total,2032,Balance actuarial,-1733498018.53
+reforma_integral,din_total,2033,Aportes,22680966225.08
+reforma_integral,din_total,2033,Transferencia del Seguro de Desempleo,37128585.89
+reforma_integral,din_total,2033,Beneficios,22654325298.84
+reforma_integral,din_total,2033,Gastos,907238649
+reforma_integral,din_total,2033,Reserva inicial,0
+reforma_integral,din_total,2033,Balance actuarial,-843469136.86
+reforma_integral,din_total,2034,Aportes,26795061078.77
+reforma_integral,din_total,2034,Transferencia del Seguro de Desempleo,44411682.59
+reforma_integral,din_total,2034,Beneficios,25475434812.74
+reforma_integral,din_total,2034,Gastos,1071802443.15
+reforma_integral,din_total,2034,Reserva inicial,0
+reforma_integral,din_total,2034,Balance actuarial,292235505.48

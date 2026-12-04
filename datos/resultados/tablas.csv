@@ -1,0 +1,525 @@
+seguro,escenario,clave,orden,titulo,tabla,pagina,columnas
+sal,legal,cor_gas,1,Beneficios proyectados (balance corriente),9.7,282,Beneficios activos|Beneficios pensionistas|Beneficios dependientes|Beneficios por subsidios|Beneficios totales
+sal,legal,cor_ing,2,Aportes proyectados (balance corriente),9.8,283,Aportes afiliados|Aportes afiliados para sus hijos|Aportes pensionistas orfandad|Aportes pensionistas viudedad|Aportes jubilados invalidez|Aportes jubilados discapacidad|Aportes jubilados vejez|Aportes asegurados
+sal,legal,cor_total,3,Balance corriente,9.9,284,Aportes asegurados|Contribución estatal|Aportes extensión de cobertura|Beneficios|Gastos|Balance corriente|Balance capitalizado
+sal,legal,din_gas,4,Valor actuarial presente de los beneficios,9.10,285,Beneficios activos|Beneficios pensionistas|Beneficios dependientes|Beneficios por subsidios|Beneficios totales
+sal,legal,din_ing,5,Valor actuarial presente de los aportes,9.11,286,Aportes afiliados|Aportes afiliados para sus hijos|Aportes pensionistas orfandad|Aportes pensionistas viudedad|Aportes jubilados invalidez|Aportes jubilados discapacidad|Aportes jubilados vejez|Aportes asegurados
+sal,legal,din_total,6,Balance dinámico,9.12,287,Aportes asegurados|Contribución estatal|Aportes extensión de cobertura|Beneficios|Gastos|Reserva inicial|Balance actuarial
+sal,base,cor_gas,1,Beneficios proyectados (balance corriente),9.15,291,Beneficios activos|Beneficios pensionistas|Beneficios dependientes|Beneficios por subsidios|Beneficios totales
+sal,base,cor_ing,2,Aportes proyectados (balance corriente),9.16,292,Aportes afiliados|Aportes afiliados para sus hijos|Aportes pensionistas orfandad|Aportes pensionistas viudedad|Aportes jubilados invalidez|Aportes jubilados discapacidad|Aportes jubilados vejez|Aportes asegurados
+sal,base,cor_total,3,Balance corriente,9.17,293,Aportes asegurados|Contribución estatal|Aportes extensión de cobertura|Beneficios|Gastos|Balance corriente|Balance capitalizado
+sal,base,din_gas,4,Valor actuarial presente de los beneficios,9.18,294,Beneficios activos|Beneficios pensionistas|Beneficios dependientes|Beneficios por subsidios|Beneficios totales
+sal,base,din_ing,5,Valor actuarial presente de los aportes,9.19,295,Aportes afiliados|Aportes afiliados para sus hijos|Aportes pensionistas orfandad|Aportes pensionistas viudedad|Aportes jubilados invalidez|Aportes jubilados discapacidad|Aportes jubilados vejez|Aportes asegurados
+sal,base,din_total,6,Balance dinámico,9.20,296,Aportes asegurados|Contribución estatal|Aportes extensión de cobertura|Beneficios|Gastos|Reserva inicial|Balance actuarial
+sal,alternativo,cor_gas,1,Beneficios proyectados (balance corriente),9.23,300,Beneficios activos|Beneficios pensionistas|Beneficios dependientes|Beneficios por subsidios|Beneficios totales
+sal,alternativo,cor_ing,2,Aportes proyectados (balance corriente),9.24,301,Aportes afiliados|Aportes afiliados para sus hijos|Aportes pensionistas orfandad|Aportes pensionistas viudedad|Aportes jubilados invalidez|Aportes jubilados discapacidad|Aportes jubilados vejez|Aportes asegurados
+sal,alternativo,cor_total,3,Balance corriente,9.25,302,Aportes asegurados|Contribución estatal|Aportes extensión de cobertura|Beneficios|Gastos|Balance corriente|Balance capitalizado
+sal,alternativo,din_gas,4,Valor actuarial presente de los beneficios,9.26,303,Beneficios activos|Beneficios pensionistas|Beneficios dependientes|Beneficios por subsidios|Beneficios totales
+sal,alternativo,din_ing,5,Valor actuarial presente de los aportes,9.27,304,Aportes afiliados|Aportes afiliados para sus hijos|Aportes pensionistas orfandad|Aportes pensionistas viudedad|Aportes jubilados invalidez|Aportes jubilados discapacidad|Aportes jubilados vejez|Aportes asegurados
+sal,alternativo,din_total,6,Balance dinámico,9.28,305,Aportes asegurados|Contribución estatal|Aportes extensión de cobertura|Beneficios|Gastos|Reserva inicial|Balance actuarial
+sal,pesimista,cor_gas,1,Beneficios proyectados (balance corriente),9.31,309,Beneficios activos|Beneficios pensionistas|Beneficios dependientes|Beneficios por subsidios|Beneficios totales
+sal,pesimista,cor_ing,2,Aportes proyectados (balance corriente),9.32,310,Aportes afiliados|Aportes afiliados para sus hijos|Aportes pensionistas orfandad|Aportes pensionistas viudedad|Aportes jubilados invalidez|Aportes jubilados discapacidad|Aportes jubilados vejez|Aportes asegurados
+sal,pesimista,cor_total,3,Balance corriente,9.33,311,Aportes asegurados|Contribución estatal|Aportes extensión de cobertura|Beneficios|Gastos|Balance corriente|Balance capitalizado
+sal,pesimista,din_gas,4,Valor actuarial presente de los beneficios,9.34,312,Beneficios activos|Beneficios pensionistas|Beneficios dependientes|Beneficios por subsidios|Beneficios totales
+sal,pesimista,din_ing,5,Valor actuarial presente de los aportes,9.35,313,Aportes afiliados|Aportes afiliados para sus hijos|Aportes pensionistas orfandad|Aportes pensionistas viudedad|Aportes jubilados invalidez|Aportes jubilados discapacidad|Aportes jubilados vejez|Aportes asegurados
+sal,pesimista,din_total,6,Balance dinámico,9.36,314,Aportes asegurados|Contribución estatal|Aportes extensión de cobertura|Beneficios|Gastos|Reserva inicial|Balance actuarial
+sal,reforma_integral,cor_gas,1,Beneficios proyectados (balance corriente),9.46,339,Beneficios activos|Beneficios pensionistas|Beneficios dependientes|Beneficios por subsidios|Beneficios totales
+sal,reforma_integral,cor_ing,2,Aportes proyectados (balance corriente),9.47,340,Aportes trabajadores|Aportes empleadores|Aportes Estado|Aportes totales
+sal,reforma_integral,cor_total,3,Balance corriente,9.48,341,Aportes|Transferencia del Seguro de Desempleo|Beneficios|Gastos|Balance corriente|Balance capitalizado
+sal,reforma_integral,din_gas,4,Valor actuarial presente de los beneficios,9.49,342,Beneficios activos|Beneficios pensionistas|Beneficios dependientes|Beneficios por subsidios|Beneficios totales
+sal,reforma_integral,din_ing,5,Valor actuarial presente de los aportes,9.50,343,Aportes trabajadores|Aportes empleadores|Aportes Estado|Aportes totales
+sal,reforma_integral,din_total,6,Balance dinámico,9.51,344,Aportes|Transferencia del Seguro de Desempleo|Beneficios|Gastos|Reserva inicial|Balance actuarial
+rtr,legal,din_total,1,Balance dinámico,10.3,244,Aportes|Aporte estatal|Beneficios|Gasto administrativo|Reserva inicial|Balance actuarial
+rtr,legal,din_ing,2,Aportes del balance dinámico,10.4,246,Activos|Pensionistas de incapacidad permanente|Pensionistas montepío orfandad|Pensionistas montepío viudedad|Aporte estatal|Aporte total
+rtr,legal,din_gas,3,Beneficios del balance dinámico,10.5,248,Incapacidad permanente|Indemnizaciones|Subsidios|Orfandad|Viudedad|Gastos directos de personal|Prestaciones médico asistenciales|Beneficios totales
+rtr,legal,cor_total,4,Balance corriente,10.6,251,Aportes|Beneficios|Gasto administrativo|Balance corriente|Balance capitalizado
+rtr,legal,cor_ing,5,Aportes del balance corriente,10.7,253,Activos|Pensionistas de incapacidad permanente|Pensionistas montepío orfandad|Pensionistas montepío viudedad|Aporte estatal|Aporte total
+rtr,legal,cor_gas,6,Beneficios del balance corriente,10.8,255,Incapacidad permanente|Indemnizaciones|Subsidios|Orfandad|Viudedad|Gastos directos de personal|Prestaciones médico asistenciales|Beneficios totales
+rtr,base,din_total,1,Balance dinámico,10.10,259,Aportes|Aporte estatal|Beneficios|Gasto administrativo|Reserva inicial|Balance actuarial
+rtr,base,din_ing,2,Aportes del balance dinámico,10.11,261,Activos|Pensionistas de incapacidad permanente|Pensionistas montepío orfandad|Pensionistas montepío viudedad|Aporte estatal|Aporte total
+rtr,base,din_gas,3,Beneficios del balance dinámico,10.12,263,Incapacidad permanente|Indemnizaciones|Subsidios|Orfandad|Viudedad|Gastos directos de personal|Prestaciones médico asistenciales|Beneficios totales
+rtr,base,cor_total,4,Balance corriente,10.13,266,Aportes|Beneficios|Gasto administrativo|Balance corriente|Balance capitalizado
+rtr,base,cor_ing,5,Aportes del balance corriente,10.14,268,Activos|Pensionistas de incapacidad permanente|Pensionistas montepío orfandad|Pensionistas montepío viudedad|Aporte estatal|Aporte total
+rtr,base,cor_gas,6,Beneficios del balance corriente,10.15,270,Incapacidad permanente|Indemnizaciones|Subsidios|Orfandad|Viudedad|Gastos directos de personal|Prestaciones médico asistenciales|Beneficios totales
+rtr,pesimista,din_total,1,Balance dinámico,10.17,274,Aportes|Aporte estatal|Beneficios|Gasto administrativo|Reserva inicial|Balance actuarial
+rtr,pesimista,din_ing,2,Aportes del balance dinámico,10.18,276,Activos|Pensionistas de incapacidad permanente|Pensionistas montepío orfandad|Pensionistas montepío viudedad|Aporte estatal|Aporte total
+rtr,pesimista,din_gas,3,Beneficios del balance dinámico,10.19,278,Incapacidad permanente|Indemnizaciones|Subsidios|Orfandad|Viudedad|Gastos directos de personal|Prestaciones médico asistenciales|Beneficios totales
+rtr,pesimista,cor_total,4,Balance corriente,10.20,281,Aportes|Beneficios|Gasto administrativo|Balance corriente|Balance capitalizado
+rtr,pesimista,cor_ing,5,Aportes del balance corriente,10.21,283,Activos|Pensionistas de incapacidad permanente|Pensionistas montepío orfandad|Pensionistas montepío viudedad|Aporte estatal|Aporte total
+rtr,pesimista,cor_gas,6,Beneficios del balance corriente,10.22,285,Incapacidad permanente|Indemnizaciones|Subsidios|Orfandad|Viudedad|Gastos directos de personal|Prestaciones médico asistenciales|Beneficios totales
+rtr,reforma_integral,din_total,1,Balance dinámico,10.26,305,Aportes|Aporte estatal|Beneficios|Gasto administrativo|Reserva inicial|Balance actuarial
+rtr,reforma_integral,din_ing,2,Aportes del balance dinámico,10.27,307,Activos|Pensionistas de incapacidad permanente|Pensionistas montepío orfandad|Pensionistas montepío viudedad|Aporte estatal|Aporte total
+rtr,reforma_integral,din_gas,3,Beneficios del balance dinámico,10.28,309,Incapacidad permanente|Indemnizaciones|Subsidios|Orfandad|Viudedad|Gastos directos de personal|Prestaciones médico asistenciales|Beneficios totales
+rtr,reforma_integral,cor_total,4,Balance corriente,10.29,312,Aportes|Beneficios|Gasto administrativo|Balance corriente|Balance capitalizado
+rtr,reforma_integral,cor_ing,5,Aportes del balance corriente,10.30,314,Activos|Pensionistas de incapacidad permanente|Pensionistas montepío orfandad|Pensionistas montepío viudedad|Aporte estatal|Aporte total
+rtr,reforma_integral,cor_gas,6,Beneficios del balance corriente,10.31,316,Incapacidad permanente|Indemnizaciones|Subsidios|Orfandad|Viudedad|Gastos directos de personal|Prestaciones médico asistenciales|Beneficios totales
+rtr,reforma_urgente,din_total,1,Balance dinámico,10.34,333,Aportes|Aporte estatal|Beneficios|Gasto administrativo|Reserva inicial|Balance actuarial
+rtr,reforma_urgente,din_ing,2,Aportes del balance dinámico,10.35,335,Activos|Pensionistas de incapacidad permanente|Pensionistas montepío orfandad|Pensionistas montepío viudedad|Aporte estatal|Aporte total
+rtr,reforma_urgente,din_gas,3,Beneficios del balance dinámico,10.36,337,Incapacidad permanente|Indemnizaciones|Subsidios|Orfandad|Viudedad|Gastos directos de personal|Prestaciones médico asistenciales|Beneficios totales
+rtr,reforma_urgente,cor_total,4,Balance corriente,10.37,340,Aportes|Beneficios|Gasto administrativo|Balance corriente|Balance capitalizado
+rtr,reforma_urgente,cor_ing,5,Aportes del balance corriente,10.38,342,Activos|Pensionistas de incapacidad permanente|Pensionistas montepío orfandad|Pensionistas montepío viudedad|Aporte estatal|Aporte total
+rtr,reforma_urgente,cor_gas,6,Beneficios del balance corriente,10.39,344,Incapacidad permanente|Indemnizaciones|Subsidios|Orfandad|Viudedad|Gastos directos de personal|Prestaciones médico asistenciales|Beneficios totales
+ssc,optimista,din_total,1,Balance dinámico,9.10,246,Aporte|Aporte estatal|Beneficio dispensarios|Beneficios totales|Gasto administrativo|Reserva inicial|Balance actuarial
+ssc,optimista,din_ing,2,Aportes del balance dinámico,9.11,247,Cotizantes SSC|Cotizantes SGO|Cotizantes (total)|Estado: relación de dependencia|Estado: 40 % pensiones|Estado: aporte fijo|Estado (total)|Seguros privados|Otros aportes (total)|Excedente adm. SSC|Excedente adm. DG|Excedentes adm. (total)|Aporte total
+ssc,optimista,din_gas,3,Beneficios del balance dinámico,9.12,248,Pensión vejez|Pensión invalidez|Pensión viudedad|Pensión orfandad|Pensiones (total)|Auxilio de funerales|Funerales (total)|Salud cotizantes|Salud dep. cónyuges|Salud dep. hijos|Salud (total)|Dispensarios|Dispensarios (total)|Beneficio total
+ssc,optimista,din_ing2,4,Aportes del Estado para jubilados y catastróficas (balance dinámico),9.13,249,Estado: salud pensionistas|Estado: enfermedades catastróficas|Estado (total)|Aporte total
+ssc,optimista,din_gas2,5,Salud de jubilados y enfermedades catastróficas (balance dinámico),9.14,250,Salud pensionistas vejez|Salud pensionistas invalidez|Salud pensionistas viudedad|Salud pensionistas orfandad|Salud pensionistas (total)|Catastróficas cotizantes|Catastróficas vejez|Catastróficas invalidez|Catastróficas viudedad|Catastróficas orfandad|Catastróficas dep. cónyuges|Catastróficas dep. hijos|Catastróficas (total)|Beneficio total
+ssc,optimista,cor_total,6,Balance corriente,9.15,252,Aporte|Aporte estatal|Beneficio dispensarios|Beneficios totales|Gasto administrativo|Balance corriente|Balance capitalizado
+ssc,optimista,cor_ing,7,Aportes del balance corriente,9.16,253,Cotizantes SSC|Cotizantes SGO|Cotizantes (total)|Estado: relación de dependencia|Estado: 40 % pensiones|Estado: aporte fijo|Estado (total)|Seguros privados|Otros aportes (total)|Excedente adm. SSC|Excedente adm. DG|Excedentes adm. (total)|Aporte total
+ssc,optimista,cor_gas,8,Beneficios del balance corriente,9.17,254,Pensión vejez|Pensión invalidez|Pensión viudedad|Pensión orfandad|Pensiones (total)|Auxilio de funerales|Funerales (total)|Salud cotizantes|Salud dep. cónyuges|Salud dep. hijos|Salud (total)|Dispensarios|Dispensarios (total)|Beneficio total
+ssc,optimista,cor_ing2,9,Aportes del Estado para jubilados y catastróficas (balance corriente),9.18,255,Estado: salud pensionistas|Estado: enfermedades catastróficas|Estado (total)|Aporte total
+ssc,optimista,cor_gas2,10,Salud de jubilados y enfermedades catastróficas (balance corriente),9.19,256,Salud pensionistas vejez|Salud pensionistas invalidez|Salud pensionistas viudedad|Salud pensionistas orfandad|Salud pensionistas (total)|Catastróficas cotizantes|Catastróficas vejez|Catastróficas invalidez|Catastróficas viudedad|Catastróficas orfandad|Catastróficas dep. cónyuges|Catastróficas dep. hijos|Catastróficas (total)|Beneficio total
+ssc,base,din_total,1,Balance dinámico,9.23,260,Aporte|Aporte estatal|Beneficio dispensarios|Beneficios totales|Gasto administrativo|Reserva inicial|Balance actuarial
+ssc,base,din_ing,2,Aportes del balance dinámico,9.24,261,Cotizantes SSC|Cotizantes SGO|Cotizantes (total)|Estado: relación de dependencia|Estado: 40 % pensiones|Estado: aporte fijo|Estado (total)|Seguros privados|Otros aportes (total)|Excedente adm. SSC|Excedente adm. DG|Excedentes adm. (total)|Aporte total
+ssc,base,din_gas,3,Beneficios del balance dinámico,9.25,262,Pensión vejez|Pensión invalidez|Pensión viudedad|Pensión orfandad|Pensiones (total)|Auxilio de funerales|Funerales (total)|Salud cotizantes|Salud dep. cónyuges|Salud dep. hijos|Salud (total)|Dispensarios|Dispensarios (total)|Beneficio total
+ssc,base,din_ing2,4,Aportes del Estado para jubilados y catastróficas (balance dinámico),9.26,263,Estado: salud pensionistas|Estado: enfermedades catastróficas|Estado (total)|Aporte total
+ssc,base,din_gas2,5,Salud de jubilados y enfermedades catastróficas (balance dinámico),9.27,264,Salud pensionistas vejez|Salud pensionistas invalidez|Salud pensionistas viudedad|Salud pensionistas orfandad|Salud pensionistas (total)|Catastróficas cotizantes|Catastróficas vejez|Catastróficas invalidez|Catastróficas viudedad|Catastróficas orfandad|Catastróficas dep. cónyuges|Catastróficas dep. hijos|Catastróficas (total)|Beneficio total
+ssc,base,cor_total,6,Balance corriente,9.28,266,Aporte|Aporte estatal|Beneficio dispensarios|Beneficios totales|Gasto administrativo|Balance corriente|Balance capitalizado
+ssc,base,cor_ing,7,Aportes del balance corriente,9.29,267,Cotizantes SSC|Cotizantes SGO|Cotizantes (total)|Estado: relación de dependencia|Estado: 40 % pensiones|Estado: aporte fijo|Estado (total)|Seguros privados|Otros aportes (total)|Excedente adm. SSC|Excedente adm. DG|Excedentes adm. (total)|Aporte total
+ssc,base,cor_gas,8,Beneficios del balance corriente,9.30,268,Pensión vejez|Pensión invalidez|Pensión viudedad|Pensión orfandad|Pensiones (total)|Auxilio de funerales|Funerales (total)|Salud cotizantes|Salud dep. cónyuges|Salud dep. hijos|Salud (total)|Dispensarios|Dispensarios (total)|Beneficio total
+ssc,base,cor_ing2,9,Aportes del Estado para jubilados y catastróficas (balance corriente),9.31,269,Estado: salud pensionistas|Estado: enfermedades catastróficas|Estado (total)|Aporte total
+ssc,base,cor_gas2,10,Salud de jubilados y enfermedades catastróficas (balance corriente),9.32,270,Salud pensionistas vejez|Salud pensionistas invalidez|Salud pensionistas viudedad|Salud pensionistas orfandad|Salud pensionistas (total)|Catastróficas cotizantes|Catastróficas vejez|Catastróficas invalidez|Catastróficas viudedad|Catastróficas orfandad|Catastróficas dep. cónyuges|Catastróficas dep. hijos|Catastróficas (total)|Beneficio total
+ssc,pesimista,din_total,1,Balance dinámico,9.36,274,Aporte|Aporte estatal|Beneficio dispensarios|Beneficios totales|Gasto administrativo|Reserva inicial|Balance actuarial
+ssc,pesimista,din_ing,2,Aportes del balance dinámico,9.37,275,Cotizantes SSC|Cotizantes SGO|Cotizantes (total)|Estado: relación de dependencia|Estado: 40 % pensiones|Estado: aporte fijo|Estado (total)|Seguros privados|Otros aportes (total)|Excedente adm. SSC|Excedente adm. DG|Excedentes adm. (total)|Aporte total
+ssc,pesimista,din_gas,3,Beneficios del balance dinámico,9.38,276,Pensión vejez|Pensión invalidez|Pensión viudedad|Pensión orfandad|Pensiones (total)|Auxilio de funerales|Funerales (total)|Salud cotizantes|Salud dep. cónyuges|Salud dep. hijos|Salud (total)|Dispensarios|Dispensarios (total)|Beneficio total
+ssc,pesimista,din_ing2,4,Aportes del Estado para jubilados y catastróficas (balance dinámico),9.39,277,Estado: salud pensionistas|Estado: enfermedades catastróficas|Estado (total)|Aporte total
+ssc,pesimista,din_gas2,5,Salud de jubilados y enfermedades catastróficas (balance dinámico),9.40,278,Salud pensionistas vejez|Salud pensionistas invalidez|Salud pensionistas viudedad|Salud pensionistas orfandad|Salud pensionistas (total)|Catastróficas cotizantes|Catastróficas vejez|Catastróficas invalidez|Catastróficas viudedad|Catastróficas orfandad|Catastróficas dep. cónyuges|Catastróficas dep. hijos|Catastróficas (total)|Beneficio total
+ssc,pesimista,cor_total,6,Balance corriente,9.41,280,Aporte|Aporte estatal|Beneficio dispensarios|Beneficios totales|Gasto administrativo|Balance corriente|Balance capitalizado
+ssc,pesimista,cor_ing,7,Aportes del balance corriente,9.42,281,Cotizantes SSC|Cotizantes SGO|Cotizantes (total)|Estado: relación de dependencia|Estado: 40 % pensiones|Estado: aporte fijo|Estado (total)|Seguros privados|Otros aportes (total)|Excedente adm. SSC|Excedente adm. DG|Excedentes adm. (total)|Aporte total
+ssc,pesimista,cor_gas,8,Beneficios del balance corriente,9.43,282,Pensión vejez|Pensión invalidez|Pensión viudedad|Pensión orfandad|Pensiones (total)|Auxilio de funerales|Funerales (total)|Salud cotizantes|Salud dep. cónyuges|Salud dep. hijos|Salud (total)|Dispensarios|Dispensarios (total)|Beneficio total
+ssc,pesimista,cor_ing2,9,Aportes del Estado para jubilados y catastróficas (balance corriente),9.44,283,Estado: salud pensionistas|Estado: enfermedades catastróficas|Estado (total)|Aporte total
+ssc,pesimista,cor_gas2,10,Salud de jubilados y enfermedades catastróficas (balance corriente),9.45,284,Salud pensionistas vejez|Salud pensionistas invalidez|Salud pensionistas viudedad|Salud pensionistas orfandad|Salud pensionistas (total)|Catastróficas cotizantes|Catastróficas vejez|Catastróficas invalidez|Catastróficas viudedad|Catastróficas orfandad|Catastróficas dep. cónyuges|Catastróficas dep. hijos|Catastróficas (total)|Beneficio total
+ssc,legal,din_total,1,Balance dinámico,9.49,288,Aporte|Aporte estatal|Beneficio dispensarios|Beneficios totales|Gasto administrativo|Reserva inicial|Balance actuarial
+ssc,legal,din_ing,2,Aportes del balance dinámico,9.50,289,Cotizantes SSC|Cotizantes SGO|Cotizantes (total)|Estado: relación de dependencia|Estado: 40 % pensiones|Estado: aporte fijo|Estado (total)|Seguros privados|Otros aportes (total)|Excedente adm. SSC|Excedente adm. DG|Excedentes adm. (total)|Aporte total
+ssc,legal,din_gas,3,Beneficios del balance dinámico,9.51,290,Pensión vejez|Pensión invalidez|Pensión viudedad|Pensión orfandad|Pensiones (total)|Auxilio de funerales|Funerales (total)|Salud cotizantes|Salud dep. cónyuges|Salud dep. hijos|Salud (total)|Dispensarios|Dispensarios (total)|Beneficio total
+ssc,legal,din_ing2,4,Aportes del Estado para jubilados y catastróficas (balance dinámico),9.52,291,Estado: salud pensionistas|Estado: enfermedades catastróficas|Estado (total)|Aporte total
+ssc,legal,din_gas2,5,Salud de jubilados y enfermedades catastróficas (balance dinámico),9.53,292,Salud pensionistas vejez|Salud pensionistas invalidez|Salud pensionistas viudedad|Salud pensionistas orfandad|Salud pensionistas (total)|Catastróficas cotizantes|Catastróficas vejez|Catastróficas invalidez|Catastróficas viudedad|Catastróficas orfandad|Catastróficas dep. cónyuges|Catastróficas dep. hijos|Catastróficas (total)|Beneficio total
+ssc,legal,cor_total,6,Balance corriente,9.54,294,Aporte|Aporte estatal|Beneficio dispensarios|Beneficios totales|Gasto administrativo|Balance corriente|Balance capitalizado
+ssc,legal,cor_ing,7,Aportes del balance corriente,9.55,295,Cotizantes SSC|Cotizantes SGO|Cotizantes (total)|Estado: relación de dependencia|Estado: 40 % pensiones|Estado: aporte fijo|Estado (total)|Seguros privados|Otros aportes (total)|Excedente adm. SSC|Excedente adm. DG|Excedentes adm. (total)|Aporte total
+ssc,legal,cor_gas,8,Beneficios del balance corriente,9.56,296,Pensión vejez|Pensión invalidez|Pensión viudedad|Pensión orfandad|Pensiones (total)|Auxilio de funerales|Funerales (total)|Salud cotizantes|Salud dep. cónyuges|Salud dep. hijos|Salud (total)|Dispensarios|Dispensarios (total)|Beneficio total
+ssc,legal,cor_ing2,9,Aportes del Estado para jubilados y catastróficas (balance corriente),9.57,297,Estado: salud pensionistas|Estado: enfermedades catastróficas|Estado (total)|Aporte total
+ssc,legal,cor_gas2,10,Salud de jubilados y enfermedades catastróficas (balance corriente),9.58,298,Salud pensionistas vejez|Salud pensionistas invalidez|Salud pensionistas viudedad|Salud pensionistas orfandad|Salud pensionistas (total)|Catastróficas cotizantes|Catastróficas vejez|Catastróficas invalidez|Catastróficas viudedad|Catastróficas orfandad|Catastróficas dep. cónyuges|Catastróficas dep. hijos|Catastróficas (total)|Beneficio total
+ssc,reforma_integral,din_total,1,Balance dinámico,10.12,341,Aporte|Aporte estatal|Beneficio dispensarios|Beneficios totales|Gasto administrativo|Reserva inicial|Balance actuarial
+ssc,reforma_integral,din_ing,2,Aportes del balance dinámico,10.13,342,Cotizantes SSC|Cotizantes SGO|Cotizantes (total)|Aporte del Estado (total)|Seguros privados|Otros aportes (total)|Excedente adm. SSC|Excedente adm. DG|Excedentes adm. (total)|Aporte total
+ssc,reforma_integral,din_gas,3,Beneficios del balance dinámico,10.14,343,Pensión vejez|Pensión invalidez|Pensión discapacidad|Pensión viudedad|Pensión orfandad|Pensiones (total)|Funerales (total)|Salud cotizantes|Salud dep. cónyuges|Salud dep. hijos|Salud (total)|Maternidad (total)|Dispensarios (total)|Beneficio total
+ssc,reforma_integral,din_gas2,4,Salud de jubilados (balance dinámico),10.15,344,Salud pensionistas vejez|Salud pensionistas invalidez|Salud pensionistas discapacidad|Salud pensionistas viudedad|Salud pensionistas orfandad|Salud pensionistas (total)
+ssc,reforma_integral,din_gas3,5,Enfermedades catastróficas (balance dinámico),10.16,345,Catastróficas cotizantes|Catastróficas vejez|Catastróficas invalidez|Catastróficas discapacidad|Catastróficas viudedad|Catastróficas orfandad|Catastróficas dep. cónyuges|Catastróficas dep. hijos|Catastróficas (total)|Beneficio total
+ssc,reforma_integral,cor_total,6,Balance corriente,10.17,347,Aporte|Aporte estatal|Beneficio dispensarios|Beneficios totales|Gasto administrativo|Balance corriente|Balance capitalizado
+ssc,reforma_integral,cor_ing,7,Aportes del balance corriente,10.18,348,Cotizantes SSC|Cotizantes SGO|Cotizantes (total)|Aporte del Estado (total)|Seguros privados|Otros aportes (total)|Excedente adm. SSC|Excedente adm. DG|Excedentes adm. (total)|Aporte total
+ssc,reforma_integral,cor_gas,8,Beneficios del balance corriente,10.19,349,Pensión vejez|Pensión invalidez|Pensión discapacidad|Pensión viudedad|Pensión orfandad|Pensiones (total)|Funerales (total)|Salud cotizantes|Salud dep. cónyuges|Salud dep. hijos|Salud (total)|Maternidad (total)|Dispensarios (total)|Beneficio total
+ssc,reforma_integral,cor_gas2,9,Salud de jubilados (balance corriente),10.20,350,Salud pensionistas vejez|Salud pensionistas invalidez|Salud pensionistas discapacidad|Salud pensionistas viudedad|Salud pensionistas orfandad|Salud pensionistas (total)
+ssc,reforma_integral,cor_gas3,10,Enfermedades catastróficas (balance corriente),10.21,351,Catastróficas cotizantes|Catastróficas vejez|Catastróficas invalidez|Catastróficas discapacidad|Catastróficas viudedad|Catastróficas orfandad|Catastróficas dep. cónyuges|Catastróficas dep. hijos|Catastróficas (total)|Beneficio total
+ssc,reforma_urgente,din_total,1,Balance dinámico,10.31,370,Aporte|Aporte estatal|Beneficio dispensarios|Beneficios totales|Gasto administrativo|Reserva inicial|Balance actuarial
+ssc,reforma_urgente,din_ing,2,Aportes del balance dinámico,10.32,371,Cotizantes SSC|Cotizantes SGO|Cotizantes (total)|Aporte del Estado (total)|Seguros privados|Otros aportes (total)|Excedente adm. SSC|Excedente adm. DG|Excedentes adm. (total)|Aporte total
+ssc,reforma_urgente,din_gas,3,Beneficios del balance dinámico,10.33,372,Pensión vejez|Pensión invalidez|Pensión viudedad|Pensión orfandad|Pensiones (total)|Funerales (total)|Salud cotizantes|Salud dep. cónyuges|Salud dep. hijos|Salud (total)|Dispensarios (total)|Beneficio total
+ssc,reforma_urgente,din_gas2,4,Salud de jubilados (balance dinámico),10.34,373,Salud pensionistas vejez|Salud pensionistas invalidez|Salud pensionistas viudedad|Salud pensionistas orfandad|Salud pensionistas (total)
+ssc,reforma_urgente,din_gas3,5,Enfermedades catastróficas (balance dinámico),10.35,374,Catastróficas cotizantes|Catastróficas vejez|Catastróficas invalidez|Catastróficas viudedad|Catastróficas orfandad|Catastróficas dep. cónyuges|Catastróficas dep. hijos|Catastróficas (total)|Beneficio total
+ssc,reforma_urgente,cor_total,6,Balance corriente,10.36,376,Aporte|Aporte estatal|Beneficio dispensarios|Beneficios totales|Gasto administrativo|Balance corriente|Balance capitalizado
+ssc,reforma_urgente,cor_ing,7,Aportes del balance corriente,10.37,377,Cotizantes SSC|Cotizantes SGO|Cotizantes (total)|Aporte del Estado (total)|Seguros privados|Otros aportes (total)|Excedente adm. SSC|Excedente adm. DG|Excedentes adm. (total)|Aporte total
+ssc,reforma_urgente,cor_gas,8,Beneficios del balance corriente,10.38,378,Pensión vejez|Pensión invalidez|Pensión viudedad|Pensión orfandad|Pensiones (total)|Funerales (total)|Salud cotizantes|Salud dep. cónyuges|Salud dep. hijos|Salud (total)|Dispensarios (total)|Beneficio total
+ssc,reforma_urgente,cor_gas2,9,Salud de jubilados (balance corriente),10.39,379,Salud pensionistas vejez|Salud pensionistas invalidez|Salud pensionistas viudedad|Salud pensionistas orfandad|Salud pensionistas (total)
+ssc,reforma_urgente,cor_gas3,10,Enfermedades catastróficas (balance corriente),10.40,380,Catastróficas cotizantes|Catastróficas vejez|Catastróficas invalidez|Catastróficas viudedad|Catastróficas orfandad|Catastróficas dep. cónyuges|Catastróficas dep. hijos|Catastróficas (total)|Beneficio total
+ces,legal,din_total,1,Balance dinámico,10.3,228,Aportes personales|Beneficios|Balance actuarial|Saldo cuentas individuales
+ces,legal,din_gas,2,Beneficios del balance dinámico,10.4,229,Retiro del afiliado cesante|Retiro del jubilado|Débito automático por ejecución de garantías|Parte variable del Seguro de Desempleo|Retiro del afiliado voluntario|Derechohabientes|Cruce con obligaciones patronales|Retiro industria azucarera|Retiro por licencia de maternidad o paternidad|Reliquidación por aportes extemporáneos|Beneficios totales
+ces,legal,cor_total,3,Balance corriente,10.5,232,Aporte personal|Beneficios|Balance corriente|Balance capitalizado|Saldo cuentas individuales
+ces,legal,cor_gas,4,Beneficios del balance corriente,10.6,233,Retiro del afiliado cesante|Retiro del jubilado|Débito automático por ejecución de garantías|Parte variable del Seguro de Desempleo|Retiro del afiliado voluntario|Derechohabientes|Cruce con obligaciones patronales|Retiro industria azucarera|Retiro por licencia de maternidad o paternidad|Reliquidación por aportes extemporáneos|Beneficios totales
+ces,pesimista,din_total,1,Balance dinámico,10.8,237,Aportes personales|Beneficios|Balance actuarial|Saldo cuentas individuales
+ces,pesimista,din_gas,2,Beneficios del balance dinámico,10.9,238,Retiro del afiliado cesante|Retiro del jubilado|Débito automático por ejecución de garantías|Parte variable del Seguro de Desempleo|Retiro del afiliado voluntario|Derechohabientes|Cruce con obligaciones patronales|Retiro industria azucarera|Retiro por licencia de maternidad o paternidad|Reliquidación por aportes extemporáneos|Beneficios totales
+ces,pesimista,cor_total,3,Balance corriente,10.10,241,Aporte personal|Beneficios|Balance corriente|Balance capitalizado|Saldo cuentas individuales
+ces,pesimista,cor_gas,4,Beneficios del balance corriente,10.11,242,Retiro del afiliado cesante|Retiro del jubilado|Débito automático por ejecución de garantías|Parte variable del Seguro de Desempleo|Retiro del afiliado voluntario|Derechohabientes|Cruce con obligaciones patronales|Retiro industria azucarera|Retiro por licencia de maternidad o paternidad|Reliquidación por aportes extemporáneos|Beneficios totales
+ces,optimista,din_total,1,Balance dinámico,10.13,246,Aportes personales|Beneficios|Balance actuarial|Saldo cuentas individuales
+ces,optimista,din_gas,2,Beneficios del balance dinámico,10.14,247,Retiro del afiliado cesante|Retiro del jubilado|Débito automático por ejecución de garantías|Parte variable del Seguro de Desempleo|Retiro del afiliado voluntario|Derechohabientes|Cruce con obligaciones patronales|Retiro industria azucarera|Retiro por licencia de maternidad o paternidad|Reliquidación por aportes extemporáneos|Beneficios totales
+ces,optimista,cor_total,3,Balance corriente,10.15,250,Aporte personal|Beneficios|Balance corriente|Balance capitalizado|Saldo cuentas individuales
+ces,optimista,cor_gas,4,Beneficios del balance corriente,10.16,251,Retiro del afiliado cesante|Retiro del jubilado|Débito automático por ejecución de garantías|Parte variable del Seguro de Desempleo|Retiro del afiliado voluntario|Derechohabientes|Cruce con obligaciones patronales|Retiro industria azucarera|Retiro por licencia de maternidad o paternidad|Reliquidación por aportes extemporáneos|Beneficios totales
+ces,reforma_integral,din_total,1,Balance dinámico,11.5,271,Aportes personales|Beneficios|Balance actuarial|Saldo cuentas individuales
+ces,reforma_integral,din_gas,2,Beneficios del balance dinámico,11.6,272,Retiro del afiliado cesante|Retiro del jubilado|Débito automático por ejecución de garantías|Parte variable del Seguro de Desempleo|Retiro del afiliado voluntario|Derechohabientes|Cruce con obligaciones patronales|Retiro industria azucarera|Retiro por licencia de maternidad o paternidad|Reliquidación por aportes extemporáneos|Beneficios totales
+ces,reforma_integral,cor_total,3,Balance corriente,11.7,275,Aporte personal|Beneficios|Balance corriente|Balance capitalizado|Saldo cuentas individuales
+ces,reforma_integral,cor_gas,4,Beneficios del balance corriente,11.8,276,Retiro del afiliado cesante|Retiro del jubilado|Débito automático por ejecución de garantías|Parte variable del Seguro de Desempleo|Retiro del afiliado voluntario|Derechohabientes|Cruce con obligaciones patronales|Retiro industria azucarera|Retiro por licencia de maternidad o paternidad|Reliquidación por aportes extemporáneos|Beneficios totales
+ces,reforma_urgente,din_total,1,Balance dinámico,11.10,280,Aportes personales|Beneficios|Balance actuarial|Saldo cuentas individuales
+ces,reforma_urgente,din_gas,2,Beneficios del balance dinámico,11.11,281,Retiro del afiliado cesante|Retiro del jubilado|Débito automático por ejecución de garantías|Parte variable del Seguro de Desempleo|Retiro del afiliado voluntario|Derechohabientes|Cruce con obligaciones patronales|Retiro industria azucarera|Retiro por licencia de maternidad o paternidad|Reliquidación por aportes extemporáneos|Beneficios totales
+ces,reforma_urgente,cor_total,3,Balance corriente,11.12,284,Aporte personal|Beneficios|Balance corriente|Balance capitalizado|Saldo cuentas individuales
+ces,reforma_urgente,cor_gas,4,Beneficios del balance corriente,11.13,285,Retiro del afiliado cesante|Retiro del jubilado|Débito automático por ejecución de garantías|Parte variable del Seguro de Desempleo|Retiro del afiliado voluntario|Derechohabientes|Cruce con obligaciones patronales|Retiro industria azucarera|Retiro por licencia de maternidad o paternidad|Reliquidación por aportes extemporáneos|Beneficios totales
+des,legal,din_total,1,Balance dinámico,10.2,160,Aportes|Beneficios|Gasto administrativo|Reserva inicial|Balance actuarial
+des,legal,din_gas,2,Beneficios del balance dinámico,10.3,163,Pago 1|Pago 2|Pago 3|Pago 4|Pago 5|Aportes al IVM|Aportes a Salud|Beneficios totales
+des,legal,cor_total,3,Balance corriente,10.4,165,Aportes|Beneficios|Gasto administrativo|Balance corriente|Balance capitalizado
+des,legal,cor_gas,4,Beneficios del balance corriente,10.5,167,Pago 1|Pago 2|Pago 3|Pago 4|Pago 5|Aportes al IVM|Aportes a Salud|Beneficios totales
+des,reforma_integral,din_total,1,Balance dinámico,11.6,181,Aportes|Beneficios|Gasto administrativo|Reserva inicial|Balance actuarial
+des,reforma_integral,din_gas,2,Beneficios del balance dinámico,11.7,183,Pago 1|Pago 2|Pago 3|Pago 4|Pago 5|Aportes al IVM|Aportes a Salud|Beneficios totales
+des,reforma_integral,cor_total,3,Balance corriente,11.8,185,Aportes|Beneficios|Gasto administrativo|Balance corriente|Balance capitalizado
+des,reforma_integral,cor_gas,4,Beneficios del balance corriente,11.9,187,Pago 1|Pago 2|Pago 3|Pago 4|Pago 5|Aportes al IVM|Aportes a Salud|Beneficios totales
+des,reforma_urgente,din_total,1,Balance dinámico,11.12,193,Aportes|Beneficios|Gasto administrativo|Reserva inicial|Balance actuarial
+des,reforma_urgente,din_gas,2,Beneficios del balance dinámico,11.13,196,Pago 1|Pago 2|Pago 3|Pago 4|Pago 5|Aportes al IVM|Aportes a Salud|Beneficios totales
+des,reforma_urgente,cor_total,3,Balance corriente,11.14,198,Aportes|Beneficios|Gasto administrativo|Balance corriente|Balance capitalizado
+des,reforma_urgente,cor_gas,4,Beneficios del balance corriente,11.15,200,Pago 1|Pago 2|Pago 3|Pago 4|Pago 5|Aportes al IVM|Aportes a Salud|Beneficios totales
+ivm,optimista,din_total,1,Balance dinámico,9.15,291,Aportes|Aporte estatal|Excedente gasto administrativo|Beneficios|Gasto administrativo|Reserva inicial|Balance actuarial
+ivm,optimista,din_ing,2,Ingresos del balance dinámico,9.16,292,Afiliados activos|Aporte estatal fiscal|Aporte estatal rezagado 1 año|Aporte estatal rezagado 2 años|Convenio|Excedente pensiones|Excedente DG|Acumulado DG|Ingreso total
+ivm,optimista,din_gas,3,Beneficios del balance dinámico,9.17,293,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Funerales|Gasto administrativo|Gasto total
+ivm,optimista,din_12,4,Doce pensiones regulares (balance dinámico),9.18,294,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,optimista,din_13,5,Décima tercera pensión (balance dinámico),9.19,295,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,optimista,din_14,6,Décima cuarta pensión (balance dinámico),9.20,296,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,optimista,cor_total,7,Balance corriente,9.21,300,Aportes|Aporte estatal|Excedente gasto administrativo|Beneficios|Gasto administrativo|Balance corriente|Balance capitalizado
+ivm,optimista,cor_ing,8,Ingresos del balance corriente,9.22,301,Afiliados activos|Aporte estatal fiscal|Aporte estatal rezagado 1 año|Aporte estatal rezagado 2 años|Convenio|Excedente pensiones|Excedente DG|Acumulado DG|Ingreso total
+ivm,optimista,cor_gas,9,Beneficios del balance corriente,9.23,302,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Funerales|Gasto administrativo|Gasto total
+ivm,optimista,cor_12,10,Doce pensiones regulares (balance corriente),9.24,303,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,optimista,cor_13,11,Décima tercera pensión (balance corriente),9.25,304,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,optimista,cor_14,12,Décima cuarta pensión (balance corriente),9.26,305,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,base,din_total,1,Balance dinámico,9.29,308,Aportes|Aporte estatal|Excedente gasto administrativo|Beneficios|Gasto administrativo|Reserva inicial|Balance actuarial
+ivm,base,din_ing,2,Ingresos del balance dinámico,9.30,309,Afiliados activos|Aporte estatal fiscal|Aporte estatal rezagado 1 año|Aporte estatal rezagado 2 años|Convenio|Excedente pensiones|Excedente DG|Acumulado DG|Ingreso total
+ivm,base,din_gas,3,Beneficios del balance dinámico,9.31,310,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Funerales|Gasto administrativo|Gasto total
+ivm,base,din_12,4,Doce pensiones regulares (balance dinámico),9.32,311,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,base,din_13,5,Décima tercera pensión (balance dinámico),9.33,312,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,base,din_14,6,Décima cuarta pensión (balance dinámico),9.34,313,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,base,cor_total,7,Balance corriente,9.35,317,Aportes|Aporte estatal|Excedente gasto administrativo|Beneficios|Gasto administrativo|Balance corriente|Balance capitalizado
+ivm,base,cor_ing,8,Ingresos del balance corriente,9.36,318,Afiliados activos|Aporte estatal fiscal|Aporte estatal rezagado 1 año|Aporte estatal rezagado 2 años|Convenio|Excedente pensiones|Excedente DG|Acumulado DG|Ingreso total
+ivm,base,cor_gas,9,Beneficios del balance corriente,9.37,319,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Funerales|Gasto administrativo|Gasto total
+ivm,base,cor_12,10,Doce pensiones regulares (balance corriente),9.38,320,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,base,cor_13,11,Décima tercera pensión (balance corriente),9.39,321,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,base,cor_14,12,Décima cuarta pensión (balance corriente),9.40,322,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,pesimista,din_total,1,Balance dinámico,9.43,325,Aportes|Aporte estatal|Excedente gasto administrativo|Beneficios|Gasto administrativo|Reserva inicial|Balance actuarial
+ivm,pesimista,din_ing,2,Ingresos del balance dinámico,9.44,326,Afiliados activos|Aporte estatal fiscal|Aporte estatal rezagado 1 año|Aporte estatal rezagado 2 años|Convenio|Excedente pensiones|Excedente DG|Acumulado DG|Ingreso total
+ivm,pesimista,din_gas,3,Beneficios del balance dinámico,9.45,327,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Funerales|Gasto administrativo|Gasto total
+ivm,pesimista,din_12,4,Doce pensiones regulares (balance dinámico),9.46,328,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,pesimista,din_13,5,Décima tercera pensión (balance dinámico),9.47,329,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,pesimista,din_14,6,Décima cuarta pensión (balance dinámico),9.48,330,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,pesimista,cor_total,7,Balance corriente,9.49,334,Aportes|Aporte estatal|Excedente gasto administrativo|Beneficios|Gasto administrativo|Balance corriente|Balance capitalizado
+ivm,pesimista,cor_ing,8,Ingresos del balance corriente,9.50,335,Afiliados activos|Aporte estatal fiscal|Aporte estatal rezagado 1 año|Aporte estatal rezagado 2 años|Convenio|Excedente pensiones|Excedente DG|Acumulado DG|Ingreso total
+ivm,pesimista,cor_gas,9,Beneficios del balance corriente,9.51,336,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Funerales|Gasto administrativo|Gasto total
+ivm,pesimista,cor_12,10,Doce pensiones regulares (balance corriente),9.52,337,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,pesimista,cor_13,11,Décima tercera pensión (balance corriente),9.53,338,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,pesimista,cor_14,12,Décima cuarta pensión (balance corriente),9.54,339,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,legal,din_total,1,Balance dinámico,9.57,342,Aportes|Aporte estatal|Excedente gasto administrativo|Beneficios|Gasto administrativo|Reserva inicial|Balance actuarial
+ivm,legal,din_ing,2,Ingresos del balance dinámico,9.58,343,Afiliados activos|Aporte estatal fiscal|Aporte estatal rezagado 1 año|Aporte estatal rezagado 2 años|Convenio|Excedente pensiones|Excedente DG|Acumulado DG|Ingreso total
+ivm,legal,din_gas,3,Beneficios del balance dinámico,9.59,344,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Funerales|Gasto administrativo|Gasto total
+ivm,legal,din_12,4,Doce pensiones regulares (balance dinámico),9.60,345,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,legal,din_13,5,Décima tercera pensión (balance dinámico),9.61,346,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,legal,din_14,6,Décima cuarta pensión (balance dinámico),9.62,347,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,legal,cor_total,7,Balance corriente,9.63,351,Aportes|Aporte estatal|Excedente gasto administrativo|Beneficios|Gasto administrativo|Balance corriente|Balance capitalizado
+ivm,legal,cor_ing,8,Ingresos del balance corriente,9.64,352,Afiliados activos|Aporte estatal fiscal|Aporte estatal rezagado 1 año|Aporte estatal rezagado 2 años|Convenio|Excedente pensiones|Excedente DG|Acumulado DG|Ingreso total
+ivm,legal,cor_gas,9,Beneficios del balance corriente,9.65,353,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Funerales|Gasto administrativo|Gasto total
+ivm,legal,cor_12,10,Doce pensiones regulares (balance corriente),9.66,354,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,legal,cor_13,11,Décima tercera pensión (balance corriente),9.67,355,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,legal,cor_14,12,Décima cuarta pensión (balance corriente),9.68,356,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,reforma_integral,din_total,1,Balance dinámico,10.28,495,Aportes|Aporte estatal|Excedente gasto administrativo|Beneficios|Gasto administrativo|Reserva inicial|Balance actuarial
+ivm,reforma_integral,din_ing,2,Ingresos del balance dinámico,10.29,496,Afiliados activos|Aporte estatal fiscal|Aporte estatal rezagado 1 año|Aporte estatal rezagado 2 años|Convenio|Excedente pensiones|Excedente DG|Acumulado DG|Ingreso total
+ivm,reforma_integral,din_gas,3,Beneficios del balance dinámico,10.30,497,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Funerales|Gasto administrativo|Gasto total
+ivm,reforma_integral,din_12,4,Doce pensiones regulares (balance dinámico),10.31,498,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,reforma_integral,din_13,5,Décima tercera pensión (balance dinámico),10.32,499,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,reforma_integral,din_14,6,Décima cuarta pensión (balance dinámico),10.33,500,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,reforma_integral,cor_total,7,Balance corriente,10.34,504,Aportes|Aporte estatal|Excedente gasto administrativo|Beneficios|Gasto administrativo|Balance corriente|Balance capitalizado
+ivm,reforma_integral,cor_ing,8,Ingresos del balance corriente,10.35,505,Afiliados activos|Aporte estatal fiscal|Aporte estatal rezagado 1 año|Aporte estatal rezagado 2 años|Convenio|Excedente pensiones|Excedente DG|Acumulado DG|Ingreso total
+ivm,reforma_integral,cor_gas,9,Beneficios del balance corriente,10.36,506,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Funerales|Gasto administrativo|Gasto total
+ivm,reforma_integral,cor_12,10,Doce pensiones regulares (balance corriente),10.37,507,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,reforma_integral,cor_13,11,Décima tercera pensión (balance corriente),10.38,508,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,reforma_integral,cor_14,12,Décima cuarta pensión (balance corriente),10.39,509,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,reforma_urgente,din_total,1,Balance dinámico,10.46,526,Aportes|Aporte estatal|Excedente gasto administrativo|Beneficios|Gasto administrativo|Reserva inicial|Balance actuarial
+ivm,reforma_urgente,din_ing,2,Ingresos del balance dinámico,10.47,527,Afiliados activos|Aporte estatal fiscal|Aporte estatal rezagado 1 año|Aporte estatal rezagado 2 años|Convenio|Excedente pensiones|Excedente DG|Acumulado DG|Ingreso total
+ivm,reforma_urgente,din_gas,3,Beneficios del balance dinámico,10.48,528,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Funerales|Gasto administrativo|Gasto total
+ivm,reforma_urgente,din_12,4,Doce pensiones regulares (balance dinámico),10.49,529,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,reforma_urgente,din_13,5,Décima tercera pensión (balance dinámico),10.50,530,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,reforma_urgente,din_14,6,Décima cuarta pensión (balance dinámico),10.51,531,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,reforma_urgente,cor_total,7,Balance corriente,10.52,535,Aportes|Aporte estatal|Excedente gasto administrativo|Beneficios|Gasto administrativo|Balance corriente|Balance capitalizado
+ivm,reforma_urgente,cor_ing,8,Ingresos del balance corriente,10.53,536,Afiliados activos|Aporte estatal fiscal|Aporte estatal rezagado 1 año|Aporte estatal rezagado 2 años|Convenio|Excedente pensiones|Excedente DG|Acumulado DG|Ingreso total
+ivm,reforma_urgente,cor_gas,9,Beneficios del balance corriente,10.54,537,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Funerales|Gasto administrativo|Gasto total
+ivm,reforma_urgente,cor_12,10,Doce pensiones regulares (balance corriente),10.55,538,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,reforma_urgente,cor_13,11,Décima tercera pensión (balance corriente),10.56,539,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,reforma_urgente,cor_14,12,Décima cuarta pensión (balance corriente),10.57,540,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,reforma_comision,din_total,1,Balance dinámico,10.61,548,Aportes|Aporte estatal|Excedente gasto administrativo|Beneficios|Gasto administrativo|Reserva inicial|Balance actuarial
+ivm,reforma_comision,din_ing,2,Ingresos del balance dinámico,10.62,549,Afiliados activos|Aporte estatal fiscal|Aporte estatal rezagado 1 año|Aporte estatal rezagado 2 años|Convenio|Excedente pensiones|Excedente DG|Acumulado DG|Ingreso total
+ivm,reforma_comision,din_gas,3,Beneficios del balance dinámico,10.63,550,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Funerales|Gasto administrativo|Gasto total
+ivm,reforma_comision,din_12,4,Doce pensiones regulares (balance dinámico),10.64,551,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,reforma_comision,din_13,5,Décima tercera pensión (balance dinámico),10.65,552,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,reforma_comision,din_14,6,Décima cuarta pensión (balance dinámico),10.66,553,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,reforma_comision,cor_total,7,Balance corriente,10.67,556,Aportes|Aporte estatal|Excedente gasto administrativo|Beneficios|Gasto administrativo|Balance corriente|Balance capitalizado
+ivm,reforma_comision,cor_ing,8,Ingresos del balance corriente,10.68,557,Afiliados activos|Aporte estatal fiscal|Aporte estatal rezagado 1 año|Aporte estatal rezagado 2 años|Convenio|Excedente pensiones|Excedente DG|Acumulado DG|Ingreso total
+ivm,reforma_comision,cor_gas,9,Beneficios del balance corriente,10.69,558,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Funerales|Gasto administrativo|Gasto total
+ivm,reforma_comision,cor_12,10,Doce pensiones regulares (balance corriente),10.70,559,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,reforma_comision,cor_13,11,Décima tercera pensión (balance corriente),10.71,560,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,reforma_comision,cor_14,12,Décima cuarta pensión (balance corriente),10.72,561,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_csd,din_total,1,Balance dinámico,C.3,589,Aportes|Aporte estatal|Excedente gasto administrativo|Beneficios|Gasto administrativo|Reserva inicial|Balance actuarial
+ivm,ri_sin_csd,din_ing,2,Ingresos del balance dinámico,C.4,590,Afiliados activos|Aporte estatal fiscal|Aporte estatal rezagado 1 año|Aporte estatal rezagado 2 años|Convenio|Excedente pensiones|Excedente DG|Acumulado DG|Ingreso total
+ivm,ri_sin_csd,din_gas,3,Beneficios del balance dinámico,C.5,591,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Funerales|Gasto administrativo|Gasto total
+ivm,ri_sin_csd,din_12,4,Doce pensiones regulares (balance dinámico),C.6,592,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_csd,din_13,5,Décima tercera pensión (balance dinámico),C.7,593,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_csd,din_14,6,Décima cuarta pensión (balance dinámico),C.8,594,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_csd,cor_total,7,Balance corriente,C.9,597,Aportes|Aporte estatal|Excedente gasto administrativo|Beneficios|Gasto administrativo|Balance corriente|Balance capitalizado
+ivm,ri_sin_csd,cor_ing,8,Ingresos del balance corriente,C.10,598,Afiliados activos|Aporte estatal fiscal|Aporte estatal rezagado 1 año|Aporte estatal rezagado 2 años|Convenio|Excedente pensiones|Excedente DG|Acumulado DG|Ingreso total
+ivm,ri_sin_csd,cor_gas,9,Beneficios del balance corriente,C.11,599,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Funerales|Gasto administrativo|Gasto total
+ivm,ri_sin_csd,cor_12,10,Doce pensiones regulares (balance corriente),C.12,600,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_csd,cor_13,11,Décima tercera pensión (balance corriente),C.13,601,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_csd,cor_14,12,Décima cuarta pensión (balance corriente),C.14,602,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_rec_aportes,din_total,1,Balance dinámico,C.17,606,Aportes|Aporte estatal|Excedente gasto administrativo|Beneficios|Gasto administrativo|Reserva inicial|Balance actuarial
+ivm,ri_sin_rec_aportes,din_ing,2,Ingresos del balance dinámico,C.18,607,Afiliados activos|Aporte estatal fiscal|Aporte estatal rezagado 1 año|Aporte estatal rezagado 2 años|Convenio|Excedente pensiones|Excedente DG|Acumulado DG|Ingreso total
+ivm,ri_sin_rec_aportes,din_gas,3,Beneficios del balance dinámico,C.19,608,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Funerales|Gasto administrativo|Gasto total
+ivm,ri_sin_rec_aportes,din_12,4,Doce pensiones regulares (balance dinámico),C.20,609,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_rec_aportes,din_13,5,Décima tercera pensión (balance dinámico),C.21,610,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_rec_aportes,din_14,6,Décima cuarta pensión (balance dinámico),C.22,611,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_rec_aportes,cor_total,7,Balance corriente,C.23,614,Aportes|Aporte estatal|Excedente gasto administrativo|Beneficios|Gasto administrativo|Balance corriente|Balance capitalizado
+ivm,ri_sin_rec_aportes,cor_ing,8,Ingresos del balance corriente,C.24,615,Afiliados activos|Aporte estatal fiscal|Aporte estatal rezagado 1 año|Aporte estatal rezagado 2 años|Convenio|Excedente pensiones|Excedente DG|Acumulado DG|Ingreso total
+ivm,ri_sin_rec_aportes,cor_gas,9,Beneficios del balance corriente,C.25,616,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Funerales|Gasto administrativo|Gasto total
+ivm,ri_sin_rec_aportes,cor_12,10,Doce pensiones regulares (balance corriente),C.26,617,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_rec_aportes,cor_13,11,Décima tercera pensión (balance corriente),C.27,618,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_rec_aportes,cor_14,12,Décima cuarta pensión (balance corriente),C.28,619,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_decimos,din_total,1,Balance dinámico,C.31,623,Aportes|Aporte estatal|Excedente gasto administrativo|Beneficios|Gasto administrativo|Reserva inicial|Balance actuarial
+ivm,ri_sin_decimos,din_ing,2,Ingresos del balance dinámico,C.32,624,Afiliados activos|Aporte estatal fiscal|Aporte estatal rezagado 1 año|Aporte estatal rezagado 2 años|Convenio|Excedente pensiones|Excedente DG|Acumulado DG|Ingreso total
+ivm,ri_sin_decimos,din_gas,3,Beneficios del balance dinámico,C.33,625,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Funerales|Gasto administrativo|Gasto total
+ivm,ri_sin_decimos,din_12,4,Doce pensiones regulares (balance dinámico),C.34,626,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_decimos,din_13,5,Décima tercera pensión (balance dinámico),C.35,627,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_decimos,din_14,6,Décima cuarta pensión (balance dinámico),C.36,628,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_decimos,cor_total,7,Balance corriente,C.37,631,Aportes|Aporte estatal|Excedente gasto administrativo|Beneficios|Gasto administrativo|Balance corriente|Balance capitalizado
+ivm,ri_sin_decimos,cor_ing,8,Ingresos del balance corriente,C.38,632,Afiliados activos|Aporte estatal fiscal|Aporte estatal rezagado 1 año|Aporte estatal rezagado 2 años|Convenio|Excedente pensiones|Excedente DG|Acumulado DG|Ingreso total
+ivm,ri_sin_decimos,cor_gas,9,Beneficios del balance corriente,C.39,633,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Funerales|Gasto administrativo|Gasto total
+ivm,ri_sin_decimos,cor_12,10,Doce pensiones regulares (balance corriente),C.40,634,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_decimos,cor_13,11,Décima tercera pensión (balance corriente),C.41,635,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_decimos,cor_14,12,Décima cuarta pensión (balance corriente),C.42,636,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_fondos_reserva,din_total,1,Balance dinámico,C.45,640,Aportes|Aporte estatal|Excedente gasto administrativo|Beneficios|Gasto administrativo|Reserva inicial|Balance actuarial
+ivm,ri_sin_fondos_reserva,din_ing,2,Ingresos del balance dinámico,C.46,641,Afiliados activos|Aporte estatal fiscal|Aporte estatal rezagado 1 año|Aporte estatal rezagado 2 años|Convenio|Excedente pensiones|Excedente DG|Acumulado DG|Ingreso total
+ivm,ri_sin_fondos_reserva,din_gas,3,Beneficios del balance dinámico,C.47,642,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Funerales|Gasto administrativo|Gasto total
+ivm,ri_sin_fondos_reserva,din_12,4,Doce pensiones regulares (balance dinámico),C.48,643,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_fondos_reserva,din_13,5,Décima tercera pensión (balance dinámico),C.49,644,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_fondos_reserva,din_14,6,Décima cuarta pensión (balance dinámico),C.50,645,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_fondos_reserva,cor_total,7,Balance corriente,C.51,648,Aportes|Aporte estatal|Excedente gasto administrativo|Beneficios|Gasto administrativo|Balance corriente|Balance capitalizado
+ivm,ri_sin_fondos_reserva,cor_ing,8,Ingresos del balance corriente,C.52,649,Afiliados activos|Aporte estatal fiscal|Aporte estatal rezagado 1 año|Aporte estatal rezagado 2 años|Convenio|Excedente pensiones|Excedente DG|Acumulado DG|Ingreso total
+ivm,ri_sin_fondos_reserva,cor_gas,9,Beneficios del balance corriente,C.53,650,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Funerales|Gasto administrativo|Gasto total
+ivm,ri_sin_fondos_reserva,cor_12,10,Doce pensiones regulares (balance corriente),C.54,651,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_fondos_reserva,cor_13,11,Décima tercera pensión (balance corriente),C.55,652,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_fondos_reserva,cor_14,12,Décima cuarta pensión (balance corriente),C.56,653,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_utilidades,din_total,1,Balance dinámico,C.59,657,Aportes|Aporte estatal|Excedente gasto administrativo|Beneficios|Gasto administrativo|Reserva inicial|Balance actuarial
+ivm,ri_sin_utilidades,din_ing,2,Ingresos del balance dinámico,C.60,658,Afiliados activos|Aporte estatal fiscal|Aporte estatal rezagado 1 año|Aporte estatal rezagado 2 años|Convenio|Excedente pensiones|Excedente DG|Acumulado DG|Ingreso total
+ivm,ri_sin_utilidades,din_gas,3,Beneficios del balance dinámico,C.61,659,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Funerales|Gasto administrativo|Gasto total
+ivm,ri_sin_utilidades,din_12,4,Doce pensiones regulares (balance dinámico),C.62,660,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_utilidades,din_13,5,Décima tercera pensión (balance dinámico),C.63,661,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_utilidades,din_14,6,Décima cuarta pensión (balance dinámico),C.64,662,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_utilidades,cor_total,7,Balance corriente,C.65,665,Aportes|Aporte estatal|Excedente gasto administrativo|Beneficios|Gasto administrativo|Balance corriente|Balance capitalizado
+ivm,ri_sin_utilidades,cor_ing,8,Ingresos del balance corriente,C.66,666,Afiliados activos|Aporte estatal fiscal|Aporte estatal rezagado 1 año|Aporte estatal rezagado 2 años|Convenio|Excedente pensiones|Excedente DG|Acumulado DG|Ingreso total
+ivm,ri_sin_utilidades,cor_gas,9,Beneficios del balance corriente,C.67,667,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Funerales|Gasto administrativo|Gasto total
+ivm,ri_sin_utilidades,cor_12,10,Doce pensiones regulares (balance corriente),C.68,668,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_utilidades,cor_13,11,Décima tercera pensión (balance corriente),C.69,669,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_utilidades,cor_14,12,Décima cuarta pensión (balance corriente),C.70,670,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_rev_aportes,din_total,1,Balance dinámico,C.73,674,Aportes|Aporte estatal|Excedente gasto administrativo|Beneficios|Gasto administrativo|Reserva inicial|Balance actuarial
+ivm,ri_sin_rev_aportes,din_ing,2,Ingresos del balance dinámico,C.74,675,Afiliados activos|Aporte estatal fiscal|Aporte estatal rezagado 1 año|Aporte estatal rezagado 2 años|Convenio|Excedente pensiones|Excedente DG|Acumulado DG|Ingreso total
+ivm,ri_sin_rev_aportes,din_gas,3,Beneficios del balance dinámico,C.75,676,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Funerales|Gasto administrativo|Gasto total
+ivm,ri_sin_rev_aportes,din_12,4,Doce pensiones regulares (balance dinámico),C.76,677,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_rev_aportes,din_13,5,Décima tercera pensión (balance dinámico),C.77,678,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_rev_aportes,din_14,6,Décima cuarta pensión (balance dinámico),C.78,679,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_rev_aportes,cor_total,7,Balance corriente,C.79,682,Aportes|Aporte estatal|Excedente gasto administrativo|Beneficios|Gasto administrativo|Balance corriente|Balance capitalizado
+ivm,ri_sin_rev_aportes,cor_ing,8,Ingresos del balance corriente,C.80,683,Afiliados activos|Aporte estatal fiscal|Aporte estatal rezagado 1 año|Aporte estatal rezagado 2 años|Convenio|Excedente pensiones|Excedente DG|Acumulado DG|Ingreso total
+ivm,ri_sin_rev_aportes,cor_gas,9,Beneficios del balance corriente,C.81,684,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Funerales|Gasto administrativo|Gasto total
+ivm,ri_sin_rev_aportes,cor_12,10,Doce pensiones regulares (balance corriente),C.82,685,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_rev_aportes,cor_13,11,Décima tercera pensión (balance corriente),C.83,686,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_rev_aportes,cor_14,12,Décima cuarta pensión (balance corriente),C.84,687,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_base_calculo,din_total,1,Balance dinámico,C.87,691,Aportes|Aporte estatal|Excedente gasto administrativo|Beneficios|Gasto administrativo|Reserva inicial|Balance actuarial
+ivm,ri_sin_base_calculo,din_ing,2,Ingresos del balance dinámico,C.88,692,Afiliados activos|Aporte estatal fiscal|Aporte estatal rezagado 1 año|Aporte estatal rezagado 2 años|Convenio|Excedente pensiones|Excedente DG|Acumulado DG|Ingreso total
+ivm,ri_sin_base_calculo,din_gas,3,Beneficios del balance dinámico,C.89,693,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Funerales|Gasto administrativo|Gasto total
+ivm,ri_sin_base_calculo,din_12,4,Doce pensiones regulares (balance dinámico),C.90,694,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_base_calculo,din_13,5,Décima tercera pensión (balance dinámico),C.91,695,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_base_calculo,din_14,6,Décima cuarta pensión (balance dinámico),C.92,696,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_base_calculo,cor_total,7,Balance corriente,C.93,699,Aportes|Aporte estatal|Excedente gasto administrativo|Beneficios|Gasto administrativo|Balance corriente|Balance capitalizado
+ivm,ri_sin_base_calculo,cor_ing,8,Ingresos del balance corriente,C.94,700,Afiliados activos|Aporte estatal fiscal|Aporte estatal rezagado 1 año|Aporte estatal rezagado 2 años|Convenio|Excedente pensiones|Excedente DG|Acumulado DG|Ingreso total
+ivm,ri_sin_base_calculo,cor_gas,9,Beneficios del balance corriente,C.95,701,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Funerales|Gasto administrativo|Gasto total
+ivm,ri_sin_base_calculo,cor_12,10,Doce pensiones regulares (balance corriente),C.96,702,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_base_calculo,cor_13,11,Décima tercera pensión (balance corriente),C.97,703,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_base_calculo,cor_14,12,Décima cuarta pensión (balance corriente),C.98,704,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_coeficiente,din_total,1,Balance dinámico,C.101,708,Aportes|Aporte estatal|Excedente gasto administrativo|Beneficios|Gasto administrativo|Reserva inicial|Balance actuarial
+ivm,ri_sin_coeficiente,din_ing,2,Ingresos del balance dinámico,C.102,709,Afiliados activos|Aporte estatal fiscal|Aporte estatal rezagado 1 año|Aporte estatal rezagado 2 años|Convenio|Excedente pensiones|Excedente DG|Acumulado DG|Ingreso total
+ivm,ri_sin_coeficiente,din_gas,3,Beneficios del balance dinámico,C.103,710,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Funerales|Gasto administrativo|Gasto total
+ivm,ri_sin_coeficiente,din_12,4,Doce pensiones regulares (balance dinámico),C.104,711,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_coeficiente,din_13,5,Décima tercera pensión (balance dinámico),C.105,712,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_coeficiente,din_14,6,Décima cuarta pensión (balance dinámico),C.106,713,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_coeficiente,cor_total,7,Balance corriente,C.107,716,Aportes|Aporte estatal|Excedente gasto administrativo|Beneficios|Gasto administrativo|Balance corriente|Balance capitalizado
+ivm,ri_sin_coeficiente,cor_ing,8,Ingresos del balance corriente,C.108,717,Afiliados activos|Aporte estatal fiscal|Aporte estatal rezagado 1 año|Aporte estatal rezagado 2 años|Convenio|Excedente pensiones|Excedente DG|Acumulado DG|Ingreso total
+ivm,ri_sin_coeficiente,cor_gas,9,Beneficios del balance corriente,C.109,718,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Funerales|Gasto administrativo|Gasto total
+ivm,ri_sin_coeficiente,cor_12,10,Doce pensiones regulares (balance corriente),C.110,719,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_coeficiente,cor_13,11,Décima tercera pensión (balance corriente),C.111,720,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_coeficiente,cor_14,12,Décima cuarta pensión (balance corriente),C.112,721,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_maximas,din_total,1,Balance dinámico,C.115,725,Aportes|Aporte estatal|Excedente gasto administrativo|Beneficios|Gasto administrativo|Reserva inicial|Balance actuarial
+ivm,ri_sin_maximas,din_ing,2,Ingresos del balance dinámico,C.116,726,Afiliados activos|Aporte estatal fiscal|Aporte estatal rezagado 1 año|Aporte estatal rezagado 2 años|Convenio|Excedente pensiones|Excedente DG|Acumulado DG|Ingreso total
+ivm,ri_sin_maximas,din_gas,3,Beneficios del balance dinámico,C.117,727,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Funerales|Gasto administrativo|Gasto total
+ivm,ri_sin_maximas,din_12,4,Doce pensiones regulares (balance dinámico),C.118,728,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_maximas,din_13,5,Décima tercera pensión (balance dinámico),C.119,729,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_maximas,din_14,6,Décima cuarta pensión (balance dinámico),C.120,730,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_maximas,cor_total,7,Balance corriente,C.121,733,Aportes|Aporte estatal|Excedente gasto administrativo|Beneficios|Gasto administrativo|Balance corriente|Balance capitalizado
+ivm,ri_sin_maximas,cor_ing,8,Ingresos del balance corriente,C.122,734,Afiliados activos|Aporte estatal fiscal|Aporte estatal rezagado 1 año|Aporte estatal rezagado 2 años|Convenio|Excedente pensiones|Excedente DG|Acumulado DG|Ingreso total
+ivm,ri_sin_maximas,cor_gas,9,Beneficios del balance corriente,C.123,735,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Funerales|Gasto administrativo|Gasto total
+ivm,ri_sin_maximas,cor_12,10,Doce pensiones regulares (balance corriente),C.124,736,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_maximas,cor_13,11,Décima tercera pensión (balance corriente),C.125,737,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_maximas,cor_14,12,Décima cuarta pensión (balance corriente),C.126,738,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_rev_pensiones,din_total,1,Balance dinámico,C.129,742,Aportes|Aporte estatal|Excedente gasto administrativo|Beneficios|Gasto administrativo|Reserva inicial|Balance actuarial
+ivm,ri_sin_rev_pensiones,din_ing,2,Ingresos del balance dinámico,C.130,743,Afiliados activos|Aporte estatal fiscal|Aporte estatal rezagado 1 año|Aporte estatal rezagado 2 años|Convenio|Excedente pensiones|Excedente DG|Acumulado DG|Ingreso total
+ivm,ri_sin_rev_pensiones,din_gas,3,Beneficios del balance dinámico,C.131,744,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Funerales|Gasto administrativo|Gasto total
+ivm,ri_sin_rev_pensiones,din_12,4,Doce pensiones regulares (balance dinámico),C.132,745,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_rev_pensiones,din_13,5,Décima tercera pensión (balance dinámico),C.133,746,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_rev_pensiones,din_14,6,Décima cuarta pensión (balance dinámico),C.134,747,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_rev_pensiones,cor_total,7,Balance corriente,C.135,750,Aportes|Aporte estatal|Excedente gasto administrativo|Beneficios|Gasto administrativo|Balance corriente|Balance capitalizado
+ivm,ri_sin_rev_pensiones,cor_ing,8,Ingresos del balance corriente,C.136,751,Afiliados activos|Aporte estatal fiscal|Aporte estatal rezagado 1 año|Aporte estatal rezagado 2 años|Convenio|Excedente pensiones|Excedente DG|Acumulado DG|Ingreso total
+ivm,ri_sin_rev_pensiones,cor_gas,9,Beneficios del balance corriente,C.137,752,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Funerales|Gasto administrativo|Gasto total
+ivm,ri_sin_rev_pensiones,cor_12,10,Doce pensiones regulares (balance corriente),C.138,753,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_rev_pensiones,cor_13,11,Décima tercera pensión (balance corriente),C.139,754,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_rev_pensiones,cor_14,12,Décima cuarta pensión (balance corriente),C.140,755,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_independientes,din_total,1,Balance dinámico,C.143,759,Aportes|Aporte estatal|Excedente gasto administrativo|Beneficios|Gasto administrativo|Reserva inicial|Balance actuarial
+ivm,ri_sin_independientes,din_ing,2,Ingresos del balance dinámico,C.144,760,Afiliados activos|Aporte estatal fiscal|Aporte estatal rezagado 1 año|Aporte estatal rezagado 2 años|Convenio|Excedente pensiones|Excedente DG|Acumulado DG|Ingreso total
+ivm,ri_sin_independientes,din_gas,3,Beneficios del balance dinámico,C.145,761,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Funerales|Gasto administrativo|Gasto total
+ivm,ri_sin_independientes,din_12,4,Doce pensiones regulares (balance dinámico),C.146,762,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_independientes,din_13,5,Décima tercera pensión (balance dinámico),C.147,763,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_independientes,din_14,6,Décima cuarta pensión (balance dinámico),C.148,764,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_independientes,cor_total,7,Balance corriente,C.149,767,Aportes|Aporte estatal|Excedente gasto administrativo|Beneficios|Gasto administrativo|Balance corriente|Balance capitalizado
+ivm,ri_sin_independientes,cor_ing,8,Ingresos del balance corriente,C.150,768,Afiliados activos|Aporte estatal fiscal|Aporte estatal rezagado 1 año|Aporte estatal rezagado 2 años|Convenio|Excedente pensiones|Excedente DG|Acumulado DG|Ingreso total
+ivm,ri_sin_independientes,cor_gas,9,Beneficios del balance corriente,C.151,769,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Funerales|Gasto administrativo|Gasto total
+ivm,ri_sin_independientes,cor_12,10,Doce pensiones regulares (balance corriente),C.152,770,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_independientes,cor_13,11,Décima tercera pensión (balance corriente),C.153,771,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_independientes,cor_14,12,Décima cuarta pensión (balance corriente),C.154,772,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_inclusivos,din_total,1,Balance dinámico,C.157,776,Aportes|Aporte estatal|Excedente gasto administrativo|Beneficios|Gasto administrativo|Reserva inicial|Balance actuarial
+ivm,ri_sin_inclusivos,din_ing,2,Ingresos del balance dinámico,C.158,777,Afiliados activos|Aporte estatal fiscal|Aporte estatal rezagado 1 año|Aporte estatal rezagado 2 años|Convenio|Excedente pensiones|Excedente DG|Acumulado DG|Ingreso total
+ivm,ri_sin_inclusivos,din_gas,3,Beneficios del balance dinámico,C.159,778,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Funerales|Gasto administrativo|Gasto total
+ivm,ri_sin_inclusivos,din_12,4,Doce pensiones regulares (balance dinámico),C.160,779,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_inclusivos,din_13,5,Décima tercera pensión (balance dinámico),C.161,780,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_inclusivos,din_14,6,Décima cuarta pensión (balance dinámico),C.162,781,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_inclusivos,cor_total,7,Balance corriente,C.163,784,Aportes|Aporte estatal|Excedente gasto administrativo|Beneficios|Gasto administrativo|Balance corriente|Balance capitalizado
+ivm,ri_sin_inclusivos,cor_ing,8,Ingresos del balance corriente,C.164,785,Afiliados activos|Aporte estatal fiscal|Aporte estatal rezagado 1 año|Aporte estatal rezagado 2 años|Convenio|Excedente pensiones|Excedente DG|Acumulado DG|Ingreso total
+ivm,ri_sin_inclusivos,cor_gas,9,Beneficios del balance corriente,C.165,786,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Funerales|Gasto administrativo|Gasto total
+ivm,ri_sin_inclusivos,cor_12,10,Doce pensiones regulares (balance corriente),C.166,787,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_inclusivos,cor_13,11,Décima tercera pensión (balance corriente),C.167,788,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_inclusivos,cor_14,12,Décima cuarta pensión (balance corriente),C.168,789,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_extension,din_total,1,Balance dinámico,C.171,793,Aportes|Aporte estatal|Excedente gasto administrativo|Beneficios|Gasto administrativo|Reserva inicial|Balance actuarial
+ivm,ri_sin_extension,din_ing,2,Ingresos del balance dinámico,C.172,794,Afiliados activos|Aporte estatal fiscal|Aporte estatal rezagado 1 año|Aporte estatal rezagado 2 años|Convenio|Excedente pensiones|Excedente DG|Acumulado DG|Ingreso total
+ivm,ri_sin_extension,din_gas,3,Beneficios del balance dinámico,C.173,795,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Funerales|Gasto administrativo|Gasto total
+ivm,ri_sin_extension,din_12,4,Doce pensiones regulares (balance dinámico),C.174,796,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_extension,din_13,5,Décima tercera pensión (balance dinámico),C.175,797,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_extension,din_14,6,Décima cuarta pensión (balance dinámico),C.176,798,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_extension,cor_total,7,Balance corriente,C.177,801,Aportes|Aporte estatal|Excedente gasto administrativo|Beneficios|Gasto administrativo|Balance corriente|Balance capitalizado
+ivm,ri_sin_extension,cor_ing,8,Ingresos del balance corriente,C.178,802,Afiliados activos|Aporte estatal fiscal|Aporte estatal rezagado 1 año|Aporte estatal rezagado 2 años|Convenio|Excedente pensiones|Excedente DG|Acumulado DG|Ingreso total
+ivm,ri_sin_extension,cor_gas,9,Beneficios del balance corriente,C.179,803,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Funerales|Gasto administrativo|Gasto total
+ivm,ri_sin_extension,cor_12,10,Doce pensiones regulares (balance corriente),C.180,804,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_extension,cor_13,11,Décima tercera pensión (balance corriente),C.181,805,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_extension,cor_14,12,Décima cuarta pensión (balance corriente),C.182,806,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_discapacidad,din_total,1,Balance dinámico,C.185,810,Aportes|Aporte estatal|Excedente gasto administrativo|Beneficios|Gasto administrativo|Reserva inicial|Balance actuarial
+ivm,ri_sin_discapacidad,din_ing,2,Ingresos del balance dinámico,C.186,811,Afiliados activos|Aporte estatal fiscal|Aporte estatal rezagado 1 año|Aporte estatal rezagado 2 años|Convenio|Excedente pensiones|Excedente DG|Acumulado DG|Ingreso total
+ivm,ri_sin_discapacidad,din_gas,3,Beneficios del balance dinámico,C.187,812,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Funerales|Gasto administrativo|Gasto total
+ivm,ri_sin_discapacidad,din_12,4,Doce pensiones regulares (balance dinámico),C.188,813,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_discapacidad,din_13,5,Décima tercera pensión (balance dinámico),C.189,814,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_discapacidad,din_14,6,Décima cuarta pensión (balance dinámico),C.190,815,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_discapacidad,cor_total,7,Balance corriente,C.191,818,Aportes|Aporte estatal|Excedente gasto administrativo|Beneficios|Gasto administrativo|Balance corriente|Balance capitalizado
+ivm,ri_sin_discapacidad,cor_ing,8,Ingresos del balance corriente,C.192,819,Afiliados activos|Aporte estatal fiscal|Aporte estatal rezagado 1 año|Aporte estatal rezagado 2 años|Convenio|Excedente pensiones|Excedente DG|Acumulado DG|Ingreso total
+ivm,ri_sin_discapacidad,cor_gas,9,Beneficios del balance corriente,C.193,820,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Funerales|Gasto administrativo|Gasto total
+ivm,ri_sin_discapacidad,cor_12,10,Doce pensiones regulares (balance corriente),C.194,821,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_discapacidad,cor_13,11,Décima tercera pensión (balance corriente),C.195,822,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_discapacidad,cor_14,12,Décima cuarta pensión (balance corriente),C.196,823,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_orfandad,din_total,1,Balance dinámico,C.199,827,Aportes|Aporte estatal|Excedente gasto administrativo|Beneficios|Gasto administrativo|Reserva inicial|Balance actuarial
+ivm,ri_sin_orfandad,din_ing,2,Ingresos del balance dinámico,C.200,828,Afiliados activos|Aporte estatal fiscal|Aporte estatal rezagado 1 año|Aporte estatal rezagado 2 años|Convenio|Excedente pensiones|Excedente DG|Acumulado DG|Ingreso total
+ivm,ri_sin_orfandad,din_gas,3,Beneficios del balance dinámico,C.201,829,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Funerales|Gasto administrativo|Gasto total
+ivm,ri_sin_orfandad,din_12,4,Doce pensiones regulares (balance dinámico),C.202,830,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_orfandad,din_13,5,Décima tercera pensión (balance dinámico),C.203,831,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_orfandad,din_14,6,Décima cuarta pensión (balance dinámico),C.204,832,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_orfandad,cor_total,7,Balance corriente,C.205,835,Aportes|Aporte estatal|Excedente gasto administrativo|Beneficios|Gasto administrativo|Balance corriente|Balance capitalizado
+ivm,ri_sin_orfandad,cor_ing,8,Ingresos del balance corriente,C.206,836,Afiliados activos|Aporte estatal fiscal|Aporte estatal rezagado 1 año|Aporte estatal rezagado 2 años|Convenio|Excedente pensiones|Excedente DG|Acumulado DG|Ingreso total
+ivm,ri_sin_orfandad,cor_gas,9,Beneficios del balance corriente,C.207,837,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Funerales|Gasto administrativo|Gasto total
+ivm,ri_sin_orfandad,cor_12,10,Doce pensiones regulares (balance corriente),C.208,838,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_orfandad,cor_13,11,Décima tercera pensión (balance corriente),C.209,839,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_orfandad,cor_14,12,Décima cuarta pensión (balance corriente),C.210,840,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_montepio,din_total,1,Balance dinámico,C.213,844,Aportes|Aporte estatal|Excedente gasto administrativo|Beneficios|Gasto administrativo|Reserva inicial|Balance actuarial
+ivm,ri_sin_montepio,din_ing,2,Ingresos del balance dinámico,C.214,845,Afiliados activos|Aporte estatal fiscal|Aporte estatal rezagado 1 año|Aporte estatal rezagado 2 años|Convenio|Excedente pensiones|Excedente DG|Acumulado DG|Ingreso total
+ivm,ri_sin_montepio,din_gas,3,Beneficios del balance dinámico,C.215,846,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Funerales|Gasto administrativo|Gasto total
+ivm,ri_sin_montepio,din_12,4,Doce pensiones regulares (balance dinámico),C.216,847,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_montepio,din_13,5,Décima tercera pensión (balance dinámico),C.217,848,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_montepio,din_14,6,Décima cuarta pensión (balance dinámico),C.218,849,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_montepio,cor_total,7,Balance corriente,C.219,852,Aportes|Aporte estatal|Excedente gasto administrativo|Beneficios|Gasto administrativo|Balance corriente|Balance capitalizado
+ivm,ri_sin_montepio,cor_ing,8,Ingresos del balance corriente,C.220,853,Afiliados activos|Aporte estatal fiscal|Aporte estatal rezagado 1 año|Aporte estatal rezagado 2 años|Convenio|Excedente pensiones|Excedente DG|Acumulado DG|Ingreso total
+ivm,ri_sin_montepio,cor_gas,9,Beneficios del balance corriente,C.221,854,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Funerales|Gasto administrativo|Gasto total
+ivm,ri_sin_montepio,cor_12,10,Doce pensiones regulares (balance corriente),C.222,855,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_montepio,cor_13,11,Décima tercera pensión (balance corriente),C.223,856,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_montepio,cor_14,12,Décima cuarta pensión (balance corriente),C.224,857,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_otros,din_total,1,Balance dinámico,C.227,861,Aportes|Aporte estatal|Excedente gasto administrativo|Beneficios|Gasto administrativo|Reserva inicial|Balance actuarial
+ivm,ri_sin_otros,din_ing,2,Ingresos del balance dinámico,C.228,862,Afiliados activos|Aporte estatal fiscal|Aporte estatal rezagado 1 año|Aporte estatal rezagado 2 años|Convenio|Excedente pensiones|Excedente DG|Acumulado DG|Ingreso total
+ivm,ri_sin_otros,din_gas,3,Beneficios del balance dinámico,C.229,863,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Funerales|Gasto administrativo|Gasto total
+ivm,ri_sin_otros,din_12,4,Doce pensiones regulares (balance dinámico),C.230,864,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_otros,din_13,5,Décima tercera pensión (balance dinámico),C.231,865,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_otros,din_14,6,Décima cuarta pensión (balance dinámico),C.232,866,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_otros,cor_total,7,Balance corriente,C.233,869,Aportes|Aporte estatal|Excedente gasto administrativo|Beneficios|Gasto administrativo|Balance corriente|Balance capitalizado
+ivm,ri_sin_otros,cor_ing,8,Ingresos del balance corriente,C.234,870,Afiliados activos|Aporte estatal fiscal|Aporte estatal rezagado 1 año|Aporte estatal rezagado 2 años|Convenio|Excedente pensiones|Excedente DG|Acumulado DG|Ingreso total
+ivm,ri_sin_otros,cor_gas,9,Beneficios del balance corriente,C.235,871,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Funerales|Gasto administrativo|Gasto total
+ivm,ri_sin_otros,cor_12,10,Doce pensiones regulares (balance corriente),C.236,872,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_otros,cor_13,11,Décima tercera pensión (balance corriente),C.237,873,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_sin_otros,cor_14,12,Décima cuarta pensión (balance corriente),C.238,874,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_incremento_masivo,din_total,1,Balance dinámico,C.241,878,Aportes|Aporte estatal|Excedente gasto administrativo|Beneficios|Gasto administrativo|Reserva inicial|Balance actuarial
+ivm,ri_incremento_masivo,din_ing,2,Ingresos del balance dinámico,C.242,879,Afiliados activos|Aporte estatal fiscal|Aporte estatal rezagado 1 año|Aporte estatal rezagado 2 años|Convenio|Excedente pensiones|Excedente DG|Acumulado DG|Ingreso total
+ivm,ri_incremento_masivo,din_gas,3,Beneficios del balance dinámico,C.243,880,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Funerales|Gasto administrativo|Gasto total
+ivm,ri_incremento_masivo,din_12,4,Doce pensiones regulares (balance dinámico),C.244,881,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_incremento_masivo,din_13,5,Décima tercera pensión (balance dinámico),C.245,882,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_incremento_masivo,din_14,6,Décima cuarta pensión (balance dinámico),C.246,883,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_incremento_masivo,cor_total,7,Balance corriente,C.247,886,Aportes|Aporte estatal|Excedente gasto administrativo|Beneficios|Gasto administrativo|Balance corriente|Balance capitalizado
+ivm,ri_incremento_masivo,cor_ing,8,Ingresos del balance corriente,C.248,887,Afiliados activos|Aporte estatal fiscal|Aporte estatal rezagado 1 año|Aporte estatal rezagado 2 años|Convenio|Excedente pensiones|Excedente DG|Acumulado DG|Ingreso total
+ivm,ri_incremento_masivo,cor_gas,9,Beneficios del balance corriente,C.249,888,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Funerales|Gasto administrativo|Gasto total
+ivm,ri_incremento_masivo,cor_12,10,Doce pensiones regulares (balance corriente),C.250,889,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_incremento_masivo,cor_13,11,Décima tercera pensión (balance corriente),C.251,890,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ri_incremento_masivo,cor_14,12,Décima cuarta pensión (balance corriente),C.252,891,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ru_sin_csd,din_total,1,Balance dinámico,C.255,895,Aportes|Aporte estatal|Excedente gasto administrativo|Beneficios|Gasto administrativo|Reserva inicial|Balance actuarial
+ivm,ru_sin_csd,din_ing,2,Ingresos del balance dinámico,C.256,896,Afiliados activos|Aporte estatal fiscal|Aporte estatal rezagado 1 año|Aporte estatal rezagado 2 años|Convenio|Excedente pensiones|Excedente DG|Acumulado DG|Ingreso total
+ivm,ru_sin_csd,din_gas,3,Beneficios del balance dinámico,C.257,897,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Funerales|Gasto administrativo|Gasto total
+ivm,ru_sin_csd,din_12,4,Doce pensiones regulares (balance dinámico),C.258,898,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ru_sin_csd,din_13,5,Décima tercera pensión (balance dinámico),C.259,899,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ru_sin_csd,din_14,6,Décima cuarta pensión (balance dinámico),C.260,900,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ru_sin_csd,cor_total,7,Balance corriente,C.261,903,Aportes|Aporte estatal|Excedente gasto administrativo|Beneficios|Gasto administrativo|Balance corriente|Balance capitalizado
+ivm,ru_sin_csd,cor_ing,8,Ingresos del balance corriente,C.262,904,Afiliados activos|Aporte estatal fiscal|Aporte estatal rezagado 1 año|Aporte estatal rezagado 2 años|Convenio|Excedente pensiones|Excedente DG|Acumulado DG|Ingreso total
+ivm,ru_sin_csd,cor_gas,9,Beneficios del balance corriente,C.263,905,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Funerales|Gasto administrativo|Gasto total
+ivm,ru_sin_csd,cor_12,10,Doce pensiones regulares (balance corriente),C.264,906,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ru_sin_csd,cor_13,11,Décima tercera pensión (balance corriente),C.265,907,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ru_sin_csd,cor_14,12,Décima cuarta pensión (balance corriente),C.266,908,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ru_sin_decimos,din_total,1,Balance dinámico,C.269,912,Aportes|Aporte estatal|Excedente gasto administrativo|Beneficios|Gasto administrativo|Reserva inicial|Balance actuarial
+ivm,ru_sin_decimos,din_ing,2,Ingresos del balance dinámico,C.270,913,Afiliados activos|Aporte estatal fiscal|Aporte estatal rezagado 1 año|Aporte estatal rezagado 2 años|Convenio|Excedente pensiones|Excedente DG|Acumulado DG|Ingreso total
+ivm,ru_sin_decimos,din_gas,3,Beneficios del balance dinámico,C.271,914,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Funerales|Gasto administrativo|Gasto total
+ivm,ru_sin_decimos,din_12,4,Doce pensiones regulares (balance dinámico),C.272,915,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ru_sin_decimos,din_13,5,Décima tercera pensión (balance dinámico),C.273,916,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ru_sin_decimos,din_14,6,Décima cuarta pensión (balance dinámico),C.274,917,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ru_sin_decimos,cor_total,7,Balance corriente,C.275,920,Aportes|Aporte estatal|Excedente gasto administrativo|Beneficios|Gasto administrativo|Balance corriente|Balance capitalizado
+ivm,ru_sin_decimos,cor_ing,8,Ingresos del balance corriente,C.276,921,Afiliados activos|Aporte estatal fiscal|Aporte estatal rezagado 1 año|Aporte estatal rezagado 2 años|Convenio|Excedente pensiones|Excedente DG|Acumulado DG|Ingreso total
+ivm,ru_sin_decimos,cor_gas,9,Beneficios del balance corriente,C.277,922,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Funerales|Gasto administrativo|Gasto total
+ivm,ru_sin_decimos,cor_12,10,Doce pensiones regulares (balance corriente),C.278,923,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ru_sin_decimos,cor_13,11,Décima tercera pensión (balance corriente),C.279,924,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ru_sin_decimos,cor_14,12,Décima cuarta pensión (balance corriente),C.280,925,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ru_sin_rev_aportes,din_total,1,Balance dinámico,C.283,929,Aportes|Aporte estatal|Excedente gasto administrativo|Beneficios|Gasto administrativo|Reserva inicial|Balance actuarial
+ivm,ru_sin_rev_aportes,din_ing,2,Ingresos del balance dinámico,C.284,930,Afiliados activos|Aporte estatal fiscal|Aporte estatal rezagado 1 año|Aporte estatal rezagado 2 años|Convenio|Excedente pensiones|Excedente DG|Acumulado DG|Ingreso total
+ivm,ru_sin_rev_aportes,din_gas,3,Beneficios del balance dinámico,C.285,931,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Funerales|Gasto administrativo|Gasto total
+ivm,ru_sin_rev_aportes,din_12,4,Doce pensiones regulares (balance dinámico),C.286,932,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ru_sin_rev_aportes,din_13,5,Décima tercera pensión (balance dinámico),C.287,933,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ru_sin_rev_aportes,din_14,6,Décima cuarta pensión (balance dinámico),C.288,934,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ru_sin_rev_aportes,cor_total,7,Balance corriente,C.289,937,Aportes|Aporte estatal|Excedente gasto administrativo|Beneficios|Gasto administrativo|Balance corriente|Balance capitalizado
+ivm,ru_sin_rev_aportes,cor_ing,8,Ingresos del balance corriente,C.290,938,Afiliados activos|Aporte estatal fiscal|Aporte estatal rezagado 1 año|Aporte estatal rezagado 2 años|Convenio|Excedente pensiones|Excedente DG|Acumulado DG|Ingreso total
+ivm,ru_sin_rev_aportes,cor_gas,9,Beneficios del balance corriente,C.291,939,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Funerales|Gasto administrativo|Gasto total
+ivm,ru_sin_rev_aportes,cor_12,10,Doce pensiones regulares (balance corriente),C.292,940,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ru_sin_rev_aportes,cor_13,11,Décima tercera pensión (balance corriente),C.293,941,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ru_sin_rev_aportes,cor_14,12,Décima cuarta pensión (balance corriente),C.294,942,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ru_sin_base_calculo,din_total,1,Balance dinámico,C.297,946,Aportes|Aporte estatal|Excedente gasto administrativo|Beneficios|Gasto administrativo|Reserva inicial|Balance actuarial
+ivm,ru_sin_base_calculo,din_ing,2,Ingresos del balance dinámico,C.298,947,Afiliados activos|Aporte estatal fiscal|Aporte estatal rezagado 1 año|Aporte estatal rezagado 2 años|Convenio|Excedente pensiones|Excedente DG|Acumulado DG|Ingreso total
+ivm,ru_sin_base_calculo,din_gas,3,Beneficios del balance dinámico,C.299,948,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Funerales|Gasto administrativo|Gasto total
+ivm,ru_sin_base_calculo,din_12,4,Doce pensiones regulares (balance dinámico),C.300,949,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ru_sin_base_calculo,din_13,5,Décima tercera pensión (balance dinámico),C.301,950,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ru_sin_base_calculo,din_14,6,Décima cuarta pensión (balance dinámico),C.302,951,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ru_sin_base_calculo,cor_total,7,Balance corriente,C.303,954,Aportes|Aporte estatal|Excedente gasto administrativo|Beneficios|Gasto administrativo|Balance corriente|Balance capitalizado
+ivm,ru_sin_base_calculo,cor_ing,8,Ingresos del balance corriente,C.304,955,Afiliados activos|Aporte estatal fiscal|Aporte estatal rezagado 1 año|Aporte estatal rezagado 2 años|Convenio|Excedente pensiones|Excedente DG|Acumulado DG|Ingreso total
+ivm,ru_sin_base_calculo,cor_gas,9,Beneficios del balance corriente,C.305,956,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Funerales|Gasto administrativo|Gasto total
+ivm,ru_sin_base_calculo,cor_12,10,Doce pensiones regulares (balance corriente),C.306,957,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ru_sin_base_calculo,cor_13,11,Décima tercera pensión (balance corriente),C.307,958,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ru_sin_base_calculo,cor_14,12,Décima cuarta pensión (balance corriente),C.308,959,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ru_sin_coeficiente,din_total,1,Balance dinámico,C.311,963,Aportes|Aporte estatal|Excedente gasto administrativo|Beneficios|Gasto administrativo|Reserva inicial|Balance actuarial
+ivm,ru_sin_coeficiente,din_ing,2,Ingresos del balance dinámico,C.312,964,Afiliados activos|Aporte estatal fiscal|Aporte estatal rezagado 1 año|Aporte estatal rezagado 2 años|Convenio|Excedente pensiones|Excedente DG|Acumulado DG|Ingreso total
+ivm,ru_sin_coeficiente,din_gas,3,Beneficios del balance dinámico,C.313,965,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Funerales|Gasto administrativo|Gasto total
+ivm,ru_sin_coeficiente,din_12,4,Doce pensiones regulares (balance dinámico),C.314,966,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ru_sin_coeficiente,din_13,5,Décima tercera pensión (balance dinámico),C.315,967,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ru_sin_coeficiente,din_14,6,Décima cuarta pensión (balance dinámico),C.316,968,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ru_sin_coeficiente,cor_total,7,Balance corriente,C.317,971,Aportes|Aporte estatal|Excedente gasto administrativo|Beneficios|Gasto administrativo|Balance corriente|Balance capitalizado
+ivm,ru_sin_coeficiente,cor_ing,8,Ingresos del balance corriente,C.318,972,Afiliados activos|Aporte estatal fiscal|Aporte estatal rezagado 1 año|Aporte estatal rezagado 2 años|Convenio|Excedente pensiones|Excedente DG|Acumulado DG|Ingreso total
+ivm,ru_sin_coeficiente,cor_gas,9,Beneficios del balance corriente,C.319,973,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Funerales|Gasto administrativo|Gasto total
+ivm,ru_sin_coeficiente,cor_12,10,Doce pensiones regulares (balance corriente),C.320,974,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ru_sin_coeficiente,cor_13,11,Décima tercera pensión (balance corriente),C.321,975,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ru_sin_coeficiente,cor_14,12,Décima cuarta pensión (balance corriente),C.322,976,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ru_sin_rev_pensiones,din_total,1,Balance dinámico,C.325,980,Aportes|Aporte estatal|Excedente gasto administrativo|Beneficios|Gasto administrativo|Reserva inicial|Balance actuarial
+ivm,ru_sin_rev_pensiones,din_ing,2,Ingresos del balance dinámico,C.326,981,Afiliados activos|Aporte estatal fiscal|Aporte estatal rezagado 1 año|Aporte estatal rezagado 2 años|Convenio|Excedente pensiones|Excedente DG|Acumulado DG|Ingreso total
+ivm,ru_sin_rev_pensiones,din_gas,3,Beneficios del balance dinámico,C.327,982,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Funerales|Gasto administrativo|Gasto total
+ivm,ru_sin_rev_pensiones,din_12,4,Doce pensiones regulares (balance dinámico),C.328,983,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ru_sin_rev_pensiones,din_13,5,Décima tercera pensión (balance dinámico),C.329,984,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ru_sin_rev_pensiones,din_14,6,Décima cuarta pensión (balance dinámico),C.330,985,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ru_sin_rev_pensiones,cor_total,7,Balance corriente,C.331,988,Aportes|Aporte estatal|Excedente gasto administrativo|Beneficios|Gasto administrativo|Balance corriente|Balance capitalizado
+ivm,ru_sin_rev_pensiones,cor_ing,8,Ingresos del balance corriente,C.332,989,Afiliados activos|Aporte estatal fiscal|Aporte estatal rezagado 1 año|Aporte estatal rezagado 2 años|Convenio|Excedente pensiones|Excedente DG|Acumulado DG|Ingreso total
+ivm,ru_sin_rev_pensiones,cor_gas,9,Beneficios del balance corriente,C.333,990,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Funerales|Gasto administrativo|Gasto total
+ivm,ru_sin_rev_pensiones,cor_12,10,Doce pensiones regulares (balance corriente),C.334,991,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ru_sin_rev_pensiones,cor_13,11,Décima tercera pensión (balance corriente),C.335,992,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total
+ivm,ru_sin_rev_pensiones,cor_14,12,Décima cuarta pensión (balance corriente),C.336,993,Vejez|Invalidez|Discapacidad|Viudedad|Orfandad|Total

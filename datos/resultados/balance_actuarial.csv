@@ -1,0 +1,980 @@
+seguro,escenario,orden,componente,valor_usd,tabla,pagina
+sal,legal,1,Reserva inicial,11613209021.04,9.13,288
+sal,legal,2,Aportes de activos,14487396287.28,9.13,288
+sal,legal,3,Aportes de pensionistas de vejez,0,9.13,288
+sal,legal,4,Aportes de pensionistas de invalidez,0,9.13,288
+sal,legal,5,Aportes de pensionistas de viudedad,293659826.37,9.13,288
+sal,legal,6,Aportes de pensionistas de orfandad,0,9.13,288
+sal,legal,7,Aportes por extensión de cobertura para cónyuges,5506521.69,9.13,288
+sal,legal,8,Aportes para cobertura de hijos menores de 18 años,194590.4,9.13,288
+sal,legal,9,Aportes de afiliados,14781056113.64,9.13,288
+sal,legal,10,Aportes por extensión de cobertura,5701112.09,9.13,288
+sal,legal,11,Contribución estatal,8875439985.52,9.13,288
+sal,legal,12,Total aportes,23662197211.26,9.13,288
+sal,legal,13,Activo actuarial,35275406232.3,9.13,288
+sal,legal,14,Beneficios afiliados cotizantes,10243554767.05,9.13,288
+sal,legal,15,Beneficios pensionistas vejez,5921602421.78,9.13,288
+sal,legal,16,Beneficios pensionistas invalidez,218299727.49,9.13,288
+sal,legal,17,Beneficios pensionistas de viudedad,2301179607.58,9.13,288
+sal,legal,18,Beneficios pensionistas de orfandad,208477445.45,9.13,288
+sal,legal,19,Beneficios por extensión de cobertura para cónyuges,931485892.06,9.13,288
+sal,legal,20,Beneficios para cobertura de hijos menores de 18 años,2194940572.5,9.13,288
+sal,legal,21,Pago de subsidios,901954372.64,9.13,288
+sal,legal,22,Total beneficios,22921494806.56,9.13,288
+sal,legal,23,Gastos administrativos,579495851.49,9.13,288
+sal,legal,24,Pasivo actuarial,23500990658.05,9.13,288
+sal,legal,25,Balance actuarial,11774415574.25,9.13,288
+sal,base,1,Reserva inicial,286007633.39,9.21,297
+sal,base,2,Aportes de activos,14487396287.28,9.21,297
+sal,base,3,Aportes de pensionistas de vejez,0,9.21,297
+sal,base,4,Aportes de pensionistas de invalidez,0,9.21,297
+sal,base,5,Aportes de pensionistas de viudedad,293659826.37,9.21,297
+sal,base,6,Aportes de pensionistas de orfandad,0,9.21,297
+sal,base,7,Aportes por extensión de cobertura para cónyuges,5506521.69,9.21,297
+sal,base,8,Aportes para cobertura de hijos menores de 18 años,194590.4,9.21,297
+sal,base,9,Aportes de afiliados,14781056113.64,9.21,297
+sal,base,10,Aportes por extensión de cobertura,5701112.09,9.21,297
+sal,base,11,Contribución estatal,0,9.21,297
+sal,base,12,Total aportes,14786757225.73,9.21,297
+sal,base,13,Activo actuarial,15072764859.12,9.21,297
+sal,base,14,Beneficios afiliados cotizantes,10243554767.05,9.21,297
+sal,base,15,Beneficios pensionistas vejez,5921602421.78,9.21,297
+sal,base,16,Beneficios pensionistas invalidez,218299727.49,9.21,297
+sal,base,17,Beneficios pensionistas de viudedad,2301179607.58,9.21,297
+sal,base,18,Beneficios pensionistas de orfandad,208477445.45,9.21,297
+sal,base,19,Beneficios por extensión de cobertura para cónyuges,931485892.06,9.21,297
+sal,base,20,Beneficios para cobertura de hijos menores de 18 años,2194940572.5,9.21,297
+sal,base,21,Pago de subsidios,901954372.64,9.21,297
+sal,base,22,Total beneficios,22921494806.56,9.21,297
+sal,base,23,Gastos administrativos,579495851.49,9.21,297
+sal,base,24,Pasivo actuarial,23500990658.05,9.21,297
+sal,base,25,Balance actuarial,-8428225798.92,9.21,297
+sal,alternativo,1,Reserva inicial,286007633.39,9.29,306
+sal,alternativo,2,Aportes de activos,16508893443.64,9.29,306
+sal,alternativo,3,Aportes de pensionistas de vejez,5921222695.42,9.29,306
+sal,alternativo,4,Aportes de pensionistas de invalidez,164654474.44,9.29,306
+sal,alternativo,5,Aportes de pensionistas de viudedad,293659826.37,9.29,306
+sal,alternativo,6,Aportes de pensionistas de orfandad,0,9.29,306
+sal,alternativo,7,Aportes por extensión de cobertura para cónyuges,5506521.69,9.29,306
+sal,alternativo,8,Aportes para cobertura de hijos menores de 18 años,2021691746.77,9.29,306
+sal,alternativo,9,Aportes de afiliados,22888430439.87,9.29,306
+sal,alternativo,10,Aportes por extensión de cobertura,5701112.09,9.29,306
+sal,alternativo,11,Contribución estatal,0,9.29,306
+sal,alternativo,12,Total aportes,22894131551.96,9.29,306
+sal,alternativo,13,Activo actuarial,23180139185.35,9.29,306
+sal,alternativo,14,Beneficios afiliados cotizantes,10243554767.05,9.29,306
+sal,alternativo,15,Beneficios pensionistas vejez,5921602421.78,9.29,306
+sal,alternativo,16,Beneficios pensionistas invalidez,218299727.49,9.29,306
+sal,alternativo,17,Beneficios pensionistas de viudedad,2301179607.58,9.29,306
+sal,alternativo,18,Beneficios pensionistas de orfandad,208477445.45,9.29,306
+sal,alternativo,19,Beneficios por extensión de cobertura para cónyuges,931485892.06,9.29,306
+sal,alternativo,20,Beneficios para cobertura de hijos menores de 18 años,2194940572.5,9.29,306
+sal,alternativo,21,Pago de subsidios,901954372.64,9.29,306
+sal,alternativo,22,Total beneficios,22921494806.56,9.29,306
+sal,alternativo,23,Gastos administrativos,579495851.49,9.29,306
+sal,alternativo,24,Pasivo actuarial,23500990658.05,9.29,306
+sal,alternativo,25,Balance actuarial,-320851472.7,9.29,306
+sal,pesimista,1,Reserva inicial,0,9.37,315
+sal,pesimista,2,Aportes de activos,14487396287.28,9.37,315
+sal,pesimista,3,Aportes de pensionistas de vejez,0,9.37,315
+sal,pesimista,4,Aportes de pensionistas de invalidez,0,9.37,315
+sal,pesimista,5,Aportes de pensionistas de viudedad,293659826.37,9.37,315
+sal,pesimista,6,Aportes de pensionistas de orfandad,0,9.37,315
+sal,pesimista,7,Aportes por extensión de cobertura para cónyuges,5506521.69,9.37,315
+sal,pesimista,8,Aportes para cobertura de hijos menores de 18 años,194590.4,9.37,315
+sal,pesimista,9,Aportes de afiliados,14781056113.64,9.37,315
+sal,pesimista,10,Aportes por extensión de cobertura,5701112.09,9.37,315
+sal,pesimista,11,Contribución estatal,0,9.37,315
+sal,pesimista,12,Total aportes,14786757225.73,9.37,315
+sal,pesimista,13,Activo actuarial,14786757225.73,9.37,315
+sal,pesimista,14,Beneficios afiliados cotizantes,10243554767.05,9.37,315
+sal,pesimista,15,Beneficios pensionistas vejez,5921602421.78,9.37,315
+sal,pesimista,16,Beneficios pensionistas invalidez,218299727.49,9.37,315
+sal,pesimista,17,Beneficios pensionistas de viudedad,2301179607.58,9.37,315
+sal,pesimista,18,Beneficios pensionistas de orfandad,208477445.45,9.37,315
+sal,pesimista,19,Beneficios por extensión de cobertura para cónyuges,931485892.06,9.37,315
+sal,pesimista,20,Beneficios para cobertura de hijos menores de 18 años,2194940572.5,9.37,315
+sal,pesimista,21,Pago de subsidios,901954372.64,9.37,315
+sal,pesimista,22,Total beneficios,22921494806.56,9.37,315
+sal,pesimista,23,Gastos administrativos,579495851.49,9.37,315
+sal,pesimista,24,Pasivo actuarial,23500990658.05,9.37,315
+sal,pesimista,25,Balance actuarial,-8714233432.31,9.37,315
+sal,reforma_integral,1,Reserva inicial,0,9.52,345
+sal,reforma_integral,2,Aportes de trabajadores,9289280899.14,9.52,345
+sal,reforma_integral,3,Aportes de empleadores,12318882348.63,9.52,345
+sal,reforma_integral,4,Aportes del Estado,5186897831,9.52,345
+sal,reforma_integral,5,Total aportes,26795061078.77,9.52,345
+sal,reforma_integral,6,Transferencias desde el Seguro de Desempleo,44411682.59,9.52,345
+sal,reforma_integral,7,Activo actuarial,26839472761.37,9.52,345
+sal,reforma_integral,8,Beneficios afiliados cotizantes,12609671104.36,9.52,345
+sal,reforma_integral,9,Beneficios pensionistas vejez,5938040279.74,9.52,345
+sal,reforma_integral,10,Beneficios pensionistas invalidez,220943504.18,9.52,345
+sal,reforma_integral,11,Beneficios pensionistas de viudedad,2309035298.47,9.52,345
+sal,reforma_integral,12,Beneficios pensionistas de orfandad,213057449.72,9.52,345
+sal,reforma_integral,13,Beneficios por extensión de cobertura para cónyuges,931485892.06,9.52,345
+sal,reforma_integral,14,Beneficios para cobertura de hijos menores de 18 años,2194940572.5,9.52,345
+sal,reforma_integral,15,Pago de subsidios,1058260711.72,9.52,345
+sal,reforma_integral,16,Total beneficios,25475434812.74,9.52,345
+sal,reforma_integral,17,Gastos administrativos,1071802443.15,9.52,345
+sal,reforma_integral,18,Pasivo actuarial,26547237255.89,9.52,345
+sal,reforma_integral,19,Balance actuarial,292235505.48,9.52,345
+rtr,legal,1,Reserva inicial,1999225765.05,10.2,242
+rtr,legal,2,Aportes activos,2909496318.66,10.2,242
+rtr,legal,3,"Aportes pensionistas de incapacidad permanente parcial, absoluta y total",0,10.2,242
+rtr,legal,4,Aportes pensionistas montepío de orfandad,0,10.2,242
+rtr,legal,5,Aportes pensionistas montepío de viudedad,0,10.2,242
+rtr,legal,6,Contribución estatal para financiar las pensiones,633505642.68,10.2,242
+rtr,legal,7,Total de aportes y contribuciones,3543001961.34,10.2,242
+rtr,legal,8,Total activo actuarial,5542227726.39,10.2,242
+rtr,legal,9,"Beneficios por incapacidad permanente parcial, absoluta y total",466980991.14,10.2,242
+rtr,legal,10,Beneficios por incapacidad permanente parcial (indemnizaciones),107049305.01,10.2,242
+rtr,legal,11,Beneficios por incapacidad temporal (subsidios),134104152.47,10.2,242
+rtr,legal,12,Beneficios pensionistas montepío de orfandad,169616081.28,10.2,242
+rtr,legal,13,Beneficios pensionistas montepío de viudedad,947167034.29,10.2,242
+rtr,legal,14,Gastos directos de personal,105213731.58,10.2,242
+rtr,legal,15,Prestaciones médico-asistenciales,0,10.2,242
+rtr,legal,16,Total beneficios,1930131295.76,10.2,242
+rtr,legal,17,Gastos administrativos,153131385.19,10.2,242
+rtr,legal,18,Total pasivo actuarial,1930131295.76,10.2,242
+rtr,legal,19,Balance actuarial,3612096430.63,10.2,242
+rtr,base,1,Reserva inicial,1999225765.05,10.9,257
+rtr,base,2,Aportes activos,2909496318.66,10.9,257
+rtr,base,3,"Aportes pensionistas de incapacidad permanente parcial, absoluta y total",0,10.9,257
+rtr,base,4,Aportes pensionistas montepío de orfandad,0,10.9,257
+rtr,base,5,Aportes pensionistas montepío de viudedad,0,10.9,257
+rtr,base,6,Contribución estatal para financiar las pensiones,416213207.24,10.9,257
+rtr,base,7,Total de aportes y contribuciones,3325709525.9,10.9,257
+rtr,base,8,Total activo actuarial,5324935290.95,10.9,257
+rtr,base,9,"Beneficios por incapacidad permanente parcial, absoluta y total",466980991.14,10.9,257
+rtr,base,10,Beneficios por incapacidad permanente parcial (indemnizaciones),107049305.01,10.9,257
+rtr,base,11,Beneficios por incapacidad temporal (subsidios),134104152.47,10.9,257
+rtr,base,12,Beneficios pensionistas montepío de orfandad,169616081.28,10.9,257
+rtr,base,13,Beneficios pensionistas montepío de viudedad,947167034.29,10.9,257
+rtr,base,14,Gastos directos de personal,105213731.58,10.9,257
+rtr,base,15,Prestaciones médico-asistenciales,0,10.9,257
+rtr,base,16,Total beneficios,1930131295.76,10.9,257
+rtr,base,17,Gastos administrativos,153131385.19,10.9,257
+rtr,base,18,Total pasivo actuarial,1930131295.76,10.9,257
+rtr,base,19,Balance actuarial,3394803995.19,10.9,257
+rtr,pesimista,1,Reserva inicial,1999225765.05,10.16,272
+rtr,pesimista,2,Aportes activos,2909496318.66,10.16,272
+rtr,pesimista,3,"Aportes pensionistas de incapacidad permanente parcial, absoluta y total",0,10.16,272
+rtr,pesimista,4,Aportes pensionistas montepío de orfandad,0,10.16,272
+rtr,pesimista,5,Aportes pensionistas montepío de viudedad,0,10.16,272
+rtr,pesimista,6,Contribución estatal para financiar las pensiones,0,10.16,272
+rtr,pesimista,7,Total de aportes y contribuciones,2909496318.66,10.16,272
+rtr,pesimista,8,Total activo actuarial,4908722083.71,10.16,272
+rtr,pesimista,9,"Beneficios por incapacidad permanente parcial, absoluta y total",466980991.14,10.16,272
+rtr,pesimista,10,Beneficios por incapacidad permanente parcial (indemnizaciones),107049305.01,10.16,272
+rtr,pesimista,11,Beneficios por incapacidad temporal (subsidios),134104152.47,10.16,272
+rtr,pesimista,12,Beneficios pensionistas montepío de orfandad,169616081.28,10.16,272
+rtr,pesimista,13,Beneficios pensionistas montepío de viudedad,947167034.29,10.16,272
+rtr,pesimista,14,Gastos directos de personal,105213731.58,10.16,272
+rtr,pesimista,15,Prestaciones médico-asistenciales,0,10.16,272
+rtr,pesimista,16,Total beneficios,1930131295.76,10.16,272
+rtr,pesimista,17,Gastos administrativos,153131385.19,10.16,272
+rtr,pesimista,18,Total pasivo actuarial,1930131295.76,10.16,272
+rtr,pesimista,19,Balance actuarial,2978590787.95,10.16,272
+rtr,reforma_integral,1,Reserva inicial,1999225765.05,10.25,303
+rtr,reforma_integral,2,Aportes activos,2011930093.48,10.25,303
+rtr,reforma_integral,3,"Aportes pensionistas de incapacidad permanente parcial, absoluta y total",0,10.25,303
+rtr,reforma_integral,4,Aportes pensionistas montepío de orfandad,0,10.25,303
+rtr,reforma_integral,5,Aportes pensionistas montepío de viudedad,0,10.25,303
+rtr,reforma_integral,6,Contribución estatal para financiar las pensiones,633505642.68,10.25,303
+rtr,reforma_integral,7,Total de aportes y contribuciones,2645435736.17,10.25,303
+rtr,reforma_integral,8,Total activo actuarial,4644661501.22,10.25,303
+rtr,reforma_integral,9,"Beneficios por incapacidad permanente parcial, absoluta y total",466980991.14,10.25,303
+rtr,reforma_integral,10,Beneficios por incapacidad permanente parcial (indemnizaciones),107049305.01,10.25,303
+rtr,reforma_integral,11,Beneficios por incapacidad temporal (subsidios),134104152.47,10.25,303
+rtr,reforma_integral,12,Beneficios pensionistas montepío de orfandad,169616081.28,10.25,303
+rtr,reforma_integral,13,Beneficios pensionistas montepío de viudedad,947167034.29,10.25,303
+rtr,reforma_integral,14,Gastos directos de personal,137697175.43,10.25,303
+rtr,reforma_integral,15,Prestaciones médico-asistenciales,0,10.25,303
+rtr,reforma_integral,16,Total beneficios,1962614739.62,10.25,303
+rtr,reforma_integral,17,Gastos administrativos,200408814.47,10.25,303
+rtr,reforma_integral,18,Total pasivo actuarial,1962614739.62,10.25,303
+rtr,reforma_integral,19,Balance actuarial,2682046761.6,10.25,303
+rtr,reforma_urgente,1,Reserva inicial,1999225765.05,10.33,331
+rtr,reforma_urgente,2,Aportes activos,2139184492.35,10.33,331
+rtr,reforma_urgente,3,"Aportes pensionistas de incapacidad permanente parcial, absoluta y total",0,10.33,331
+rtr,reforma_urgente,4,Aportes pensionistas montepío de orfandad,0,10.33,331
+rtr,reforma_urgente,5,Aportes pensionistas montepío de viudedad,0,10.33,331
+rtr,reforma_urgente,6,Contribución estatal para financiar las pensiones,0,10.33,331
+rtr,reforma_urgente,7,Total de aportes y contribuciones,2139184492.35,10.33,331
+rtr,reforma_urgente,8,Total activo actuarial,4138410257.4,10.33,331
+rtr,reforma_urgente,9,"Beneficios por incapacidad permanente parcial, absoluta y total",466980991.14,10.33,331
+rtr,reforma_urgente,10,Beneficios por incapacidad permanente parcial (indemnizaciones),107049305.01,10.33,331
+rtr,reforma_urgente,11,Beneficios por incapacidad temporal (subsidios),134104152.47,10.33,331
+rtr,reforma_urgente,12,Beneficios pensionistas montepío de orfandad,169616081.28,10.33,331
+rtr,reforma_urgente,13,Beneficios pensionistas montepío de viudedad,947167034.29,10.33,331
+rtr,reforma_urgente,14,Gastos directos de personal,117658673.26,10.33,331
+rtr,reforma_urgente,15,Prestaciones médico-asistenciales,0,10.33,331
+rtr,reforma_urgente,16,Total beneficios,1942576237.44,10.33,331
+rtr,reforma_urgente,17,Gastos administrativos,171244146.05,10.33,331
+rtr,reforma_urgente,18,Total pasivo actuarial,1942576237.44,10.33,331
+rtr,reforma_urgente,19,Balance actuarial,2195834019.95,10.33,331
+ssc,optimista,1,Reserva inicial,2315984797.23,9.9,244
+ssc,optimista,2,Aportes cotizantes del SSC,186846507.43,9.9,244
+ssc,optimista,3,Aportes cotizantes del SGO,3569564123.86,9.9,244
+ssc,optimista,4,Aportes de los cotizantes,3756410631.29,9.9,244
+ssc,optimista,5,Aporte Estatal para pensiones,0,9.9,244
+ssc,optimista,6,Aporte Estatal por afiliados en relación de dependencia,1318979199.34,9.9,244
+ssc,optimista,7,Aporte Estatal fijo,3158124.12,9.9,244
+ssc,optimista,8,Aporte Estatal total,1322137323.46,9.9,244
+ssc,optimista,9,Aporte del ISSFA,0,9.9,244
+ssc,optimista,10,Aporte del ISSPOL,0,9.9,244
+ssc,optimista,11,Aporte de seguros privados,197162325.54,9.9,244
+ssc,optimista,12,Otros aportes,197162325.54,9.9,244
+ssc,optimista,13,Aporte total,5275710280.29,9.9,244
+ssc,optimista,14,Excedente Administradora SSC,188181571.34,9.9,244
+ssc,optimista,15,Excedente Administradora DG,64706209.01,9.9,244
+ssc,optimista,16,Activo,7844582857.87,9.9,244
+ssc,optimista,17,Beneficio por pensiones de vejez,4836278861.13,9.9,244
+ssc,optimista,18,Beneficio por pensiones de invalidez,6745109.47,9.9,244
+ssc,optimista,19,Beneficio por pensiones de montepío por viudedad,39022059.3,9.9,244
+ssc,optimista,20,Beneficio por pensiones de montepío por orfandad,1068104.32,9.9,244
+ssc,optimista,21,Beneficio por auxilio de funerales,623353.88,9.9,244
+ssc,optimista,22,Beneficio por pensiones y auxilio de funerales,4883737488.09,9.9,244
+ssc,optimista,23,Beneficio por salud cotizantes,813055630.61,9.9,244
+ssc,optimista,24,Beneficio por salud dependientes,1363080168.55,9.9,244
+ssc,optimista,25,Beneficio por salud,2176135799.16,9.9,244
+ssc,optimista,26,Dispensarios,904497377.41,9.9,244
+ssc,optimista,27,Beneficio total,7964370664.66,9.9,244
+ssc,optimista,28,Gastos administrativos,0,9.9,244
+ssc,optimista,29,Pasivo,7964370664.66,9.9,244
+ssc,optimista,30,Balance actuarial,-119787806.79,9.9,244
+ssc,base,1,Reserva inicial,690990877.02,9.22,258
+ssc,base,2,Aportes cotizantes del SSC,186846507.43,9.22,258
+ssc,base,3,Aportes cotizantes del SGO,3569564123.86,9.22,258
+ssc,base,4,Aportes de los cotizantes,3756410631.29,9.22,258
+ssc,base,5,Aporte Estatal para pensiones,0,9.22,258
+ssc,base,6,Aporte Estatal por afiliados en relación de dependencia,1318979199.34,9.22,258
+ssc,base,7,Aporte Estatal fijo,3158124.12,9.22,258
+ssc,base,8,Aporte Estatal total,1322137323.46,9.22,258
+ssc,base,9,Aporte del ISSFA,0,9.22,258
+ssc,base,10,Aporte del ISSPOL,0,9.22,258
+ssc,base,11,Aporte de seguros privados,197162325.54,9.22,258
+ssc,base,12,Otros aportes,197162325.54,9.22,258
+ssc,base,13,Aporte total,5275710280.29,9.22,258
+ssc,base,14,Excedente Administradora SSC,188181571.34,9.22,258
+ssc,base,15,Excedente Administradora DG,64706209.01,9.22,258
+ssc,base,16,Activo,6219588937.66,9.22,258
+ssc,base,17,Beneficio por pensiones de vejez,4836278861.13,9.22,258
+ssc,base,18,Beneficio por pensiones de invalidez,6745109.47,9.22,258
+ssc,base,19,Beneficio por pensiones de montepío por viudedad,39022059.3,9.22,258
+ssc,base,20,Beneficio por pensiones de montepío por orfandad,1068104.32,9.22,258
+ssc,base,21,Beneficio por auxilio de funerales,623353.88,9.22,258
+ssc,base,22,Beneficio por pensiones y auxilio de funerales,4883737488.09,9.22,258
+ssc,base,23,Beneficio por salud cotizantes,813055630.61,9.22,258
+ssc,base,24,Beneficio por salud dependientes,1363080168.55,9.22,258
+ssc,base,25,Beneficio por salud,2176135799.16,9.22,258
+ssc,base,26,Dispensarios,904497377.41,9.22,258
+ssc,base,27,Beneficio total,7964370664.66,9.22,258
+ssc,base,28,Gastos administrativos,0,9.22,258
+ssc,base,29,Pasivo,7964370664.66,9.22,258
+ssc,base,30,Balance actuarial,-1744781727,9.22,258
+ssc,pesimista,1,Reserva inicial,690990877.02,9.35,272
+ssc,pesimista,2,Aportes cotizantes del SSC,186846507.43,9.35,272
+ssc,pesimista,3,Aportes cotizantes del SGO,3569564123.86,9.35,272
+ssc,pesimista,4,Aportes de los cotizantes,3756410631.29,9.35,272
+ssc,pesimista,5,Aporte Estatal para pensiones,0,9.35,272
+ssc,pesimista,6,Aporte Estatal por afiliados en relación de dependencia,0,9.35,272
+ssc,pesimista,7,Aporte Estatal fijo,0,9.35,272
+ssc,pesimista,8,Aporte Estatal total,0,9.35,272
+ssc,pesimista,9,Aporte del ISSFA,0,9.35,272
+ssc,pesimista,10,Aporte del ISSPOL,0,9.35,272
+ssc,pesimista,11,Aporte de seguros privados,197162325.54,9.35,272
+ssc,pesimista,12,Otros aportes,197162325.54,9.35,272
+ssc,pesimista,13,Aporte total,3953572956.83,9.35,272
+ssc,pesimista,14,Excedente Administradora SSC,188181571.34,9.35,272
+ssc,pesimista,15,Excedente Administradora DG,64706209.01,9.35,272
+ssc,pesimista,16,Activo,4897451614.19,9.35,272
+ssc,pesimista,17,Beneficio por pensiones de vejez,4836278861.13,9.35,272
+ssc,pesimista,18,Beneficio por pensiones de invalidez,6745109.47,9.35,272
+ssc,pesimista,19,Beneficio por pensiones de montepío por viudedad,39022059.3,9.35,272
+ssc,pesimista,20,Beneficio por pensiones de montepío por orfandad,1068104.32,9.35,272
+ssc,pesimista,21,Beneficio por auxilio de funerales,623353.88,9.35,272
+ssc,pesimista,22,Beneficio por pensiones y auxilio de funerales,4883737488.09,9.35,272
+ssc,pesimista,23,Beneficio por salud cotizantes,813055630.61,9.35,272
+ssc,pesimista,24,Beneficio por salud dependientes,1363080168.55,9.35,272
+ssc,pesimista,25,Beneficio por salud,2176135799.16,9.35,272
+ssc,pesimista,26,Dispensarios,904497377.41,9.35,272
+ssc,pesimista,27,Beneficio total,7964370664.66,9.35,272
+ssc,pesimista,28,Gastos administrativos,0,9.35,272
+ssc,pesimista,29,Pasivo,7964370664.66,9.35,272
+ssc,pesimista,30,Balance actuarial,-3066919050.47,9.35,272
+ssc,legal,1,Reserva inicial,1013764790.4,9.48,286
+ssc,legal,2,Aportes cotizantes del SSC,186846507.43,9.48,286
+ssc,legal,3,Aportes cotizantes del SGO,3569564123.86,9.48,286
+ssc,legal,4,Aportes de los cotizantes,3756410631.29,9.48,286
+ssc,legal,5,Aporte Estatal para pensiones,0,9.48,286
+ssc,legal,6,Aporte Estatal por afiliados en relación de dependencia,1336216813.32,9.48,286
+ssc,legal,7,Aporte Estatal fijo,3237327.51,9.48,286
+ssc,legal,8,Aporte Estatal total,1339454140.83,9.48,286
+ssc,legal,9,Aporte del ISSFA,0,9.48,286
+ssc,legal,10,Aporte del ISSPOL,0,9.48,286
+ssc,legal,11,Aporte de seguros privados,197162325.54,9.48,286
+ssc,legal,12,Otros aportes,197162325.54,9.48,286
+ssc,legal,13,Aporte total,5293027097.66,9.48,286
+ssc,legal,14,Excedente Administradora SSC,188181571.34,9.48,286
+ssc,legal,15,Excedente Administradora DG,64706209.01,9.48,286
+ssc,legal,16,Activo,6559679668.41,9.48,286
+ssc,legal,17,Beneficio por pensiones de vejez,4836278861.13,9.48,286
+ssc,legal,18,Beneficio por pensiones de invalidez,6745109.47,9.48,286
+ssc,legal,19,Beneficio por pensiones de montepío por viudedad,39022059.3,9.48,286
+ssc,legal,20,Beneficio por pensiones de montepío por orfandad,1068104.32,9.48,286
+ssc,legal,21,Beneficio por auxilio de funerales,623353.88,9.48,286
+ssc,legal,22,Beneficio por pensiones y auxilio de funerales,4883737488.09,9.48,286
+ssc,legal,23,Beneficio por salud cotizantes,813055630.61,9.48,286
+ssc,legal,24,Beneficio por salud dependientes,1363080168.55,9.48,286
+ssc,legal,25,Beneficio por salud,2176135799.16,9.48,286
+ssc,legal,26,Dispensarios,904497377.41,9.48,286
+ssc,legal,27,Beneficio total,7964370664.66,9.48,286
+ssc,legal,28,Gastos administrativos,0,9.48,286
+ssc,legal,29,Pasivo,7964370664.66,9.48,286
+ssc,legal,30,Balance actuarial,-1404690996.25,9.48,286
+ssc,reforma_integral,1,Reserva inicial,690990877.02,10.11,339
+ssc,reforma_integral,2,Aportes cotizantes del SSC,271088183.81,10.11,339
+ssc,reforma_integral,3,Aportes cotizantes del SGO,4943223014.16,10.11,339
+ssc,reforma_integral,4,Aportes de los cotizantes,5214311197.98,10.11,339
+ssc,reforma_integral,5,Aporte Estatal,3128896806.67,10.11,339
+ssc,reforma_integral,6,Aporte Estatal total,3128896806.67,10.11,339
+ssc,reforma_integral,7,Aporte del ISSFA,0,10.11,339
+ssc,reforma_integral,8,Aporte del ISSPOL,0,10.11,339
+ssc,reforma_integral,9,Aporte de seguros privados,394324651.07,10.11,339
+ssc,reforma_integral,10,Otros aportes,394324651.07,10.11,339
+ssc,reforma_integral,11,Aporte total,8737532655.72,10.11,339
+ssc,reforma_integral,12,Excedente Administradora SSC,259001214.68,10.11,339
+ssc,reforma_integral,13,Excedente Administradora DG,83465911.09,10.11,339
+ssc,reforma_integral,14,Activo,9770990658.51,10.11,339
+ssc,reforma_integral,15,Beneficio por pensiones de vejez,5197304149.97,10.11,339
+ssc,reforma_integral,16,Beneficio por pensiones de invalidez,8005102.28,10.11,339
+ssc,reforma_integral,17,Beneficio por pensiones de discapacidad,79798045.41,10.11,339
+ssc,reforma_integral,18,Beneficio por pensiones de montepío por viudedad,48940226.73,10.11,339
+ssc,reforma_integral,19,Beneficio por pensiones de montepío por orfandad,1971402.68,10.11,339
+ssc,reforma_integral,20,Beneficio por auxilio de funerales,35350577.33,10.11,339
+ssc,reforma_integral,21,Beneficio por pensiones y auxilio de funerales,5371369504.4,10.11,339
+ssc,reforma_integral,22,Beneficio por salud cotizantes,953330600.81,10.11,339
+ssc,reforma_integral,23,Beneficio por salud dependientes,1471650227.84,10.11,339
+ssc,reforma_integral,24,Beneficio por salud jubilados,0,10.11,339
+ssc,reforma_integral,25,Beneficio por salud catastró cas,0,10.11,339
+ssc,reforma_integral,26,Beneficio por salud,2424980828.65,10.11,339
+ssc,reforma_integral,27,Beneficio por subsidio de maternidad,15994370.58,10.11,339
+ssc,reforma_integral,28,Dispensarios,1085396852.89,10.11,339
+ssc,reforma_integral,29,Beneficio total,8897741556.53,10.11,339
+ssc,reforma_integral,30,Gastos administrativos,0,10.11,339
+ssc,reforma_integral,31,Pasivo,8897741556.53,10.11,339
+ssc,reforma_integral,32,Balance actuarial,873249101.98,10.11,339
+ssc,reforma_urgente,1,Reserva inicial,690990877.02,10.30,368
+ssc,reforma_urgente,2,Aportes cotizantes del SSC,265180963.03,10.30,368
+ssc,reforma_urgente,3,Aportes cotizantes del SGO,5821227737.13,10.30,368
+ssc,reforma_urgente,4,Aportes de los cotizantes,6086408700.16,10.30,368
+ssc,reforma_urgente,5,Aporte Estatal,3735141789.57,10.30,368
+ssc,reforma_urgente,6,Aporte Estatal total,3738299913.7,10.30,368
+ssc,reforma_urgente,7,Aporte del ISSFA,0,10.30,368
+ssc,reforma_urgente,8,Aporte del ISSPOL,0,10.30,368
+ssc,reforma_urgente,9,Aporte de seguros privados,394324651.07,10.30,368
+ssc,reforma_urgente,10,Otros aportes,394324651.07,10.30,368
+ssc,reforma_urgente,11,Aporte total,10219033264.93,10.30,368
+ssc,reforma_urgente,12,Excedente Administradora SSC,219909632.92,10.30,368
+ssc,reforma_urgente,13,Excedente Administradora DG,72833063.94,10.30,368
+ssc,reforma_urgente,14,Activo,11202766838.81,10.30,368
+ssc,reforma_urgente,15,Beneficio por pensiones de vejez,4694065581.35,10.30,368
+ssc,reforma_urgente,16,Beneficio por pensiones de invalidez,6752002.83,10.30,368
+ssc,reforma_urgente,17,Beneficio por pensiones de montepío por viudedad,40156028.1,10.30,368
+ssc,reforma_urgente,18,Beneficio por pensiones de montepío por orfandad,1100135.53,10.30,368
+ssc,reforma_urgente,19,Beneficio por auxilio de funerales,648781.39,10.30,368
+ssc,reforma_urgente,20,Beneficio por pensiones y auxilio de funerales,4742722529.19,10.30,368
+ssc,reforma_urgente,21,Beneficio por salud cotizantes,835320313.44,10.30,368
+ssc,reforma_urgente,22,Beneficio por salud dependientes,1383428419.07,10.30,368
+ssc,reforma_urgente,23,Beneficio por salud jubilados,1149860202.05,10.30,368
+ssc,reforma_urgente,24,Beneficio por salud catastró cas,1360166542.84,10.30,368
+ssc,reforma_urgente,25,Beneficio por salud,4728775477.4,10.30,368
+ssc,reforma_urgente,26,Dispensarios,904497377.41,10.30,368
+ssc,reforma_urgente,27,Beneficio total,10375995384,10.30,368
+ssc,reforma_urgente,28,Gastos administrativos,0,10.30,368
+ssc,reforma_urgente,29,Pasivo,10375995384,10.30,368
+ssc,reforma_urgente,30,Balance actuarial,826771454.81,10.30,368
+ces,legal,1,Patrimonio inicial,656830729.71,10.2,226
+ces,legal,2,Saldo cuentas individuales inicial,11039612679.21,10.2,226
+ces,legal,3,Aportes personales,14263534802.2,10.2,226
+ces,legal,4,Total activo actuarial,25959978211.12,10.2,226
+ces,legal,5,Beneficios,20316850654.21,10.2,226
+ces,legal,6,Total pasivo actuarial,20316850654.21,10.2,226
+ces,legal,7,Balance actuarial,5643127556.9,10.2,226
+ces,legal,8,Saldo cuentas individuales al 2064,4961311844.08,10.2,226
+ces,legal,9,Balance financiero al 2064,681815712.82,10.2,226
+ces,pesimista,1,Patrimonio inicial,656830729.71,10.7,235
+ces,pesimista,2,Saldo cuentas individuales inicial,11039612679.21,10.7,235
+ces,pesimista,3,Aportes personales,14263534802.2,10.7,235
+ces,pesimista,4,Total activo actuarial,25959978211.12,10.7,235
+ces,pesimista,5,Beneficios,21572377228.6,10.7,235
+ces,pesimista,6,Total pasivo actuarial,21572377228.6,10.7,235
+ces,pesimista,7,Balance actuarial,4387600982.52,10.7,235
+ces,pesimista,8,Saldo cuentas individuales al 2064,5443499057.1,10.7,235
+ces,pesimista,9,Balance financiero al 2064,-1055898074.58,10.7,235
+ces,optimista,1,Patrimonio inicial,656830729.71,10.12,244
+ces,optimista,2,Saldo cuentas individuales inicial,11039612679.21,10.12,244
+ces,optimista,3,Aportes personales,14263534802.2,10.12,244
+ces,optimista,4,Total activo actuarial,25959978211.12,10.12,244
+ces,optimista,5,Beneficios,19164753689.2,10.12,244
+ces,optimista,6,Total pasivo actuarial,19164753689.2,10.12,244
+ces,optimista,7,Balance actuarial,6795224521.92,10.12,244
+ces,optimista,8,Saldo cuentas individuales al 2064,4536610968.95,10.12,244
+ces,optimista,9,Balance financiero al 2064,2258613552.97,10.12,244
+ces,reforma_integral,1,Patrimonio inicial,656830729.71,11.4,269
+ces,reforma_integral,2,Saldo cuentas individuales inicial,11039612679.21,11.4,269
+ces,reforma_integral,3,Aportes personales,22093029972.14,11.4,269
+ces,reforma_integral,4,Total activo actuarial,33789473381.06,11.4,269
+ces,reforma_integral,5,Beneficios,20886674484.06,11.4,269
+ces,reforma_integral,6,Total pasivo actuarial,20886674484.06,11.4,269
+ces,reforma_integral,7,Balance actuarial,12902798896.99,11.4,269
+ces,reforma_integral,8,Saldo cuentas individuales al 2064,12187300003.43,11.4,269
+ces,reforma_integral,9,Balance financiero al 2064,715498893.56,11.4,269
+ces,reforma_urgente,1,Patrimonio inicial,656830729.71,11.9,278
+ces,reforma_urgente,2,Saldo cuentas individuales inicial,11039612679.21,11.9,278
+ces,reforma_urgente,3,Aportes personales,17938135766.13,11.9,278
+ces,reforma_urgente,4,Total activo actuarial,29634579175.05,11.9,278
+ces,reforma_urgente,5,Beneficios,22599482121.86,11.9,278
+ces,reforma_urgente,6,Total pasivo actuarial,22599482121.86,11.9,278
+ces,reforma_urgente,7,Balance actuarial,7035097053.2,11.9,278
+ces,reforma_urgente,8,Saldo cuentas individuales al 2064,6346843966.47,11.9,278
+ces,reforma_urgente,9,Balance financiero al 2064,688253086.73,11.9,278
+des,legal,1,Reserva inicial,1881985494.99,10.1,160
+des,legal,2,Aportes afiliados,3533251033.29,10.1,160
+des,legal,3,Total activo actuarial,5415236528.28,10.1,160
+des,legal,4,Beneficios del pago 1,267196445.95,10.1,160
+des,legal,5,Beneficios del pago 2,249653744.43,10.1,160
+des,legal,6,Beneficios del pago 3,235097839.71,10.1,160
+des,legal,7,Beneficios del pago 4,221787779.83,10.1,160
+des,legal,8,Beneficios del pago 5,209134372.66,10.1,160
+des,legal,9,Aportes al Seguro de IVM,0,10.1,160
+des,legal,10,Aportes al Seguro de Salud,0,10.1,160
+des,legal,11,Beneficios totales,1182870182.57,10.1,160
+des,legal,12,Gastos administrativos,0,10.1,160
+des,legal,13,Total pasivo actuarial,1182870182.57,10.1,160
+des,legal,14,Superávit actuarial,4232366345.71,10.1,160
+des,reforma_integral,1,Reserva inicial,1881985494.99,11.5,180
+des,reforma_integral,2,Aportes afiliados,3391309508.32,11.5,180
+des,reforma_integral,3,Total activo actuarial,5273295003.31,11.5,180
+des,reforma_integral,4,Beneficios del pago 1,678566112.65,11.5,180
+des,reforma_integral,5,Beneficios del pago 2,586224790.19,11.5,180
+des,reforma_integral,6,Beneficios del pago 3,493649412.16,11.5,180
+des,reforma_integral,7,Beneficios del pago 4,446086746.81,11.5,180
+des,reforma_integral,8,Beneficios del pago 5,360607020.38,11.5,180
+des,reforma_integral,9,Aportes al Seguro de IVM,525696599.84,11.5,180
+des,reforma_integral,10,Aportes al Seguro de Salud,173517239.49,11.5,180
+des,reforma_integral,11,Beneficios totales,3264347921.51,11.5,180
+des,reforma_integral,12,Gastos administrativos,0,11.5,180
+des,reforma_integral,13,Total pasivo actuarial,3264347921.51,11.5,180
+des,reforma_integral,14,Superávit actuarial,2008947081.8,11.5,180
+des,reforma_urgente,1,Reserva inicial,1881985494.99,11.11,193
+des,reforma_urgente,2,Aportes afiliados,1832747378.21,11.11,193
+des,reforma_urgente,3,Total activo actuarial,3714732873.2,11.11,193
+des,reforma_urgente,4,Beneficios del pago 1,267196445.95,11.11,193
+des,reforma_urgente,5,Beneficios del pago 2,249653744.43,11.11,193
+des,reforma_urgente,6,Beneficios del pago 3,235097839.71,11.11,193
+des,reforma_urgente,7,Beneficios del pago 4,221787779.83,11.11,193
+des,reforma_urgente,8,Beneficios del pago 5,209134372.66,11.11,193
+des,reforma_urgente,9,Aportes al Seguro de IVM,206735595.08,11.11,193
+des,reforma_urgente,10,Aportes al Seguro de Salud,119755571.43,11.11,193
+des,reforma_urgente,11,Beneficios totales,1509361349.08,11.11,193
+des,reforma_urgente,12,Gastos administrativos,0,11.11,193
+des,reforma_urgente,13,Total pasivo actuarial,1509361349.08,11.11,193
+des,reforma_urgente,14,Superávit actuarial,2205371524.12,11.11,193
+ivm,optimista,1,Reserva inicial,10412286650.26,9.14,289
+ivm,optimista,2,Aportes afiliados activos,84165751206.06,9.14,289
+ivm,optimista,3,Contribución estatal,135953674862.63,9.14,289
+ivm,optimista,4,Total aportes,220119426068.69,9.14,289
+ivm,optimista,5,Excedente gasto administrativo,4420814698.74,9.14,289
+ivm,optimista,6,Activo actuarial,234952527417.69,9.14,289
+ivm,optimista,7,Beneficios pensionistas vejez,273759705040.67,9.14,289
+ivm,optimista,8,Beneficios pensionistas invalidez,5095247577.91,9.14,289
+ivm,optimista,9,Beneficios pensionistas discapacidad,14736987976.94,9.14,289
+ivm,optimista,10,Beneficios pensionistas montepío viudas,43805008405.75,9.14,289
+ivm,optimista,11,Beneficios pensionistas montepío huérfanos,2487238155.3,9.14,289
+ivm,optimista,12,Beneficios auxilio funerales,1079492980.72,9.14,289
+ivm,optimista,13,Total beneficios,340963680137.29,9.14,289
+ivm,optimista,14,Gastos administrativos,3366630048.24,9.14,289
+ivm,optimista,15,Pasivo actuarial,344330310185.53,9.14,289
+ivm,optimista,16,Balance actuarial,-109377782767.84,9.14,289
+ivm,base,1,Reserva inicial,5391788986.68,9.28,306
+ivm,base,2,Aportes afiliados activos,84165751206.06,9.28,306
+ivm,base,3,Contribución estatal,81808052483.67,9.28,306
+ivm,base,4,Total aportes,165973803689.73,9.28,306
+ivm,base,5,Excedente gasto administrativo,4420814698.74,9.28,306
+ivm,base,6,Activo actuarial,175786407375.15,9.28,306
+ivm,base,7,Beneficios pensionistas vejez,273759705040.67,9.28,306
+ivm,base,8,Beneficios pensionistas invalidez,5095247577.91,9.28,306
+ivm,base,9,Beneficios pensionistas discapacidad,14736987976.94,9.28,306
+ivm,base,10,Beneficios pensionistas montepío viudas,43805008405.75,9.28,306
+ivm,base,11,Beneficios pensionistas montepío huérfanos,2487238155.3,9.28,306
+ivm,base,12,Beneficios auxilio funerales,1079492980.72,9.28,306
+ivm,base,13,Total beneficios,340963680137.29,9.28,306
+ivm,base,14,Gastos administrativos,3366630048.24,9.28,306
+ivm,base,15,Pasivo actuarial,344330310185.53,9.28,306
+ivm,base,16,Balance actuarial,-168543902810.38,9.28,306
+ivm,pesimista,1,Reserva inicial,5391788986.68,9.42,323
+ivm,pesimista,2,Aportes afiliados activos,84165751206.06,9.42,323
+ivm,pesimista,3,Contribución estatal,0,9.42,323
+ivm,pesimista,4,Total aportes,84165751206.06,9.42,323
+ivm,pesimista,5,Excedente gasto administrativo,4420814698.74,9.42,323
+ivm,pesimista,6,Activo actuarial,93978354891.48,9.42,323
+ivm,pesimista,7,Beneficios pensionistas vejez,273759705040.67,9.42,323
+ivm,pesimista,8,Beneficios pensionistas invalidez,5095247577.91,9.42,323
+ivm,pesimista,9,Beneficios pensionistas discapacidad,14736987976.94,9.42,323
+ivm,pesimista,10,Beneficios pensionistas montepío viudas,43805008405.75,9.42,323
+ivm,pesimista,11,Beneficios pensionistas montepío huérfanos,2487238155.3,9.42,323
+ivm,pesimista,12,Beneficios auxilio funerales,1079492980.72,9.42,323
+ivm,pesimista,13,Total beneficios,340963680137.29,9.42,323
+ivm,pesimista,14,Gastos administrativos,3366630048.24,9.42,323
+ivm,pesimista,15,Pasivo actuarial,344330310185.53,9.42,323
+ivm,pesimista,16,Balance actuarial,-250351955294.05,9.42,323
+ivm,legal,1,Reserva inicial,5391788986.68,9.56,340
+ivm,legal,2,Aportes afiliados activos,84165751206.06,9.56,340
+ivm,legal,3,Contribución estatal,139399976763.54,9.56,340
+ivm,legal,4,Total aportes,223565727969.6,9.56,340
+ivm,legal,5,Excedente gasto administrativo,4420814698.74,9.56,340
+ivm,legal,6,Activo actuarial,233378331655.02,9.56,340
+ivm,legal,7,Beneficios pensionistas vejez,273759705040.67,9.56,340
+ivm,legal,8,Beneficios pensionistas invalidez,5095247577.91,9.56,340
+ivm,legal,9,Beneficios pensionistas discapacidad,14736987976.94,9.56,340
+ivm,legal,10,Beneficios pensionistas montepío viudas,43805008405.75,9.56,340
+ivm,legal,11,Beneficios pensionistas montepío huérfanos,2487238155.3,9.56,340
+ivm,legal,12,Beneficios auxilio funerales,1079492980.72,9.56,340
+ivm,legal,13,Total beneficios,340963680137.29,9.56,340
+ivm,legal,14,Gastos administrativos,3366630048.24,9.56,340
+ivm,legal,15,Pasivo actuarial,344330310185.53,9.56,340
+ivm,legal,16,Balance actuarial,-110951978530.51,9.56,340
+ivm,reforma_integral,1,Reserva inicial,5391788986.68,10.27,493
+ivm,reforma_integral,2,Aportes afiliados activos,138821331058.17,10.27,493
+ivm,reforma_integral,3,Contribución estatal,94072540296.22,10.27,493
+ivm,reforma_integral,4,Total aportes,232893871354.39,10.27,493
+ivm,reforma_integral,5,Excedente gasto administrativo,8588777087.51,10.27,493
+ivm,reforma_integral,6,Activo actuarial,246874437428.59,10.27,493
+ivm,reforma_integral,7,Beneficios pensionistas vejez,173196576165.78,10.27,493
+ivm,reforma_integral,8,Beneficios pensionistas invalidez,4315606358.07,10.27,493
+ivm,reforma_integral,9,Beneficios pensionistas discapacidad,6881255133.7,10.27,493
+ivm,reforma_integral,10,Beneficios pensionistas montepío viudas,39987644071.84,10.27,493
+ivm,reforma_integral,11,Beneficios pensionistas montepío huérfanos,2844015338.39,10.27,493
+ivm,reforma_integral,12,Beneficios auxilio funerales,1697088883.2,10.27,493
+ivm,reforma_integral,13,Total beneficios,228922185950.98,10.27,493
+ivm,reforma_integral,14,Gastos administrativos,5552853242.33,10.27,493
+ivm,reforma_integral,15,Pasivo actuarial,234475039193.3,10.27,493
+ivm,reforma_integral,16,Balance actuarial,12399398235.28,10.27,493
+ivm,reforma_urgente,1,Reserva inicial,5391788986.68,10.45,524
+ivm,reforma_urgente,2,Aportes afiliados activos,112377396072.54,10.45,524
+ivm,reforma_urgente,3,Contribución estatal,98783391764.76,10.45,524
+ivm,reforma_urgente,4,Total aportes,211160787837.3,10.45,524
+ivm,reforma_urgente,5,Excedente gasto administrativo,6915909613,10.45,524
+ivm,reforma_urgente,6,Activo actuarial,223468486436.98,10.45,524
+ivm,reforma_urgente,7,Beneficios pensionistas vejez,186338967322.54,10.45,524
+ivm,reforma_urgente,8,Beneficios pensionistas invalidez,4107969730.01,10.45,524
+ivm,reforma_urgente,9,Beneficios pensionistas discapacidad,10849553226.01,10.45,524
+ivm,reforma_urgente,10,Beneficios pensionistas montepío viudas,43195695935.97,10.45,524
+ivm,reforma_urgente,11,Beneficios pensionistas montepío huérfanos,2466293197.37,10.45,524
+ivm,reforma_urgente,12,Beneficios auxilio funerales,1107126615.49,10.45,524
+ivm,reforma_urgente,13,Total beneficios,248065606027.4,10.45,524
+ivm,reforma_urgente,14,Gastos administrativos,4495095842.9,10.45,524
+ivm,reforma_urgente,15,Pasivo actuarial,252560701870.3,10.45,524
+ivm,reforma_urgente,16,Balance actuarial,-29092215433.32,10.45,524
+ivm,reforma_comision,1,Reserva inicial,5391788986.68,10.60,546
+ivm,reforma_comision,2,Aportes afiliados activos,106191622441.84,10.60,546
+ivm,reforma_comision,3,Contribución estatal,92421138193.9,10.60,546
+ivm,reforma_comision,4,Total aportes,198612760635.74,10.60,546
+ivm,reforma_comision,5,Excedente gasto administrativo,5782475835.62,10.60,546
+ivm,reforma_comision,6,Activo actuarial,209787025458.04,10.60,546
+ivm,reforma_comision,7,Beneficios pensionistas vejez,170270149891.76,10.60,546
+ivm,reforma_comision,8,Beneficios pensionistas invalidez,3930517376.37,10.60,546
+ivm,reforma_comision,9,Beneficios pensionistas discapacidad,9821432492.12,10.60,546
+ivm,reforma_comision,10,Beneficios pensionistas montepío viudas,44619515995.84,10.60,546
+ivm,reforma_comision,11,Beneficios pensionistas montepío huérfanos,2411229728.66,10.60,546
+ivm,reforma_comision,12,Beneficios auxilio funerales,1143570330.52,10.60,546
+ivm,reforma_comision,13,Total beneficios,232196415815.26,10.60,546
+ivm,reforma_comision,14,Gastos administrativos,4247664897.67,10.60,546
+ivm,reforma_comision,15,Pasivo actuarial,236444080712.93,10.60,546
+ivm,reforma_comision,16,Balance actuarial,-26657055254.9,10.60,546
+ivm,ri_sin_csd,1,Reserva inicial,5391788986.68,C.2,587
+ivm,ri_sin_csd,2,Aportes afiliados activos,134162989176.16,C.2,587
+ivm,ri_sin_csd,3,Contribución estatal,90966979041.54,C.2,587
+ivm,ri_sin_csd,4,Total aportes,225129968217.7,C.2,587
+ivm,ri_sin_csd,5,Excedente gasto administrativo,8271980842.57,C.2,587
+ivm,ri_sin_csd,6,Activo actuarial,238793738046.96,C.2,587
+ivm,ri_sin_csd,7,Beneficios pensionistas vejez,192521891632.7,C.2,587
+ivm,ri_sin_csd,8,Beneficios pensionistas invalidez,4270094867.73,C.2,587
+ivm,ri_sin_csd,9,Beneficios pensionistas discapacidad,6868396338.81,C.2,587
+ivm,ri_sin_csd,10,Beneficios pensionistas montepío viudas,41516327367.19,C.2,587
+ivm,ri_sin_csd,11,Beneficios pensionistas montepío huérfanos,2883948927.56,C.2,587
+ivm,ri_sin_csd,12,Beneficios auxilio funerales,1617630946.21,C.2,587
+ivm,ri_sin_csd,13,Total beneficios,249678290080.19,C.2,587
+ivm,ri_sin_csd,14,Gastos administrativos,5366519567.05,C.2,587
+ivm,ri_sin_csd,15,Pasivo actuarial,255044809647.24,C.2,587
+ivm,ri_sin_csd,16,Balance actuarial,-16251071600.29,C.2,587
+ivm,ri_sin_rec_aportes,1,Reserva inicial,5391788986.68,C.16,604
+ivm,ri_sin_rec_aportes,2,Aportes afiliados activos,139019946242.14,C.16,604
+ivm,ri_sin_rec_aportes,3,Contribución estatal,94204950418.86,C.16,604
+ivm,ri_sin_rec_aportes,4,Total aportes,233224896661,C.16,604
+ivm,ri_sin_rec_aportes,5,Excedente gasto administrativo,8602725384.33,C.16,604
+ivm,ri_sin_rec_aportes,6,Activo actuarial,247219411032.01,C.16,604
+ivm,ri_sin_rec_aportes,7,Beneficios pensionistas vejez,171950006203.3,C.16,604
+ivm,ri_sin_rec_aportes,8,Beneficios pensionistas invalidez,4319132229.96,C.16,604
+ivm,ri_sin_rec_aportes,9,Beneficios pensionistas discapacidad,6881522304.61,C.16,604
+ivm,ri_sin_rec_aportes,10,Beneficios pensionistas montepío viudas,39805531533.1,C.16,604
+ivm,ri_sin_rec_aportes,11,Beneficios pensionistas montepío huérfanos,2838590337.54,C.16,604
+ivm,ri_sin_rec_aportes,12,Beneficios auxilio funerales,1700134213.37,C.16,604
+ivm,ri_sin_rec_aportes,13,Total beneficios,227494916821.88,C.16,604
+ivm,ri_sin_rec_aportes,14,Gastos administrativos,5560797849.69,C.16,604
+ivm,ri_sin_rec_aportes,15,Pasivo actuarial,233055714671.56,C.16,604
+ivm,ri_sin_rec_aportes,16,Balance actuarial,14163696360.45,C.16,604
+ivm,ri_sin_decimos,1,Reserva inicial,5391788986.68,C.30,621
+ivm,ri_sin_decimos,2,Aportes afiliados activos,128211721901.26,C.30,621
+ivm,ri_sin_decimos,3,Contribución estatal,86999467524.94,C.30,621
+ivm,ri_sin_decimos,4,Total aportes,215211189426.2,C.30,621
+ivm,ri_sin_decimos,5,Excedente gasto administrativo,7830151254.92,C.30,621
+ivm,ri_sin_decimos,6,Activo actuarial,228433129667.8,C.30,621
+ivm,ri_sin_decimos,7,Beneficios pensionistas vejez,176429568554.39,C.30,621
+ivm,ri_sin_decimos,8,Beneficios pensionistas invalidez,4376946783.52,C.30,621
+ivm,ri_sin_decimos,9,Beneficios pensionistas discapacidad,6984078850.9,C.30,621
+ivm,ri_sin_decimos,10,Beneficios pensionistas montepío viudas,39987644071.84,C.30,621
+ivm,ri_sin_decimos,11,Beneficios pensionistas montepío huérfanos,2844015338.39,C.30,621
+ivm,ri_sin_decimos,12,Beneficios auxilio funerales,1697088883.2,C.30,621
+ivm,ri_sin_decimos,13,Total beneficios,232319342482.23,C.30,621
+ivm,ri_sin_decimos,14,Gastos administrativos,5128468876.05,C.30,621
+ivm,ri_sin_decimos,15,Pasivo actuarial,237447811358.28,C.30,621
+ivm,ri_sin_decimos,16,Balance actuarial,-9014681690.48,C.30,621
+ivm,ri_sin_fondos_reserva,1,Reserva inicial,5391788986.68,C.44,638
+ivm,ri_sin_fondos_reserva,2,Aportes afiliados activos,133306444005.14,C.44,638
+ivm,ri_sin_fondos_reserva,3,Contribución estatal,90395948927.53,C.44,638
+ivm,ri_sin_fondos_reserva,4,Total aportes,223702392932.68,C.44,638
+ivm,ri_sin_fondos_reserva,5,Excedente gasto administrativo,8194534008.45,C.44,638
+ivm,ri_sin_fondos_reserva,6,Activo actuarial,237288715927.81,C.44,638
+ivm,ri_sin_fondos_reserva,7,Beneficios pensionistas vejez,166730599276.45,C.44,638
+ivm,ri_sin_fondos_reserva,8,Beneficios pensionistas invalidez,4192925507.18,C.44,638
+ivm,ri_sin_fondos_reserva,9,Beneficios pensionistas discapacidad,6675607699.3,C.44,638
+ivm,ri_sin_fondos_reserva,10,Beneficios pensionistas montepío viudas,39987644071.84,C.44,638
+ivm,ri_sin_fondos_reserva,11,Beneficios pensionistas montepío huérfanos,2844015338.39,C.44,638
+ivm,ri_sin_fondos_reserva,12,Beneficios auxilio funerales,1697088883.2,C.44,638
+ivm,ri_sin_fondos_reserva,13,Total beneficios,222127880776.36,C.44,638
+ivm,ri_sin_fondos_reserva,14,Gastos administrativos,5332257760.21,C.44,638
+ivm,ri_sin_fondos_reserva,15,Pasivo actuarial,227460138536.57,C.44,638
+ivm,ri_sin_fondos_reserva,16,Balance actuarial,9828577391.24,C.44,638
+ivm,ri_sin_utilidades,1,Reserva inicial,5391788986.68,C.58,655
+ivm,ri_sin_utilidades,2,Aportes afiliados activos,133435671885.16,C.58,655
+ivm,ri_sin_utilidades,3,Contribución estatal,90482100847.54,C.58,655
+ivm,ri_sin_utilidades,4,Total aportes,223917772732.7,C.58,655
+ivm,ri_sin_utilidades,5,Excedente gasto administrativo,8203238548.27,C.58,655
+ivm,ri_sin_utilidades,6,Activo actuarial,237512800267.65,C.58,655
+ivm,ri_sin_utilidades,7,Beneficios pensionistas vejez,166730599276.45,C.58,655
+ivm,ri_sin_utilidades,8,Beneficios pensionistas invalidez,4192925507.18,C.58,655
+ivm,ri_sin_utilidades,9,Beneficios pensionistas discapacidad,6675607699.3,C.58,655
+ivm,ri_sin_utilidades,10,Beneficios pensionistas montepío viudas,39987644071.84,C.58,655
+ivm,ri_sin_utilidades,11,Beneficios pensionistas montepío huérfanos,2844015338.39,C.58,655
+ivm,ri_sin_utilidades,12,Beneficios auxilio funerales,1697088883.2,C.58,655
+ivm,ri_sin_utilidades,13,Total beneficios,222127880776.36,C.58,655
+ivm,ri_sin_utilidades,14,Gastos administrativos,5337426875.41,C.58,655
+ivm,ri_sin_utilidades,15,Pasivo actuarial,227465307651.77,C.58,655
+ivm,ri_sin_utilidades,16,Balance actuarial,10047492615.88,C.58,655
+ivm,ri_sin_rev_aportes,1,Reserva inicial,5391788986.68,C.72,672
+ivm,ri_sin_rev_aportes,2,Aportes afiliados activos,138821331058.17,C.72,672
+ivm,ri_sin_rev_aportes,3,Contribución estatal,94072540296.22,C.72,672
+ivm,ri_sin_rev_aportes,4,Total aportes,232893871354.39,C.72,672
+ivm,ri_sin_rev_aportes,5,Excedente gasto administrativo,8588777087.51,C.72,672
+ivm,ri_sin_rev_aportes,6,Activo actuarial,246874437428.59,C.72,672
+ivm,ri_sin_rev_aportes,7,Beneficios pensionistas vejez,164575277770.82,C.72,672
+ivm,ri_sin_rev_aportes,8,Beneficios pensionistas invalidez,4152031890.22,C.72,672
+ivm,ri_sin_rev_aportes,9,Beneficios pensionistas discapacidad,6607058554.5,C.72,672
+ivm,ri_sin_rev_aportes,10,Beneficios pensionistas montepío viudas,39987644071.84,C.72,672
+ivm,ri_sin_rev_aportes,11,Beneficios pensionistas montepío huérfanos,2844015338.39,C.72,672
+ivm,ri_sin_rev_aportes,12,Beneficios auxilio funerales,1697088883.2,C.72,672
+ivm,ri_sin_rev_aportes,13,Total beneficios,219863116508.97,C.72,672
+ivm,ri_sin_rev_aportes,14,Gastos administrativos,5552853242.33,C.72,672
+ivm,ri_sin_rev_aportes,15,Pasivo actuarial,225415969751.29,C.72,672
+ivm,ri_sin_rev_aportes,16,Balance actuarial,21458467677.29,C.72,672
+ivm,ri_sin_base_calculo,1,Reserva inicial,5391788986.68,C.86,689
+ivm,ri_sin_base_calculo,2,Aportes afiliados activos,138821331058.17,C.86,689
+ivm,ri_sin_base_calculo,3,Contribución estatal,94072540296.22,C.86,689
+ivm,ri_sin_base_calculo,4,Total aportes,232893871354.39,C.86,689
+ivm,ri_sin_base_calculo,5,Excedente gasto administrativo,8588777087.51,C.86,689
+ivm,ri_sin_base_calculo,6,Activo actuarial,246874437428.59,C.86,689
+ivm,ri_sin_base_calculo,7,Beneficios pensionistas vejez,219891771699.62,C.86,689
+ivm,ri_sin_base_calculo,8,Beneficios pensionistas invalidez,5201566569.61,C.86,689
+ivm,ri_sin_base_calculo,9,Beneficios pensionistas discapacidad,8366372355.78,C.86,689
+ivm,ri_sin_base_calculo,10,Beneficios pensionistas montepío viudas,39987644071.84,C.86,689
+ivm,ri_sin_base_calculo,11,Beneficios pensionistas montepío huérfanos,2844015338.39,C.86,689
+ivm,ri_sin_base_calculo,12,Beneficios auxilio funerales,1697088883.2,C.86,689
+ivm,ri_sin_base_calculo,13,Total beneficios,277988458918.43,C.86,689
+ivm,ri_sin_base_calculo,14,Gastos administrativos,5552853242.33,C.86,689
+ivm,ri_sin_base_calculo,15,Pasivo actuarial,283541312160.76,C.86,689
+ivm,ri_sin_base_calculo,16,Balance actuarial,-36666874732.17,C.86,689
+ivm,ri_sin_coeficiente,1,Reserva inicial,5391788986.68,C.100,706
+ivm,ri_sin_coeficiente,2,Aportes afiliados activos,138821331058.17,C.100,706
+ivm,ri_sin_coeficiente,3,Contribución estatal,94072540296.22,C.100,706
+ivm,ri_sin_coeficiente,4,Total aportes,232893871354.39,C.100,706
+ivm,ri_sin_coeficiente,5,Excedente gasto administrativo,8588777087.51,C.100,706
+ivm,ri_sin_coeficiente,6,Activo actuarial,246874437428.59,C.100,706
+ivm,ri_sin_coeficiente,7,Beneficios pensionistas vejez,194749862466.34,C.100,706
+ivm,ri_sin_coeficiente,8,Beneficios pensionistas invalidez,4724542527.72,C.100,706
+ivm,ri_sin_coeficiente,9,Beneficios pensionistas discapacidad,7566746581.69,C.100,706
+ivm,ri_sin_coeficiente,10,Beneficios pensionistas montepío viudas,39987644071.84,C.100,706
+ivm,ri_sin_coeficiente,11,Beneficios pensionistas montepío huérfanos,2844015338.39,C.100,706
+ivm,ri_sin_coeficiente,12,Beneficios auxilio funerales,1697088883.2,C.100,706
+ivm,ri_sin_coeficiente,13,Total beneficios,251569899869.17,C.100,706
+ivm,ri_sin_coeficiente,14,Gastos administrativos,5552853242.33,C.100,706
+ivm,ri_sin_coeficiente,15,Pasivo actuarial,257122753111.5,C.100,706
+ivm,ri_sin_coeficiente,16,Balance actuarial,-10248315682.91,C.100,706
+ivm,ri_sin_maximas,1,Reserva inicial,5391788986.68,C.114,723
+ivm,ri_sin_maximas,2,Aportes afiliados activos,138821331058.17,C.114,723
+ivm,ri_sin_maximas,3,Contribución estatal,94072540296.22,C.114,723
+ivm,ri_sin_maximas,4,Total aportes,232893871354.39,C.114,723
+ivm,ri_sin_maximas,5,Excedente gasto administrativo,8588777087.51,C.114,723
+ivm,ri_sin_maximas,6,Activo actuarial,246874437428.59,C.114,723
+ivm,ri_sin_maximas,7,Beneficios pensionistas vejez,174274239999.78,C.114,723
+ivm,ri_sin_maximas,8,Beneficios pensionistas invalidez,4336053166.56,C.114,723
+ivm,ri_sin_maximas,9,Beneficios pensionistas discapacidad,6915529706.1,C.114,723
+ivm,ri_sin_maximas,10,Beneficios pensionistas montepío viudas,39987644071.84,C.114,723
+ivm,ri_sin_maximas,11,Beneficios pensionistas montepío huérfanos,2844015338.39,C.114,723
+ivm,ri_sin_maximas,12,Beneficios auxilio funerales,1697088883.2,C.114,723
+ivm,ri_sin_maximas,13,Total beneficios,230054571165.85,C.114,723
+ivm,ri_sin_maximas,14,Gastos administrativos,5552853242.33,C.114,723
+ivm,ri_sin_maximas,15,Pasivo actuarial,235607424408.18,C.114,723
+ivm,ri_sin_maximas,16,Balance actuarial,11267013020.41,C.114,723
+ivm,ri_sin_rev_pensiones,1,Reserva inicial,5391788986.68,C.128,740
+ivm,ri_sin_rev_pensiones,2,Aportes afiliados activos,138821331058.17,C.128,740
+ivm,ri_sin_rev_pensiones,3,Contribución estatal,94072540296.22,C.128,740
+ivm,ri_sin_rev_pensiones,4,Total aportes,232893871354.39,C.128,740
+ivm,ri_sin_rev_pensiones,5,Excedente gasto administrativo,8588777087.51,C.128,740
+ivm,ri_sin_rev_pensiones,6,Activo actuarial,246874437428.59,C.128,740
+ivm,ri_sin_rev_pensiones,7,Beneficios pensionistas vejez,182787471575.99,C.128,740
+ivm,ri_sin_rev_pensiones,8,Beneficios pensionistas invalidez,4485812439.65,C.128,740
+ivm,ri_sin_rev_pensiones,9,Beneficios pensionistas discapacidad,7341659223.03,C.128,740
+ivm,ri_sin_rev_pensiones,10,Beneficios pensionistas montepío viudas,42428711962.24,C.128,740
+ivm,ri_sin_rev_pensiones,11,Beneficios pensionistas montepío huérfanos,2930375978.09,C.128,740
+ivm,ri_sin_rev_pensiones,12,Beneficios auxilio funerales,1697088883.2,C.128,740
+ivm,ri_sin_rev_pensiones,13,Total beneficios,241671120062.2,C.128,740
+ivm,ri_sin_rev_pensiones,14,Gastos administrativos,5552853242.33,C.128,740
+ivm,ri_sin_rev_pensiones,15,Pasivo actuarial,247223973304.53,C.128,740
+ivm,ri_sin_rev_pensiones,16,Balance actuarial,-349535875.94,C.128,740
+ivm,ri_sin_independientes,1,Reserva inicial,5391788986.68,C.142,757
+ivm,ri_sin_independientes,2,Aportes afiliados activos,127896865661.31,C.142,757
+ivm,ri_sin_independientes,3,Contribución estatal,86789563364.98,C.142,757
+ivm,ri_sin_independientes,4,Total aportes,214686429026.28,C.142,757
+ivm,ri_sin_independientes,5,Excedente gasto administrativo,7819093776.42,C.142,757
+ivm,ri_sin_independientes,6,Activo actuarial,227897311789.38,C.142,757
+ivm,ri_sin_independientes,7,Beneficios pensionistas vejez,171932564113.28,C.142,757
+ivm,ri_sin_independientes,8,Beneficios pensionistas invalidez,4243689752.25,C.142,757
+ivm,ri_sin_independientes,9,Beneficios pensionistas discapacidad,6848115003.38,C.142,757
+ivm,ri_sin_independientes,10,Beneficios pensionistas montepío viudas,39366861062.77,C.142,757
+ivm,ri_sin_independientes,11,Beneficios pensionistas montepío huérfanos,2858226485.39,C.142,757
+ivm,ri_sin_independientes,12,Beneficios auxilio funerales,1696976642.5,C.142,757
+ivm,ri_sin_independientes,13,Total beneficios,226946433059.58,C.142,757
+ivm,ri_sin_independientes,14,Gastos administrativos,5115874626.45,C.142,757
+ivm,ri_sin_independientes,15,Pasivo actuarial,232062307686.03,C.142,757
+ivm,ri_sin_independientes,16,Balance actuarial,-4164995896.65,C.142,757
+ivm,ri_sin_inclusivos,1,Reserva inicial,5391788986.68,C.156,774
+ivm,ri_sin_inclusivos,2,Aportes afiliados activos,134273078120.94,C.156,774
+ivm,ri_sin_inclusivos,3,Contribución estatal,91040371671.4,C.156,774
+ivm,ri_sin_inclusivos,4,Total aportes,225313449792.34,C.156,774
+ivm,ri_sin_inclusivos,5,Excedente gasto administrativo,8272084488.55,C.156,774
+ivm,ri_sin_inclusivos,6,Activo actuarial,238977323267.57,C.156,774
+ivm,ri_sin_inclusivos,7,Beneficios pensionistas vejez,171336631851.96,C.156,774
+ivm,ri_sin_inclusivos,8,Beneficios pensionistas invalidez,4159825219.86,C.156,774
+ivm,ri_sin_inclusivos,9,Beneficios pensionistas discapacidad,6768708242.63,C.156,774
+ivm,ri_sin_inclusivos,10,Beneficios pensionistas montepío viudas,38318432929.03,C.156,774
+ivm,ri_sin_inclusivos,11,Beneficios pensionistas montepío huérfanos,2841955066.96,C.156,774
+ivm,ri_sin_inclusivos,12,Beneficios auxilio funerales,1404541176.34,C.156,774
+ivm,ri_sin_inclusivos,13,Total beneficios,224830094486.76,C.156,774
+ivm,ri_sin_inclusivos,14,Gastos administrativos,5370923124.84,C.156,774
+ivm,ri_sin_inclusivos,15,Pasivo actuarial,230201017611.6,C.156,774
+ivm,ri_sin_inclusivos,16,Balance actuarial,8776305655.97,C.156,774
+ivm,ri_sin_extension,1,Reserva inicial,5391788986.68,C.170,791
+ivm,ri_sin_extension,2,Aportes afiliados activos,144949873278.25,C.170,791
+ivm,ri_sin_extension,3,Contribución estatal,98158235109.61,C.170,791
+ivm,ri_sin_extension,4,Total aportes,243108108387.86,C.170,791
+ivm,ri_sin_extension,5,Excedente gasto administrativo,9023233884.32,C.170,791
+ivm,ri_sin_extension,6,Activo actuarial,257523131258.86,C.170,791
+ivm,ri_sin_extension,7,Beneficios pensionistas vejez,180677231688.38,C.170,791
+ivm,ri_sin_extension,8,Beneficios pensionistas invalidez,4394485035.97,C.170,791
+ivm,ri_sin_extension,9,Beneficios pensionistas discapacidad,7157450208.92,C.170,791
+ivm,ri_sin_extension,10,Beneficios pensionistas montepío viudas,38318432929.03,C.170,791
+ivm,ri_sin_extension,11,Beneficios pensionistas montepío huérfanos,2841955066.96,C.170,791
+ivm,ri_sin_extension,12,Beneficios auxilio funerales,1404541176.34,C.170,791
+ivm,ri_sin_extension,13,Total beneficios,234794096105.6,C.170,791
+ivm,ri_sin_extension,14,Gastos administrativos,5797994931.13,C.170,791
+ivm,ri_sin_extension,15,Pasivo actuarial,240592091036.73,C.170,791
+ivm,ri_sin_extension,16,Balance actuarial,16931040222.13,C.170,791
+ivm,ri_sin_discapacidad,1,Reserva inicial,5391788986.68,C.184,808
+ivm,ri_sin_discapacidad,2,Aportes afiliados activos,138355712490.22,C.184,808
+ivm,ri_sin_discapacidad,3,Contribución estatal,93761878193.81,C.184,808
+ivm,ri_sin_discapacidad,4,Total aportes,232117590684.03,C.184,808
+ivm,ri_sin_discapacidad,5,Excedente gasto administrativo,8556428137.65,C.184,808
+ivm,ri_sin_discapacidad,6,Activo actuarial,246065807808.36,C.184,808
+ivm,ri_sin_discapacidad,7,Beneficios pensionistas vejez,171594883322.91,C.184,808
+ivm,ri_sin_discapacidad,8,Beneficios pensionistas invalidez,4302643750.27,C.184,808
+ivm,ri_sin_discapacidad,9,Beneficios pensionistas discapacidad,10462687991.26,C.184,808
+ivm,ri_sin_discapacidad,10,Beneficios pensionistas montepío viudas,39879714206.17,C.184,808
+ivm,ri_sin_discapacidad,11,Beneficios pensionistas montepío huérfanos,2844568993.69,C.184,808
+ivm,ri_sin_discapacidad,12,Beneficios auxilio funerales,1694876588.38,C.184,808
+ivm,ri_sin_discapacidad,13,Total beneficios,230779374852.68,C.184,808
+ivm,ri_sin_discapacidad,14,Gastos administrativos,5534228499.61,C.184,808
+ivm,ri_sin_discapacidad,15,Pasivo actuarial,236313603352.29,C.184,808
+ivm,ri_sin_discapacidad,16,Balance actuarial,9752204456.07,C.184,808
+ivm,ri_sin_orfandad,1,Reserva inicial,5391788986.68,C.198,825
+ivm,ri_sin_orfandad,2,Aportes afiliados activos,138888008701.91,C.198,825
+ivm,ri_sin_orfandad,3,Contribución estatal,94116992058.71,C.198,825
+ivm,ri_sin_orfandad,4,Total aportes,233005000760.61,C.198,825
+ivm,ri_sin_orfandad,5,Excedente gasto administrativo,8593439703.81,C.198,825
+ivm,ri_sin_orfandad,6,Activo actuarial,246990229451.11,C.198,825
+ivm,ri_sin_orfandad,7,Beneficios pensionistas vejez,173196580646.78,C.198,825
+ivm,ri_sin_orfandad,8,Beneficios pensionistas invalidez,4315821529.02,C.198,825
+ivm,ri_sin_orfandad,9,Beneficios pensionistas discapacidad,6881500377.41,C.198,825
+ivm,ri_sin_orfandad,10,Beneficios pensionistas montepío viudas,39988086967.69,C.198,825
+ivm,ri_sin_orfandad,11,Beneficios pensionistas montepío huérfanos,2524336029.71,C.198,825
+ivm,ri_sin_orfandad,12,Beneficios auxilio funerales,1660226378.68,C.198,825
+ivm,ri_sin_orfandad,13,Total beneficios,228566551929.29,C.198,825
+ivm,ri_sin_orfandad,14,Gastos administrativos,5555520348.08,C.198,825
+ivm,ri_sin_orfandad,15,Pasivo actuarial,234122072277.36,C.198,825
+ivm,ri_sin_orfandad,16,Balance actuarial,12868157173.74,C.198,825
+ivm,ri_sin_montepio,1,Reserva inicial,5391788986.68,C.212,842
+ivm,ri_sin_montepio,2,Aportes afiliados activos,138821331058.17,C.212,842
+ivm,ri_sin_montepio,3,Contribución estatal,94072540296.22,C.212,842
+ivm,ri_sin_montepio,4,Total aportes,232893871354.39,C.212,842
+ivm,ri_sin_montepio,5,Excedente gasto administrativo,8588777087.51,C.212,842
+ivm,ri_sin_montepio,6,Activo actuarial,246874437428.59,C.212,842
+ivm,ri_sin_montepio,7,Beneficios pensionistas vejez,173196576165.78,C.212,842
+ivm,ri_sin_montepio,8,Beneficios pensionistas invalidez,4315606358.07,C.212,842
+ivm,ri_sin_montepio,9,Beneficios pensionistas discapacidad,6881255133.7,C.212,842
+ivm,ri_sin_montepio,10,Beneficios pensionistas montepío viudas,43595904819.56,C.212,842
+ivm,ri_sin_montepio,11,Beneficios pensionistas montepío huérfanos,2569039735.52,C.212,842
+ivm,ri_sin_montepio,12,Beneficios auxilio funerales,1697088883.2,C.212,842
+ivm,ri_sin_montepio,13,Total beneficios,232255471095.83,C.212,842
+ivm,ri_sin_montepio,14,Gastos administrativos,5552853242.33,C.212,842
+ivm,ri_sin_montepio,15,Pasivo actuarial,237808324338.16,C.212,842
+ivm,ri_sin_montepio,16,Balance actuarial,9066113090.43,C.212,842
+ivm,ri_sin_otros,1,Reserva inicial,5391788986.68,C.226,859
+ivm,ri_sin_otros,2,Aportes afiliados activos,127903709285.57,C.226,859
+ivm,ri_sin_otros,3,Contribución estatal,86794125781.15,C.226,859
+ivm,ri_sin_otros,4,Total aportes,214697835066.73,C.226,859
+ivm,ri_sin_otros,5,Excedente gasto administrativo,7825973133.94,C.226,859
+ivm,ri_sin_otros,6,Activo actuarial,227915597187.34,C.226,859
+ivm,ri_sin_otros,7,Beneficios pensionistas vejez,178883468885.6,C.226,859
+ivm,ri_sin_otros,8,Beneficios pensionistas invalidez,4096060238.67,C.226,859
+ivm,ri_sin_otros,9,Beneficios pensionistas discapacidad,6975097143.26,C.226,859
+ivm,ri_sin_otros,10,Beneficios pensionistas montepío viudas,35856032050.28,C.226,859
+ivm,ri_sin_otros,11,Beneficios pensionistas montepío huérfanos,2868863395.77,C.226,859
+ivm,ri_sin_otros,12,Beneficios auxilio funerales,1146897445.49,C.226,859
+ivm,ri_sin_otros,13,Total beneficios,229826419159.07,C.226,859
+ivm,ri_sin_otros,14,Gastos administrativos,5116148371.42,C.226,859
+ivm,ri_sin_otros,15,Pasivo actuarial,234942567530.49,C.226,859
+ivm,ri_sin_otros,16,Balance actuarial,-7026970343.15,C.226,859
+ivm,ri_incremento_masivo,1,Reserva inicial,5391788986.68,C.240,876
+ivm,ri_incremento_masivo,2,Aportes afiliados activos,138061305544.48,C.240,876
+ivm,ri_incremento_masivo,3,Contribución estatal,93565856620.42,C.240,876
+ivm,ri_incremento_masivo,4,Total aportes,231627162164.9,C.240,876
+ivm,ri_incremento_masivo,5,Excedente gasto administrativo,8531402497.22,C.240,876
+ivm,ri_incremento_masivo,6,Activo actuarial,245550353648.8,C.240,876
+ivm,ri_incremento_masivo,7,Beneficios pensionistas vejez,179493136510.87,C.240,876
+ivm,ri_incremento_masivo,8,Beneficios pensionistas invalidez,4304535303.24,C.240,876
+ivm,ri_incremento_masivo,9,Beneficios pensionistas discapacidad,6877762807.89,C.240,876
+ivm,ri_incremento_masivo,10,Beneficios pensionistas montepío viudas,40195234130.35,C.240,876
+ivm,ri_incremento_masivo,11,Beneficios pensionistas montepío huérfanos,2860903938.81,C.240,876
+ivm,ri_incremento_masivo,12,Beneficios auxilio funerales,1711188685.44,C.240,876
+ivm,ri_incremento_masivo,13,Total beneficios,235442761376.58,C.240,876
+ivm,ri_incremento_masivo,14,Gastos administrativos,5522452221.78,C.240,876
+ivm,ri_incremento_masivo,15,Pasivo actuarial,240965213598.36,C.240,876
+ivm,ri_incremento_masivo,16,Balance actuarial,4585140050.44,C.240,876
+ivm,ru_sin_csd,1,Reserva inicial,5391788986.68,C.254,893
+ivm,ru_sin_csd,2,Aportes afiliados activos,110397323741.03,C.254,893
+ivm,ru_sin_csd,3,Contribución estatal,102967604513.39,C.254,893
+ivm,ru_sin_csd,4,Total aportes,213364928254.41,C.254,893
+ivm,ru_sin_csd,5,Excedente gasto administrativo,6776882206.9,C.254,893
+ivm,ru_sin_csd,6,Activo actuarial,225533599447.99,C.254,893
+ivm,ru_sin_csd,7,Beneficios pensionistas vejez,196209561105.09,C.254,893
+ivm,ru_sin_csd,8,Beneficios pensionistas invalidez,4084715647.3,C.254,893
+ivm,ru_sin_csd,9,Beneficios pensionistas discapacidad,10832487970.02,C.254,893
+ivm,ru_sin_csd,10,Beneficios pensionistas montepío viudas,43805008405.75,C.254,893
+ivm,ru_sin_csd,11,Beneficios pensionistas montepío huérfanos,2487238155.3,C.254,893
+ivm,ru_sin_csd,12,Beneficios auxilio funerales,1079492980.72,C.254,893
+ivm,ru_sin_csd,13,Total beneficios,258498504264.18,C.254,893
+ivm,ru_sin_csd,14,Gastos administrativos,4415892949.64,C.254,893
+ivm,ru_sin_csd,15,Pasivo actuarial,262914397213.82,C.254,893
+ivm,ru_sin_csd,16,Balance actuarial,-37380797765.83,C.254,893
+ivm,ru_sin_decimos,1,Reserva inicial,5391788986.68,C.268,910
+ivm,ru_sin_decimos,2,Aportes afiliados activos,112377396072.54,C.268,910
+ivm,ru_sin_decimos,3,Contribución estatal,100320596202.78,C.268,910
+ivm,ru_sin_decimos,4,Total aportes,212697992275.31,C.268,910
+ivm,ru_sin_decimos,5,Excedente gasto administrativo,6915909613,C.268,910
+ivm,ru_sin_decimos,6,Activo actuarial,225005690874.99,C.268,910
+ivm,ru_sin_decimos,7,Beneficios pensionistas vejez,189929267537.85,C.268,910
+ivm,ru_sin_decimos,8,Beneficios pensionistas invalidez,4160377331.08,C.268,910
+ivm,ru_sin_decimos,9,Beneficios pensionistas discapacidad,11049856504.67,C.268,910
+ivm,ru_sin_decimos,10,Beneficios pensionistas montepío viudas,43195695935.97,C.268,910
+ivm,ru_sin_decimos,11,Beneficios pensionistas montepío huérfanos,2466293197.37,C.268,910
+ivm,ru_sin_decimos,12,Beneficios auxilio funerales,1107126615.49,C.268,910
+ivm,ru_sin_decimos,13,Total beneficios,251908617122.44,C.268,910
+ivm,ru_sin_decimos,14,Gastos administrativos,4495095842.9,C.268,910
+ivm,ru_sin_decimos,15,Pasivo actuarial,256403712965.34,C.268,910
+ivm,ru_sin_decimos,16,Balance actuarial,-31398022090.35,C.268,910
+ivm,ru_sin_rev_aportes,1,Reserva inicial,5391788986.68,C.282,927
+ivm,ru_sin_rev_aportes,2,Aportes afiliados activos,112377396072.54,C.282,927
+ivm,ru_sin_rev_aportes,3,Contribución estatal,95708987981.9,C.282,927
+ivm,ru_sin_rev_aportes,4,Total aportes,208086384054.43,C.282,927
+ivm,ru_sin_rev_aportes,5,Excedente gasto administrativo,6915909613,C.282,927
+ivm,ru_sin_rev_aportes,6,Activo actuarial,220394082654.11,C.282,927
+ivm,ru_sin_rev_aportes,7,Beneficios pensionistas vejez,179158379624.83,C.282,927
+ivm,ru_sin_rev_aportes,8,Beneficios pensionistas invalidez,4003154527.88,C.282,927
+ivm,ru_sin_rev_aportes,9,Beneficios pensionistas discapacidad,10448946668.69,C.282,927
+ivm,ru_sin_rev_aportes,10,Beneficios pensionistas montepío viudas,43195695935.97,C.282,927
+ivm,ru_sin_rev_aportes,11,Beneficios pensionistas montepío huérfanos,2466293197.37,C.282,927
+ivm,ru_sin_rev_aportes,12,Beneficios auxilio funerales,1107126615.49,C.282,927
+ivm,ru_sin_rev_aportes,13,Total beneficios,240379596570.23,C.282,927
+ivm,ru_sin_rev_aportes,14,Gastos administrativos,4495095842.9,C.282,927
+ivm,ru_sin_rev_aportes,15,Pasivo actuarial,244874692413.13,C.282,927
+ivm,ru_sin_rev_aportes,16,Balance actuarial,-24480609759.02,C.282,927
+ivm,ru_sin_base_calculo,1,Reserva inicial,5391788986.68,C.296,944
+ivm,ru_sin_base_calculo,2,Aportes afiliados activos,112377396072.54,C.296,944
+ivm,ru_sin_base_calculo,3,Contribución estatal,120985768833.45,C.296,944
+ivm,ru_sin_base_calculo,4,Total aportes,233363164905.98,C.296,944
+ivm,ru_sin_base_calculo,5,Excedente gasto administrativo,6915909613,C.296,944
+ivm,ru_sin_base_calculo,6,Activo actuarial,245670863505.66,C.296,944
+ivm,ru_sin_base_calculo,7,Beneficios pensionistas vejez,238194922521.38,C.296,944
+ivm,ru_sin_base_calculo,8,Beneficios pensionistas invalidez,4864910181.44,C.296,944
+ivm,ru_sin_base_calculo,9,Beneficios pensionistas discapacidad,13742600247.46,C.296,944
+ivm,ru_sin_base_calculo,10,Beneficios pensionistas montepío viudas,43195695935.97,C.296,944
+ivm,ru_sin_base_calculo,11,Beneficios pensionistas montepío huérfanos,2466293197.37,C.296,944
+ivm,ru_sin_base_calculo,12,Beneficios auxilio funerales,1107126615.49,C.296,944
+ivm,ru_sin_base_calculo,13,Total beneficios,303571548699.11,C.296,944
+ivm,ru_sin_base_calculo,14,Gastos administrativos,4495095842.9,C.296,944
+ivm,ru_sin_base_calculo,15,Pasivo actuarial,308066644542.01,C.296,944
+ivm,ru_sin_base_calculo,16,Balance actuarial,-62395781036.35,C.296,944
+ivm,ru_sin_coeficiente,1,Reserva inicial,5391788986.68,C.310,961
+ivm,ru_sin_coeficiente,2,Aportes afiliados activos,112377396072.54,C.310,961
+ivm,ru_sin_coeficiente,3,Contribución estatal,106469419850.09,C.310,961
+ivm,ru_sin_coeficiente,4,Total aportes,218846815922.62,C.310,961
+ivm,ru_sin_coeficiente,5,Excedente gasto administrativo,6915909613,C.310,961
+ivm,ru_sin_coeficiente,6,Activo actuarial,231154514522.3,C.310,961
+ivm,ru_sin_coeficiente,7,Beneficios pensionistas vejez,204290483137.21,C.310,961
+ivm,ru_sin_coeficiente,8,Beneficios pensionistas invalidez,4370007735.35,C.310,961
+ivm,ru_sin_coeficiente,9,Beneficios pensionistas discapacidad,11851069619.31,C.310,961
+ivm,ru_sin_coeficiente,10,Beneficios pensionistas montepío viudas,43195695935.97,C.310,961
+ivm,ru_sin_coeficiente,11,Beneficios pensionistas montepío huérfanos,2466293197.37,C.310,961
+ivm,ru_sin_coeficiente,12,Beneficios auxilio funerales,1107126615.49,C.310,961
+ivm,ru_sin_coeficiente,13,Total beneficios,267280676240.71,C.310,961
+ivm,ru_sin_coeficiente,14,Gastos administrativos,4495095842.9,C.310,961
+ivm,ru_sin_coeficiente,15,Pasivo actuarial,271775772083.61,C.310,961
+ivm,ru_sin_coeficiente,16,Balance actuarial,-40621257561.31,C.310,961
+ivm,ru_sin_rev_pensiones,1,Reserva inicial,5391788986.68,C.324,978
+ivm,ru_sin_rev_pensiones,2,Aportes afiliados activos,112377396072.54,C.324,978
+ivm,ru_sin_rev_pensiones,3,Contribución estatal,99980975650.85,C.324,978
+ivm,ru_sin_rev_pensiones,4,Total aportes,212358371723.39,C.324,978
+ivm,ru_sin_rev_pensiones,5,Excedente gasto administrativo,6915909613,C.324,978
+ivm,ru_sin_rev_pensiones,6,Activo actuarial,224666070323.07,C.324,978
+ivm,ru_sin_rev_pensiones,7,Beneficios pensionistas vejez,189112073682.86,C.324,978
+ivm,ru_sin_rev_pensiones,8,Beneficios pensionistas invalidez,4157165143.61,C.324,978
+ivm,ru_sin_rev_pensiones,9,Beneficios pensionistas discapacidad,11021211167.32,C.324,978
+ivm,ru_sin_rev_pensiones,10,Beneficios pensionistas montepío viudas,43195695935.97,C.324,978
+ivm,ru_sin_rev_pensiones,11,Beneficios pensionistas montepío huérfanos,2466293197.37,C.324,978
+ivm,ru_sin_rev_pensiones,12,Beneficios auxilio funerales,1107126615.49,C.324,978
+ivm,ru_sin_rev_pensiones,13,Total beneficios,251059565742.63,C.324,978
+ivm,ru_sin_rev_pensiones,14,Gastos administrativos,4495095842.9,C.324,978
+ivm,ru_sin_rev_pensiones,15,Pasivo actuarial,255554661585.53,C.324,978
+ivm,ru_sin_rev_pensiones,16,Balance actuarial,-30888591262.46,C.324,978

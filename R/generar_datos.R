@@ -171,3 +171,80 @@ writeLines(c("// Generado por R/generar_datos.R. No editar a mano.",
 cat("Datos generados:", nrow(seguros), "seguros,", nrow(escenarios), "escenarios,",
     nrow(reservas), "filas de reservas,",
     nrow(flujo), "de flujo proyectado y", nrow(historico), "de flujo histórico.\n")
+
+# 5. RESULTADOS DETALLADOS POR ESCENARIO ------------------------------------
+# Tablas de balance actuarial, balance dinámico y balance corriente de cada escenario
+# (datos/resultados/). Se generan en un archivo por seguro (sitio/data/res_<seguro>.js)
+# que el sitio carga solo cuando se abre ese seguro.
+dir_res <- file.path(dir_datos, "resultados")
+leer_res <- function(nombre, clases = NA) {
+  read.csv(file.path(dir_res, paste0(nombre, ".csv")), encoding = "UTF-8", stringsAsFactors = FALSE,
+           na.strings = "", colClasses = clases)
+}
+bal_act   <- leer_res("balance_actuarial", c(tabla = "character"))
+tab_meta  <- leer_res("tablas", c(tabla = "character"))
+variantes <- leer_res("variantes", c(tabla = "character"))
+
+for (sid in seguros$id) {
+  ser <- leer_res(paste0("series_", sid))
+  ids <- unique(tab_meta$escenario[tab_meta$seguro == sid])
+  esc_l <- lapply(ids, function(eid) {
+    b <- bal_act[bal_act$seguro == sid & bal_act$escenario == eid, ]
+    b <- b[order(b$orden), ]
+    m <- tab_meta[tab_meta$seguro == sid & tab_meta$escenario == eid, ]
+    m <- m[order(m$orden), ]
+    tablas <- lapply(seq_len(nrow(m)), function(i) {
+      cols <- strsplit(m$columnas[i], "|", fixed = TRUE)[[1]]
+      s <- ser[ser$escenario == eid & ser$clave == m$clave[i], ]
+      anios <- sort(unique(s$anio))
+      datos <- lapply(anios, function(a) {
+        f <- s[s$anio == a, ]
+        unname(lapply(cols, function(cn) { v <- f$valor_usd[f$columna == cn]; if (length(v)) v else NA }))
+      })
+      list(titulo = m$titulo[i], tabla = m$tabla[i], pagina = as.integer(m$pagina[i]),
+           cols = cols, anios = as.integer(anios), datos = datos)
+    })
+    names(tablas) <- m$clave
+    v <- variantes[variantes$seguro == sid & variantes$escenario == eid, ]
+    e <- escenarios[escenarios$seguro == sid & escenarios$escenario == eid, ]
+    list(id = eid,
+         grupo = if (nrow(v)) v$grupo else if (grepl("^reforma", eid)) eid else "diagnostico",
+         variante = if (nrow(v)) v$nombre else NA,
+         prima = if (nrow(v)) v$prima_suficiente else if (nrow(e)) e$prima_suficiente else NA,
+         tabla_balance = b$tabla[1], pagina_balance = as.integer(b$pagina[1]),
+         balance = unname(lapply(seq_len(nrow(b)), function(i) list(b$componente[i], b$valor_usd[i]))),
+         tablas = tablas)
+  })
+  js <- toJSON(list(escenarios = esc_l), auto_unbox = TRUE, na = "null", null = "null", digits = NA)
+  writeLines(c("// Generado por R/generar_datos.R. No editar a mano.",
+               paste0("window.IESS_RES = window.IESS_RES || {}; window.IESS_RES.", sid, " = ", js, ";")),
+             file.path(dir_salida, paste0("res_", sid, ".js")), useBytes = TRUE)
+}
+cat("Resultados detallados:", nrow(tab_meta), "tablas de", length(unique(paste(tab_meta$seguro, tab_meta$escenario))), "escenarios.\n")
+
+# 6. REFORMAS: MEDIDAS, RESUMEN Y GRADUALIDAD DE LA PRIMA ------------------------
+# Textos breves de cada medida (datos/reformas_medidas.csv), qué busca cada reforma
+# (datos/reformas.csv) y la subida gradual de la prima (datos/reformas_primas.csv).
+leer_datos <- function(nombre) read.csv(file.path(dir_datos, paste0(nombre, ".csv")), encoding = "UTF-8",
+                                        stringsAsFactors = FALSE, na.strings = "")
+ref_med <- leer_datos("reformas_medidas")
+ref_res <- leer_datos("reformas")
+ref_pri <- leer_datos("reformas_primas")
+stopifnot(all(paste(ref_med$seguro, ref_med$reforma) %in% paste(ref_res$seguro, ref_res$reforma)),
+          all(ref_res$seguro %in% seguros$id))
+reformas <- lapply(seq_len(nrow(ref_res)), function(i) {
+  r <- ref_res[i, ]
+  m <- ref_med[ref_med$seguro == r$seguro & ref_med$reforma == r$reforma, ]
+  m <- m[order(m$orden), ]
+  p <- ref_pri[ref_pri$seguro == r$seguro & ref_pri$reforma == r$reforma, ]
+  p <- p[order(p$anio), ]
+  list(seguro = r$seguro, reforma = r$reforma, que_busca = r$que_busca, aporte = r$aporte,
+       medidas = unname(lapply(seq_len(nrow(m)), function(k) list(m$medida[k], m$situacion_actual[k], m$cambio_propuesto[k], m$efecto_esperado[k]))),
+       prima = if (nrow(p)) list(tabla = p$tabla[1], anios = p$anio, trabajador = p$trabajador,
+                                 empleador = p$empleador, estado = p$estado, total = p$total) else NULL)
+})
+js <- toJSON(reformas, auto_unbox = TRUE, na = "null", null = "null", digits = NA)
+writeLines(c("// Generado por R/generar_datos.R. No editar a mano.", paste0("window.IESS_REF = ", js, ";")),
+           file.path(dir_salida, "reformas.js"), useBytes = TRUE)
+cat("Reformas:", nrow(ref_res), "combinaciones de seguro y reforma,", nrow(ref_med), "medidas.\n")
+

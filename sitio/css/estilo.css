@@ -206,3 +206,175 @@ details.mas[open] summary{margin-bottom:10px}
 table.sost td.ok{color:var(--ok);font-weight:600} table.sost td.mal{color:var(--mal);font-weight:600}
 table.sost td{vertical-align:middle}
 @media (max-width:600px){ table.sost{font-size:12.5px} table.sost th,table.sost td{padding:6px 6px} }
+/* v10: formato DAIE (sin menú lateral; Comparación / Resultados) */
+.layout{display:block}
+main{margin:0 auto;max-width:1240px}
+.modos{display:flex;gap:8px;margin:6px 0 18px;background:#e9eef5;padding:5px;border-radius:12px}
+.modo{flex:1;border:0;background:transparent;border-radius:9px;padding:11px 10px;font:600 14.5px Montserrat,system-ui,sans-serif;color:var(--iess-navy);cursor:pointer;min-height:44px}
+.modo:hover{background:#dde5f0}
+.modo.on{background:var(--iess-navy);color:#fff;box-shadow:0 2px 6px rgba(35,51,81,.25)}
+.modo:focus-visible,.stab:focus-visible{outline:2px solid var(--iess-celeste);outline-offset:2px}
+.filtros{display:grid;grid-template-columns:1fr 1fr auto;gap:14px 18px;align-items:end;margin-bottom:14px}
+.filtros label{display:flex;flex-direction:column;gap:6px;font-size:13px;color:var(--texto-2);font-weight:600;min-width:0}
+.filtros select{font:14px "Open Sans",system-ui,sans-serif;padding:10px 12px;border:1px solid var(--borde);border-radius:8px;background:#fff;color:var(--texto);width:100%;min-height:42px}
+.filtros .unidad{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.filtros .unidad .l{font-size:13px;color:var(--texto-2);font-weight:600;margin-right:2px}
+.filtros .sub{grid-column:1/-1;margin:0}
+.subtabs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 0 16px;border-bottom:2px solid var(--borde)}
+.subtabs::-webkit-scrollbar{display:none}
+.stab{flex:none;border:0;background:transparent;padding:11px 14px;font:600 13.5px "Open Sans",system-ui,sans-serif;color:var(--texto-2);cursor:pointer;border-bottom:3px solid transparent;margin-bottom:-2px;white-space:nowrap}
+.stab:hover{color:var(--iess-azul)}
+.stab.on{color:var(--iess-azul);border-bottom-color:var(--iess-azul)}
+.det-t{font:700 17px Montserrat,system-ui,sans-serif;color:var(--iess-navy);margin:0 0 14px}
+.det-t span{color:var(--texto-2);font-weight:600}
+.bloque{margin-bottom:16px}
+.tabla-scroll{overflow:auto;max-width:100%}
+.tabla-scroll.alta{max-height:460px}
+.tabla-scroll thead th{position:sticky;top:0;z-index:1}
+table.datos.serie th,table.datos.comp th,table.datos.matriz th{text-align:right;white-space:nowrap}
+table.datos.serie th:first-child,table.datos.comp th:first-child,table.datos.matriz th:first-child{text-align:left}
+table.datos.serie td:first-child{font-weight:600;color:var(--iess-navy)}
+table.datos td.mal{color:var(--mal)} table.datos td.ok{color:var(--ok)}
+table.datos.matriz td:last-child{font-weight:600}
+table.datos.componentes{max-width:760px}
+table.datos tr.fuerte td{font-weight:700;background:#f7f9fc}
+table.datos.comp th.sel,table.datos.comp td.sel{background:#eef3fa}
+table.datos.param th{width:190px;background:#f7f9fc;text-align:left;vertical-align:top}
+.card details.mas{margin-top:8px}
+@media (max-width:700px){
+  .filtros{grid-template-columns:1fr}
+  .modos{gap:4px;padding:4px}.modo{font-size:13px;padding:10px 4px}
+  table.datos.param th{width:110px}
+}
+/* v11: en celular las tarjetas de indicadores van de dos en dos */
+@media (max-width:600px){
+  #vistaModo .g4,.kpis-ref{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+  #vistaModo .kpi,.kpis-ref .kpi{padding:12px}
+  #vistaModo .kpi .q,.kpis-ref .kpi .q{padding-right:0;font-size:12px}
+  #vistaModo .kpi .s,.kpis-ref .kpi .s{font-size:11.5px}
+  #vistaModo .kpi .big,.kpis-ref .kpi .big{font-size:clamp(16px,13cqi,26px)}
+}
+/* v12: botón para descargar en Excel los datos de cada gráfico o tabla */
+.card-cab{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.card-cab h2{margin-bottom:6px}
+.xl-btn{display:inline-flex;align-items:center;gap:6px;flex:none;padding:6px 12px;border-radius:7px;background:#fff;border:1px solid var(--borde);color:var(--iess-verde);font:600 12.5px Montserrat,system-ui,sans-serif;cursor:pointer}
+.xl-btn:hover{border-color:var(--iess-verde);background:#f1f8f3}
+.xl-btn svg{width:15px;height:15px}
+.bloque .cero{margin:18px 0 14px;padding:14px 16px;border-radius:8px;background:#f5f7fb;border:1px dashed var(--borde);color:var(--texto-2);font-size:14px}
+/* v13: menú en dos grupos (seguros y reformas) y páginas de reforma */
+.tabs{align-items:stretch}
+.tabs .grupo{flex:none;display:flex;flex-direction:column}
+.tabs .grupo-l{display:flex;gap:4px}
+.tabs .grupo-t{font:700 9.5px Montserrat,system-ui,sans-serif;letter-spacing:.07em;text-transform:uppercase;color:#8a94a6;padding:7px 14px 0}
+.tabs .grupo-t + .grupo-l a{padding-top:6px}
+.tabs .grupo-sep{flex:none;width:1px;margin:10px 8px;background:var(--borde)}
+.tabs .st.rf{border-radius:2px;transform:rotate(45deg);background:var(--iess-verde)}
+.tabs a:hover .st.rf{transform:rotate(45deg) scale(1.4)}
+.h1-seg{color:var(--iess-azul)}
+.seg-sel{margin:4px 0 6px}
+.nota-ref{font-size:13px;color:var(--texto-2);margin:4px 0 0}
+.section-t{margin:28px 0 12px}
+.preguntas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.preg h3{margin:0 0 6px;font:700 15px Montserrat,system-ui,sans-serif;color:var(--iess-navy)}
+.preg p{margin:0;font-size:14.5px;line-height:1.55;color:#2b3445}
+.medidas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;align-items:start}
+.medidas.corta .extra{display:none}
+.ver-mas{margin-top:12px;padding:8px 16px;border-radius:8px;border:1px solid var(--borde);background:#fff;color:var(--iess-azul);font:600 13.5px Montserrat,system-ui,sans-serif;cursor:pointer}
+.ver-mas:hover{background:#f1f5fb}
+.medida{border:1px solid var(--borde);border-radius:10px;background:#fff}
+.medida summary{list-style:none;display:flex;gap:12px;align-items:flex-start;padding:12px 14px;cursor:pointer}
+.medida summary::-webkit-details-marker{display:none}
+.medida summary:hover{background:#f6f8fc;border-radius:10px}
+.medida .num{flex:none;width:26px;height:26px;border-radius:50%;background:#eef3fa;color:var(--iess-azul);font:700 12.5px Montserrat,system-ui,sans-serif;display:flex;align-items:center;justify-content:center}
+.medida .mt{display:flex;flex-direction:column;gap:3px;font-size:14px;line-height:1.5;color:#2b3445}
+.medida .mt b{font-family:Montserrat,system-ui,sans-serif;font-size:14px;color:var(--iess-navy)}
+.medida[open] summary{border-bottom:1px dashed var(--borde);border-radius:10px 10px 0 0}
+.medida dl{margin:0;padding:10px 14px 12px 52px;display:grid;grid-template-columns:auto 1fr;gap:6px 12px;font-size:13.5px;line-height:1.5}
+.medida dt{font-weight:700;color:var(--texto-2)}
+.medida dd{margin:0;color:#2b3445}
+.ir-res{margin:18px 0 0;font-weight:600}
+.ir-res a{color:var(--iess-azul)}
+@media (max-width:600px){
+  .preguntas,.medidas{grid-template-columns:minmax(0,1fr)}
+  .medida dl{padding-left:14px;grid-template-columns:1fr}
+  .tabs .grupo-t{font-size:9.5px}
+}
+/* v14: el menú se ve completo, sin deslizar; las tarjetas de indicadores van de cuatro en cuatro */
+.tabs{flex-wrap:wrap;overflow:visible;row-gap:0;padding:0 14px}
+.tabs .grupo-l{flex-wrap:wrap}
+.tabs .tab-ind{display:none}
+.tabs a{border-radius:8px 8px 0 0}
+.tabs a.activo{box-shadow:inset 0 -3px 0 var(--iess-azul)}
+.tabs .nc{display:none}
+@media (max-width:1180px){
+  .tabs a{padding-left:10px;padding-right:10px;font-size:13.5px}
+  .tabs .nl{display:none} .tabs .nc{display:inline}
+}
+@media (min-width:601px) and (max-width:1050px){
+  .g4{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+  .kpi{padding:14px}
+  .kpi .q{padding-right:0;font-size:12.5px}
+  .kpi .s{font-size:12px}
+}
+@media (max-width:600px){
+  .tabs{position:static;padding:0 8px 4px}
+  .tabs .grupo{width:100%}
+  .tabs .grupo-sep{display:none}
+  .tabs .grupo-t{padding:8px 6px 2px}
+  .tabs .grupo-l{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px}
+  .tabs .grupo-l a{justify-content:center;padding:9px 4px;font-size:13px;border-radius:8px}
+  .tabs a.activo{box-shadow:inset 0 -3px 0 var(--iess-azul)}
+}
+
+/* v15: medidas con situación actual, cambio propuesto y efecto esperado */
+.medida .mcab{display:flex;gap:12px;align-items:center;padding:12px 14px 8px}
+.medida .mcab b{font:700 14.5px Montserrat,system-ui,sans-serif;color:var(--iess-navy)}
+.medida dl{padding:2px 14px 14px 52px;grid-template-columns:132px 1fr;gap:6px 10px}
+.medida dt{font-size:12px;text-transform:uppercase;letter-spacing:.03em;padding-top:2px}
+.medida dt:nth-of-type(2){color:var(--iess-azul)}
+.medida dd:nth-of-type(2){font-weight:600;color:var(--iess-navy)}
+.medidas{align-items:stretch}
+@media (max-width:600px){.medida dl{padding-left:14px;grid-template-columns:1fr;gap:2px}.medida dd{margin-bottom:6px}}
+
+/* v16: selector de medida por número */
+.med-nums{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 14px}
+.med-n{width:36px;height:36px;border-radius:50%;border:1px solid var(--borde);background:#fff;color:var(--iess-azul);font:700 13.5px Montserrat,system-ui,sans-serif;cursor:pointer}
+.med-n:hover{background:#eef3fa}
+.med-n.on{background:var(--iess-azul);border-color:var(--iess-azul);color:#fff}
+#medFicha .medida{border-color:#cfd9e8}
+#medFicha .medida .mcab b{font-size:16px}
+.med-nav{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:12px}
+.med-nav .ver-mas{margin:0}
+.med-nav span{font-size:13px;color:var(--texto-2)}
+
+/* v17: lista desplegable de medidas */
+.med-lab{display:block;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.03em;color:var(--texto-2);margin:6px 0 6px}
+.med-sel-l{width:100%;max-width:560px;margin-bottom:14px;padding:10px 40px 10px 14px;border:1px solid #cfd9e8;border-radius:10px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23003f8a' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 14px center;-webkit-appearance:none;appearance:none;font:600 14.5px Montserrat,system-ui,sans-serif;color:var(--iess-navy);cursor:pointer}
+.med-sel-l:focus{outline:2px solid rgba(0,63,138,.25);outline-offset:1px}
+
+/* v18: sin notas explicativas ni pies de página (como en el formato de la DAIE) */
+.card .sub:not(.sub-ok),.foot,.fuente,#metNota{display:none}
+
+/* v19: una reforma en todos los seguros */
+.pill-todos{font-weight:700}
+.todos-t th a{color:var(--iess-azul);font-weight:700;text-decoration:none}
+.todos-t th a:hover{text-decoration:underline}
+.todos-t td.ok b{color:#0a7a2f}.todos-t td.mal{color:#c0392b}
+.minis{margin-top:4px}
+.mini-ref{display:flex;flex-direction:column}
+.mini-cab{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.mini-cab b{font:700 15px Montserrat,system-ui,sans-serif;color:var(--iess-navy)}
+.mini-cab a{font-size:12.5px;color:var(--iess-azul);white-space:nowrap}
+.mini-busca{font-size:13px;color:#2b3445;line-height:1.45;margin:6px 0 4px;min-height:38px}
+.chart.mini{height:200px}
+.mini-res{margin:4px 0 0;font-size:13px;font-weight:600}
+.mini-res .ok{color:#0a7a2f}.mini-res .mal{color:#c0392b}
+
+/* v20: franja final de todas las páginas */
+.pie-daie{max-width:1176px;margin:-24px auto 24px;width:calc(100% - 64px);box-sizing:border-box;background:#152b4b;color:#fff;border-radius:10px;padding:24px 16px;text-align:center;font-size:14px}
+@media (max-width:600px){.pie-daie{width:calc(100% - 28px);font-size:13px;padding:18px 12px}}
+/* pestañas de Resultados: en pantallas angostas se acomodan en filas, sin deslizar */
+@media (max-width:900px){.subtabs{flex-wrap:wrap;overflow-x:visible;border-bottom:0;gap:6px}
+  .subtabs>*{flex:1 1 calc(33.333% - 6px);text-align:center;border:1px solid var(--borde)!important;border-radius:8px;margin:0!important;padding:8px 6px!important;font-size:13px;background:#fff}
+  .subtabs>.on,.subtabs>[aria-selected="true"]{background:var(--iess-azul)!important;color:#fff!important;border-color:var(--iess-azul)!important}}
+@media (max-width:420px){.subtabs>*{flex-basis:calc(50% - 6px)}}

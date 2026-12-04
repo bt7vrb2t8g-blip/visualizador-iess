@@ -1,0 +1,13 @@
+seguro,reforma,que_busca,aporte
+ivm,reforma_integral,"Cambia el modelo de financiamiento y las reglas de acceso, cálculo y aporte del IVM para alcanzar el equilibrio actuarial.",
+ivm,reforma_urgente,"Medidas prioritarias para dar liquidez al IVM en el corto plazo, si la reforma integral no puede aplicarse de inmediato. No corrigen la sostenibilidad de largo plazo.",
+ivm,reforma_comision,"Simula el régimen contributivo de reparto propuesto por la Comisión Interdisciplinaria (2023), con sus propios parámetros.","La tasa de aporte se mantiene en 11,06 % y el Estado sigue pagando el 40 % de las pensiones, con un techo de 3 % del PIB."
+sal,reforma_integral,"Financia el seguro con una prima tripartita (afiliado, empleador y Estado) y una prima propia para cada prestación.",
+ssc,reforma_integral,"Separa pensiones y salud, exige más imposiciones para jubilarse y ajusta las fuentes de aporte.","Los jefes de familia aportan 1,50 % de su base en 2028 y llegan a 2,00 % en 2033."
+ssc,reforma_urgente,"Separa pensiones y salud, exige más imposiciones para jubilarse y sube los aportes.","Los jefes de familia aportan 2,70 % de su base en 2028 y llegan a 4,20 % en 2033."
+rtr,reforma_integral,"Ordena las prestaciones, pasa la atención médica al Seguro de Salud y libera la prima sobrante para apoyar al IVM.","El Estado aporta 0,07 % de la masa salarial."
+rtr,reforma_urgente,"Ordena las prestaciones, pasa la atención médica al Seguro de Salud y retira el aporte del Estado.","Prima de hasta 0,50 % para prevención y prestaciones económicas; el Estado no aporta."
+ces,reforma_integral,"Mantiene las cuentas individuales y regula retiros, saldos no reclamados y el rendimiento acreditado.",El aporte personal se mantiene en 2 % y se permite un ahorro voluntario adicional de 1 % a 5 %.
+ces,reforma_urgente,Mantiene las cuentas individuales y acredita la menor tasa entre la pasiva referencial y la rentabilidad del portafolio.,El aporte personal se mantiene en 2 % y se permite un ahorro voluntario adicional de 1 % a 5 %.
+des,reforma_integral,"Da acceso más rápido, paga según el sueldo y cubre los aportes a IVM y Salud durante la prestación.","La prima baja de 0,50 % a 0,35 %."
+des,reforma_urgente,"Mantiene las condiciones de la prestación, cubre los aportes a IVM y Salud y reasigna parte de la prima al IVM.","La prima patronal baja de 0,50 % a 0,20 %."
