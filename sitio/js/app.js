@@ -331,7 +331,7 @@
       var cob = m === 'cobertura';
       var notas = { balance: 'Balance actuarial a valor presente, en mil millones USD.', prima: 'Aporte que haría falta cobrar (% de la masa salarial).', anios: 'Años desde 2025 hasta que la reserva se vuelve negativa.', impacto: 'Variación del balance actuarial frente al escenario ' + nRef + '.', cobertura: 'Activo actuarial ÷ pasivo actuarial: qué parte de lo que se debe pagar está cubierta.' };
       // Solo cobertura e impacto llevan una nota visible sobre el gráfico, que explica cómo se calculan.
-      var explica = { cobertura: 'Cómo se calcula: activo actuarial ÷ pasivo actuarial × 100. Muestra qué parte de lo que el seguro debe pagar está cubierta.',
+      var explica = { cobertura: 'Cómo se calcula: activo actuarial ÷ pasivo actuarial. Muestra qué parte de lo que el seguro debe pagar está cubierta.',
         impacto: 'Cómo se calcula: (balance actuarial del escenario − balance actuarial del escenario ' + nRef + ') ÷ valor absoluto del balance del escenario ' + nRef + ' × 100. Un valor positivo indica que el balance mejora frente al escenario ' + nRef + '; uno negativo, que empeora.' };
       var nota = document.getElementById('metNota');
       nota.textContent = explica[m] || notas[m]; nota.classList.toggle('sub-ok', !!explica[m]);
