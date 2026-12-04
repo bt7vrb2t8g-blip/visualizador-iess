@@ -23,7 +23,7 @@
     if (a >= 1e6) return s + 'USD ' + nf(2).format(a / 1e6) + ' millones';
     return s + 'USD ' + nf(a % 1 ? 2 : 0).format(a);
   }
-  function pct(v, d) { return v == null ? '—' : nf(d == null ? 2 : d).format(v) + ' %'; }
+  function pct(v, d) { return v == null ? '—' : nf(d == null ? 2 : d).format(v) + '%'; }
   function esc(str) { return String(str).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
 
   function escRef(s) { return s.escenarios.find(function (e) { return e.id === 'base'; }) || s.escenarios.find(function (e) { return e.id === 'legal'; }); }
@@ -64,6 +64,9 @@
   function fin(s) { return parseInt(s.horizonte.slice(5, 9), 10); }
   // Decimales de una prima: los mismos que publica el estudio (mínimo 2).
   function d2() { return 2; }
+  // Cesantía es de cuentas individuales: la prima de equilibrio no aplica.
+  var NO_APLICA = 'No aplica';
+  function sinPrima(s) { return s && s.id === 'ces'; }
   // eje: en las marcas de los ejes las cifras redondas van sin decimales.
   function compact(v, eje) { var a = Math.abs(v), sg = v < 0 ? '−' : '', x = a >= 1e9 ? a / 1e9 : a / 1e6;
     var d = eje && red(x, 2) % 1 === 0 ? 0 : 2;
@@ -243,7 +246,7 @@
     ]);
   }
   // Registro de descargas de la vista actual: cada botón "Excel" apunta a una función que arma sus filas.
-  var XL = {}, ESCN = '';
+  var XL = {}, ESCN = '', XSEG = null; // XSEG: seguro de la vista actual (null en «Todos los seguros»)
   function xlBtn(titulo, datos) {
     var id = 'x' + Object.keys(XL).length;
     XL[id] = { titulo: titulo, datos: datos };
@@ -253,7 +256,7 @@
   function nombreArchivo(s) { return s.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^A-Za-z0-9]+/g, '_').replace(/^_|_$/g, '').slice(0, 140) + '.xlsx'; }
   main.addEventListener('click', function (ev) {
     var b = ev.target.closest('[data-xl]'); if (!b || !XL[b.dataset.xl]) return;
-    var x = XL[b.dataset.xl], d = x.datos(), s = D.seguros.find(function (q) { return q.id === FS.seg; });
+    var x = XL[b.dataset.xl], d = x.datos(), s = XSEG || { nombre: 'Todos los seguros', nombre_largo: 'Todos los seguros' };
     var filas = [[x.titulo], [s.nombre_largo + (d.escenario ? ' · Escenario: ' + d.escenario : '')], [d.nota || ''], []].concat([d.cab], d.filas);
     var blob = libroXlsx(x.titulo.replace(/[\\\/?*\[\]:]/g, ' '), filas, [0, 4]);
     var a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = nombreArchivo(s.nombre + ' ' + (d.escenario || '') + ' ' + x.titulo);
@@ -268,6 +271,7 @@
   }
 
   function vistaFondo(s, partes) {
+    XSEG = s;
     if (!RES[s.id]) { main.innerHTML = '<p class="cargando">Cargando resultados…</p>'; return cargaRes(s.id, function () { router(); }); }
     var todos = RES[s.id].escenarios;
     if (!FS || FS.seg !== s.id) FS = { seg: s.id, modo: 'comparacion', esc: escRef(s).id, pest: 'resumen', unidad: 'M', metrica: 'balance' };
@@ -300,7 +304,7 @@
     var datosEsc = function (cols) { return function () { return { nota: 'Balance actuarial en millones USD; prima en % de la masa salarial; cobertura = activo actuarial ÷ pasivo actuarial; impacto frente al escenario ' + nRef + '.',
       cab: ['Escenario', 'Balance actuarial (millones USD)', 'Cobertura actuarial (%)', 'Último año con reserva positiva', 'Primer año con reserva negativa', 'Años de reserva', 'Prima de equilibrio (%)', 'Impacto (%)', 'Diagnóstico'],
       filas: P.map(function (p) { var i = imp(p), r2 = function (v) { return v == null ? null : Math.round(v * 100) / 100; };
-        return [p.nombre, r2(p.balance / 1e6), r2(p.cobertura), p.ultimo, p.primerNeg || 'No se produce', p.anios, p.prima, r2(i), p.balance < 0 ? 'Deficitario' : 'Superavitario']; }) }; }; };
+        return [p.nombre, r2(p.balance / 1e6), r2(p.cobertura), p.ultimo, p.primerNeg || 'No se produce', p.anios, p.prima == null && sinPrima(s) ? NO_APLICA : p.prima, r2(i), p.balance < 0 ? 'Deficitario' : 'Superavitario']; }) }; }; };
     // Cesantía (cuentas individuales) no tiene prima de equilibrio: esa métrica no se ofrece
     var mets = METRICAS.filter(function (m) { return m[0] !== 'prima' || P.some(function (p) { return p.prima != null; }); });
     if (!mets.some(function (m) { return m[0] === FS.metrica; })) FS.metrica = 'balance';
@@ -310,7 +314,7 @@
       '<div class="card" style="margin-top:16px">' + cabCard(tBal, datosEsc()) + '<p class="sub">' + (hayNeg ? 'Barras: balance actuarial (mil millones USD, eje izquierdo). Puntos: primer año con reserva negativa (eje derecho).' : 'Balance actuarial en mil millones USD. En ningún escenario la reserva se vuelve negativa dentro del horizonte.') + '</p><div id="cBalAg" class="chart"></div></div>' +
       '<div class="card" style="margin-top:16px">' + cabCard('Comparación de indicadores', datosEsc()) + '<div class="esc-sel" id="metSel">' + btns(mets.map(function (m) { return [m[0], m[0] === 'impacto' ? m[1] + nRef : m[1]]; }), FS.metrica, 'met') + '</div><p class="sub" id="metNota"></p><div id="cMet" class="chart sm"></div></div>' +
       '<div class="card" style="margin-top:16px">' + cabCard('Matriz comparativa de resultados', datosEsc()) + '<div class="tabla-scroll"><table class="datos matriz"><thead><tr><th>Escenario</th><th>Balance (millones USD)</th><th>Cobertura</th><th>Último año positivo</th><th>Primer año negativo</th><th>Prima</th><th>Impacto</th><th>Diagnóstico</th></tr></thead><tbody>' +
-      P.map(function (p) { var i = imp(p); return '<tr><td><span class="esc-dot" style="background:' + color(p.x.id) + '"></span><b>' + esc(p.nombre) + '</b></td><td class="num ' + (p.balance < 0 ? 'mal' : 'ok') + '">' + money(p.balance, 'M') + '</td><td class="num">' + pct(p.cobertura) + '</td><td class="num">' + p.ultimo + '</td><td class="num">' + (p.primerNeg || 'No se produce') + '</td><td class="num">' + (p.prima != null ? pct(p.prima, d2(p.prima)) : '—') + '</td><td class="num">' + (i == null ? '—' : (i > 0 ? '+' : '') + pct(i)) + '</td><td class="' + (p.balance < 0 ? 'mal' : 'ok') + '">' + (p.balance < 0 ? 'Deficitario' : 'Superavitario') + '</td></tr>'; }).join('') +
+      P.map(function (p) { var i = imp(p); return '<tr><td><span class="esc-dot" style="background:' + color(p.x.id) + '"></span><b>' + esc(p.nombre) + '</b></td><td class="num ' + (p.balance < 0 ? 'mal' : 'ok') + '">' + money(p.balance, 'M') + '</td><td class="num">' + pct(p.cobertura) + '</td><td class="num">' + (p.primerNeg ? p.ultimo : 'Después de ' + p.ultimo) + '</td><td class="num">' + (p.primerNeg || 'No se produce') + '</td><td class="num">' + (p.prima != null ? pct(p.prima, d2(p.prima)) : sinPrima(s) ? NO_APLICA : '—') + '</td><td class="num">' + (i == null ? '—' : (i > 0 ? '+' : '') + pct(i)) + '</td><td class="' + (p.balance < 0 ? 'mal' : 'ok') + '">' + (p.balance < 0 ? 'Deficitario' : 'Superavitario') + '</td></tr>'; }).join('') +
       '</tbody></table></div><p class="fuente" style="margin-top:8px">Cobertura actuarial = activo actuarial ÷ pasivo actuarial. Impacto = variación del balance actuarial frente al escenario ' + nRef + '. Años de reserva = años hasta que la reserva se vuelve negativa (horizonte completo si no ocurre).</p></div>';
     // Gráfico de balance y año de agotamiento
     var c = mk(document.getElementById('cBalAg')), nm = P.map(function (p) { return p.nombre; });
@@ -389,12 +393,20 @@
       yAxis: Object.assign(axisY(function (v) { return nf(0).format(v); }), { name: uLabel(u), nameTextStyle: { color: C.txt2, fontSize: 10.5, align: 'left' } }),
       series: series.map(function (sr) {
         var k = t.cols.indexOf(sr.col), linea = sr.tipo === 'line';
-        return { name: sr.nombre || sr.col, type: linea ? 'line' : 'bar', barMaxWidth: 16, smooth: false, symbol: 'none', lineStyle: { width: 2.5, color: sr.color }, z: linea ? 3 : 2,
+        return { name: sr.nombre || sr.col, type: linea ? 'line' : 'bar', barMaxWidth: 64, barCategoryGap: '30%', smooth: false, symbol: 'none', lineStyle: { width: 2.5, color: sr.color }, z: linea ? 3 : 2,
           itemStyle: { color: sr.color || C.azul },
           // Como en el formato de la DAIE: las barras negativas van en blanco con borde.
           data: t.datos.map(function (r) { var v = r[k] == null ? null : r[k] / d, col = sr.color || C.azul; return linea || v == null || v >= 0 ? v : { value: v, itemStyle: { color: '#fff', borderColor: col, borderWidth: 1.5 } }; }) };
       })
     }));
+  }
+  // Explicación breve de los tres balances, según el modelo actuarial del estudio (ecuaciones 7.12 a 7.14).
+  function notaBalances(act) {
+    var it = { balance: ['Balance actuarial', 'Es la reserva inicial más el valor presente de los ingresos futuros, menos el valor presente de los egresos futuros, calculado al 31 de diciembre de 2024 para todo el horizonte. Si es positivo hay superávit; si es negativo, déficit.'],
+      dinamico: ['Balance dinámico', 'Es el mismo cálculo del balance actuarial, pero hecho hasta cada año del horizonte. Muestra cómo cambia el resultado año a año; el último año coincide con el balance actuarial.'],
+      corriente: ['Balance corriente', 'Es lo que ingresa menos lo que sale en cada año, sin contar la reserva.'],
+      capitalizado: ['Balance capitalizado (reserva)', 'Es la reserva proyectada de cada año: la reserva del año anterior con sus rendimientos, más el balance corriente del año. Cuando es negativo, la reserva se agotó.'] }[act];
+    return '<div class="card nota-bal"><div class="nb-tit">¿Qué es el ' + it[0].replace(/ \(reserva\)$/, '').replace(/^B/, 'b') + '?</div><p>' + it[1] + '</p></div>';
   }
   function bloque(t, u, series, nota) {
     var id = 'g' + Math.random().toString(36).slice(2, 8);
@@ -416,11 +428,11 @@
       var imp = ref.balance ? (R.balance - ref.balance) / Math.abs(ref.balance) * 100 : null;
       var k = [['Balance actuarial', money(R.balance, u), uLabel(u), R.balance < 0 ? 'mal' : 'ok'], ['Cobertura actuarial', pct(R.cobertura, 1), 'activo ÷ pasivo', R.cobertura < 100 ? 'mal' : 'ok'],
         ['Activo actuarial', money(R.activo, u), uLabel(u)], ['Pasivo actuarial', money(R.pasivo, u), uLabel(u)], ['Reserva inicial', money(R.reserva, u), uLabel(u)],
-        ['Último año con reserva positiva', String(R.ultimo), R.primerNeg ? '' : 'la reserva no se agota en el horizonte'], ['Primer año con reserva negativa', R.primerNeg ? String(R.primerNeg) : 'No se produce', R.vuelve ? 'vuelve a ser positiva en ' + R.vuelve : '', R.primerNeg ? 'mal' : 'ok'],
-        ['Prima de equilibrio', R.prima != null ? pct(R.prima, d2(R.prima)) : 'No informada', R.prima != null ? '% de la masa salarial' : 'el estudio no la publica para este escenario'],
-        ['Impacto frente al escenario ' + nRef, imp == null ? '—' : (imp > 0 ? '+' : '') + pct(imp, 1), 'variación del balance actuarial'], ['Tasa actuarial', '6,25 %', ''], ['Horizonte', (fin(s) - 2024) + ' años', s.horizonte], R.cobertura >= 100 ? ['Brecha de cobertura', 'Sin brecha', 'el activo cubre todo el pasivo', 'ok'] : ['Brecha de cobertura', pct(100 - R.cobertura, 1), 'parte del pasivo sin cubrir', 'mal']];
+        ['Último año con reserva positiva', R.primerNeg ? String(R.ultimo) : { pre: 'Después de', v: String(R.ultimo) }, R.primerNeg ? '' : 'la reserva no se agota en el horizonte'], ['Primer año con reserva negativa', R.primerNeg ? String(R.primerNeg) : 'No se produce', R.vuelve ? 'vuelve a ser positiva en ' + R.vuelve : '', R.primerNeg ? 'mal' : 'ok'],
+        ['Prima de equilibrio', R.prima != null ? pct(R.prima, d2(R.prima)) : sinPrima(s) ? NO_APLICA : 'No informada', R.prima != null ? '% de la masa salarial' : sinPrima(s) ? 'no aplica a cuentas individuales' : 'el estudio no la publica para este escenario'],
+        ['Impacto frente al escenario ' + nRef, imp == null ? '—' : (imp > 0 ? '+' : '') + pct(imp, 1), 'variación del balance actuarial'], ['Tasa actuarial', '6,25%', ''], ['Horizonte', (fin(s) - 2024) + ' años', s.horizonte], R.cobertura >= 100 ? ['Brecha de cobertura', 'Sin brecha', 'el activo cubre todo el pasivo', 'ok'] : ['Brecha de cobertura', pct(100 - R.cobertura, 1), 'parte del pasivo sin cubrir', 'mal']];
       var ICS = ['balanza', 'pastel', 'sube', 'baja', 'monedas', 'calOk', 'calNo', 'porc', 'compara', 'linea', 'reloj', 'medidor'];
-      out.push('<div class="grid g4 kpi-ic">' + k.map(function (c, i) { return '<div class="card kpi ' + (c[3] || 'neu') + '"><div class="q">' + esc(c[0]) + '</div><span class="ic" aria-hidden="true">' + icono(ICS[i]) + '</span><div class="big ' + (c[3] || '') + '">' + esc(c[1]) + '</div><div class="s">' + esc(c[2]) + '</div></div>'; }).join('') + '</div>');
+      out.push('<div class="grid g4 kpi-ic">' + k.map(function (c, i) { return '<div class="card kpi ' + (c[3] || 'neu') + '"><div class="q">' + esc(c[0]) + '</div><span class="ic" aria-hidden="true">' + icono(ICS[i]) + '</span><div class="big ' + (c[3] || '') + '">' + (c[1].pre ? '<span class="pre">' + esc(c[1].pre) + '</span> ' + esc(c[1].v) : esc(c[1])) + '</div><div class="s">' + esc(c[2]) + '</div></div>'; }).join('') + '</div>');
       var idAP = 'gAP';
       var dU = u === 'USD' ? 1 : 1e6, r2 = function (v) { return v == null ? null : Math.round(v / dU * 100) / 100; };
       out.push('<div class="card" style="margin-top:16px">' + cabCard('Activo y pasivo actuarial', function () { return { escenario: ESCN, nota: 'Valor presente al 31 de diciembre de 2024, ' + uLabel(u) + '.', cab: ['Concepto', uLabel(u)], filas: [['Activo actuarial', r2(R.activo)], ['Pasivo actuarial', r2(R.pasivo)], ['Balance actuarial', r2(R.balance)]] }; }) + '<p class="sub">Valor presente al 31 de diciembre de 2024, ' + uLabel(u) + '.</p><div id="' + idAP + '" class="chart sm"></div></div>');
@@ -438,13 +450,15 @@
       var filas = [['Resultado', GRUPOS[x.grupo]], ['Escenario', nomEsc(x)]];
       if (e) filas.push(['Supuesto', sinPag(e.descripcion) + (e.nota ? ' ' + sinPag(e.nota) : '')]);
       else filas.push(['Supuesto', 'Variante del escenario de ' + GRUPOS[x.grupo].toLowerCase() + ': ' + nomEsc(x).charAt(0).toLowerCase() + nomEsc(x).slice(1) + '.']);
-      filas.push(['Tasa actuarial', '6,25 %'], ['Horizonte', s.horizonte], ['Reserva inicial', money(R.reserva, u) + ' ' + uLabel(u)], ['Prima de equilibrio', R.prima != null ? pct(R.prima, d2(R.prima)) : 'No informada en el estudio'], ['Financiamiento', s.financiamiento]);
+      filas.push(['Tasa actuarial', '6,25%'], ['Horizonte', s.horizonte], ['Reserva inicial', money(R.reserva, u) + ' ' + uLabel(u)], ['Prima de equilibrio', R.prima != null ? pct(R.prima, d2(R.prima)) : sinPrima(s) ? 'No aplica (cuentas individuales)' : 'No informada en el estudio'], ['Financiamiento', s.financiamiento]);
       out.push('<div class="card">' + cabCard('Parámetros del escenario', function () { return { escenario: ESCN, cab: ['Parámetro', 'Valor'], filas: filas }; }) + '<table class="datos param"><tbody>' + filas.map(function (f) { return '<tr><th>' + esc(f[0]) + '</th><td>' + esc(f[1]) + '</td></tr>'; }).join('') + '</tbody></table></div>');
     } else if (FS.pest === 'balance') {
+      out.push(notaBalances('balance'));
       var dB = u === 'USD' ? 1 : 1e6;
       out.push('<div class="card">' + cabCard('Balance actuarial', function () { return { escenario: ESCN, nota: 'Valor actuarial presente al 31 de diciembre de 2024, ' + uLabel(u) + '.', cab: ['Componente', uLabel(u)], filas: x.balance.map(function (b) { return [b[0], b[1] == null ? null : Math.round(b[1] / dB * 100) / 100]; }) }; }) + '<p class="sub">Valor actuarial presente al 31 de diciembre de 2024, ' + uLabel(u) + '.</p><table class="datos componentes"><thead><tr><th>Componente</th><th>' + (u === 'USD' ? 'USD' : 'Millones USD') + '</th></tr></thead><tbody>' +
         x.balance.map(function (b) { var fuerte = /^(Total|Activo|Pasivo|Balance|Superávit|Déficit|Reserva inicial)/i.test(b[0]); return '<tr class="' + (fuerte ? 'fuerte' : '') + '"><td>' + esc(b[0]) + '</td><td class="num' + (b[1] < 0 ? ' mal' : '') + '">' + money(b[1], u) + '</td></tr>'; }).join('') + '</tbody></table></div>');
     } else if (FS.pest === 'dinamico') {
+      out.push(notaBalances('dinamico'));
       Object.keys(T).filter(function (k) { return /^din/.test(k); }).forEach(function (k) {
         var t = T[k]; t.clave = k;
         var ser = k === 'din_total' ? [{ col: 'Balance actuarial', nombre: 'Balance actuarial (V_T)' }] : [{ col: ultimaTotal(t) }];
@@ -452,8 +466,10 @@
       });
     } else if (FS.pest === 'corriente') {
       var t = T.cor_total; t.clave = 'cor_total';
+      out.push(notaBalances('corriente'));
       add(bloque(t, u, [{ col: 'Balance corriente', nombre: 'Balance corriente (ingresos − egresos del año)' }], 'Resultado de cada año: lo que ingresa menos lo que sale.'));
-      add({ html: '<div class="card bloque">' + cabCard('Balance capitalizado (reserva)', datosSerie(t, u, [t.cols.indexOf('Balance capitalizado')], ESCN)) + '<p class="sub">Reserva de cada año: la del año anterior más sus intereses más el balance corriente.</p><div id="gCap" class="chart sm"></div></div>', pinta: function () { chartSerie(document.getElementById('gCap'), t, [{ col: 'Balance capitalizado', nombre: 'Balance capitalizado' }], u); } });
+      out.push(notaBalances('capitalizado'));
+      add({ html: '<div class="card bloque">' + cabCard('Balance capitalizado (reserva)', datosSerie(t, u, [t.cols.indexOf('Balance capitalizado')], ESCN)) + '<div id="gCap" class="chart sm"></div><details class="mas"><summary>Ver tabla (' + uLabel(u) + ')</summary>' + tablaHTML(t, u, [t.cols.indexOf('Balance capitalizado')]) + '</details></div>', pinta: function () { chartSerie(document.getElementById('gCap'), t, [{ col: 'Balance capitalizado', nombre: 'Balance capitalizado' }], u); } });
     } else if (FS.pest === 'ingresos' || FS.pest === 'egresos') {
       var pref = FS.pest === 'ingresos' ? /_ing/ : /_gas/;
       var ks = Object.keys(T).filter(function (k) { return pref.test(k); }).sort(function (a, b) { return (a.indexOf('cor') === 0 ? 0 : 1) - (b.indexOf('cor') === 0 ? 0 : 1); });
@@ -510,7 +526,7 @@
   function vistaTodos(rf, disp) {
     var falta = disp.filter(function (id) { return !RES[id]; });
     if (falta.length) { main.innerHTML = '<p class="cargando">Cargando resultados…</p>'; return cargaRes(falta[0], function () { router(); }); }
-    ESCN = rf.nombre;
+    ESCN = rf.nombre; XSEG = null;
     var filas = disp.map(function (id) {
       var s = D.seguros.find(function (q) { return q.id === id; }), xR = RES[id].escenarios.find(function (e) { return e.id === rf.esc; });
       var R = resumenEsc(s, xR), B = resumenEsc(s, refEsc(s)), info = REF.find(function (r) { return r.reforma === rf.esc && r.seguro === id; });
@@ -523,14 +539,14 @@
       ['Seguros con déficit sin la reforma', filas.filter(function (f) { return f.B.balance < 0; }).length + ' de ' + filas.length, 'en su escenario de referencia'], ['Medidas en total', String(nMed), 'sumando todos los seguros']];
     var pr = function (v) { return v == null ? '—' : pct(v, d2(v)); };
     var tabla = '<div class="tabla-scroll"><table class="datos todos-t"><thead><tr><th>Seguro</th><th>Escenario de referencia</th><th>Balance sin la reforma</th><th>Balance con la reforma</th><th>Reserva con la reforma</th><th>Prima de equilibrio</th><th>Medidas</th></tr></thead><tbody>' +
-      filas.map(function (f) { return '<tr><th><a href="#' + rf.id + '/' + f.id + '" data-ir="' + f.id + '">' + esc(f.s.nombre) + '</a></th><td>' + esc(f.nB) + '</td><td class="num' + (f.B.balance < 0 ? ' mal' : '') + '">' + compact(f.B.balance) + '</td><td class="num' + (f.R.balance < 0 ? ' mal' : ' ok') + '"><b>' + compact(f.R.balance) + '</b></td><td>' + esc(f.res.corto) + '</td><td class="num">' + pr(f.B.prima) + ' → <b>' + pr(f.R.prima) + '</b></td><td class="num">' + f.med + '</td></tr>'; }).join('') + '</tbody></table></div>';
+      filas.map(function (f) { return '<tr><th><a href="#' + rf.id + '/' + f.id + '" data-ir="' + f.id + '">' + esc(f.s.nombre) + '</a></th><td>' + esc(f.nB) + '</td><td class="num' + (f.B.balance < 0 ? ' mal' : '') + '">' + compact(f.B.balance) + '</td><td class="num' + (f.R.balance < 0 ? ' mal' : ' ok') + '"><b>' + compact(f.R.balance) + '</b></td><td>' + esc(f.res.corto) + '</td><td class="num">' + (sinPrima(f.s) && f.B.prima == null && f.R.prima == null ? NO_APLICA : pr(f.B.prima) + ' → <b>' + pr(f.R.prima) + '</b>') + '</td><td class="num">' + f.med + '</td></tr>'; }).join('') + '</tbody></table></div>';
     var mini = filas.map(function (f) { return '<div class="card mini-ref"><div class="mini-cab"><b>' + esc(f.s.nombre) + '</b><a href="#' + rf.id + '/' + f.id + '" data-ir="' + f.id + '">Ver detalle →</a></div><p class="mini-busca">' + esc(f.busca) + '</p><div id="mini_' + f.id + '" class="chart mini"></div><p class="mini-res"><span class="' + (f.res.ok ? 'ok' : 'mal') + '">Reserva: ' + esc(f.res.corto.toLowerCase()) + '</span></p></div>'; }).join('');
     main.innerHTML = '<h1>' + esc(rf.nombre) + ' · <span class="h1-seg">Todos los seguros</span></h1><p class="titular">' + esc(rf.lema) + '</p>' +
       '<div class="esc-sel seg-sel">' + selTodos(rf, 'todos') + disp.map(function (id) { return D.seguros.find(function (q) { return q.id === id; }); }).map(function (q) { return '<button class="pill" data-rseg="' + q.id + '">' + esc(q.nombre) + '</button>'; }).join('') + '</div>' +
       (rf.id === 'ru' ? '<p class="nota-ref">El estudio de Salud plantea una sola reforma; está en Reforma integral.</p>' : '') +
       '<div class="grid g4 kpis-ref" style="margin-top:14px">' + cards.map(function (c) { return '<div class="card kpi ' + (c[3] || 'neu') + '"><div class="q">' + esc(c[0]) + '</div><div class="big ' + (c[3] || '') + '">' + esc(c[1]) + '</div><div class="s">' + esc(c[2]) + '</div></div>'; }).join('') + '</div>' +
       '<div class="card" style="margin-top:16px">' + cabCard('Resultados por seguro', function () { return { escenario: rf.nombre + ' · todos los seguros', nota: 'Balance actuarial a valor presente al 31 de diciembre de 2024, en millones USD. Prima de equilibrio en % de la masa salarial.', cab: ['Seguro', 'Escenario de referencia', 'Balance sin la reforma (millones USD)', 'Balance con la reforma (millones USD)', 'Reserva con la reforma', 'Prima de equilibrio sin la reforma (%)', 'Prima de equilibrio con la reforma (%)', 'Medidas'],
-        filas: filas.map(function (f) { return [f.s.nombre, f.nB, Math.round(f.B.balance / 1e4) / 100, Math.round(f.R.balance / 1e4) / 100, f.res.corto + ' (' + f.res.sub + ')', f.B.prima, f.R.prima, f.med]; }) }; }) + tabla + '</div>' +
+        filas: filas.map(function (f) { return [f.s.nombre, f.nB, Math.round(f.B.balance / 1e4) / 100, Math.round(f.R.balance / 1e4) / 100, f.res.corto + ' (' + f.res.sub + ')', f.B.prima == null && sinPrima(f.s) ? NO_APLICA : f.B.prima, f.R.prima == null && sinPrima(f.s) ? NO_APLICA : f.R.prima, f.med]; }) }; }) + tabla + '</div>' +
       '<h2 class="section-t">Balance actuarial antes y después, por seguro</h2><div class="grid g3 minis">' + mini + '</div>';
     main.querySelectorAll('[data-rseg]').forEach(function (b) { b.addEventListener('click', function () { RF[rf.id] = b.dataset.rseg; location.hash = rf.id + '/' + b.dataset.rseg; }); });
     main.querySelectorAll('[data-ir]').forEach(function (a) { a.addEventListener('click', function () { RF[rf.id] = a.dataset.ir; }); });
@@ -553,7 +569,7 @@
     RF[rf.id] = segId;
     var h = '#' + rf.id + '/' + segId; if (location.hash !== h) { try { history.replaceState(null, '', h); } catch (e) { /* visor sin permiso */ } }
     if (segId === 'todos') return vistaTodos(rf, disp);
-    var s = D.seguros.find(function (q) { return q.id === segId; });
+    var s = D.seguros.find(function (q) { return q.id === segId; }); XSEG = s;
     if (!RES[segId]) { main.innerHTML = '<p class="cargando">Cargando resultados…</p>'; return cargaRes(segId, function () { router(); }); }
     var info = REF.find(function (r) { return r.reforma === rf.esc && r.seguro === segId; });
     var xR = RES[segId].escenarios.find(function (e) { return e.id === rf.esc; });
@@ -594,7 +610,7 @@
         var c1 = R.x.tablas.cor_total, c2 = B.x.tablas.cor_total, k1 = c1.cols.indexOf('Balance capitalizado'), k2 = c2.cols.indexOf('Balance capitalizado');
         return { escenario: rf.nombre + ' y escenario ' + nB, nota: 'Balance capitalizado (reserva) de cada año, en millones USD.', cab: ['Año', rf.nombre + ' (millones USD)', 'Escenario ' + nB + ' (millones USD)'],
           filas: c1.anios.map(function (a, i) { var j = c2.anios.indexOf(a); return [a, Math.round(c1.datos[i][k1] / 1e4) / 100, j >= 0 ? Math.round(c2.datos[j][k2] / 1e4) / 100 : null]; }) }; }) +
-      '<p class="sub">Balance capitalizado de cada año, en millones USD. Por debajo de cero, la reserva está agotada.</p><div id="rRes" class="chart"></div></div>' + cPrima +
+      '<p class="sub sub-ok">Nota: la reserva es capitalizada; corresponde al balance capitalizado de cada año del estudio, en millones USD.</p><div id="rRes" class="chart"></div></div>' + cPrima +
       '<p class="ir-res"><a href="#' + segId + '/resultados/' + rf.esc + '/resumen">Ver todas las tablas de este escenario en Resultados →</a></p>' +
       '<div class="foot">' + esc(s.nombre_largo) + ' · Horizonte ' + s.horizonte + '. Textos y cifras del estudio actuarial con corte al 31 de diciembre de 2024.</div>';
     var medAct = 0, verMed = function (k) {
@@ -616,8 +632,8 @@
       xAxis: Object.assign(axisCat(anios), { axisLabel: { color: C.txt2, hideOverlap: true } }),
       yAxis: Object.assign(axisY(function (v) { return nf(0).format(v); }), { name: 'millones USD', nameTextStyle: { color: C.txt2, fontSize: 10.5, align: 'left' } }),
       series: [
-        { name: rf.nombre, type: 'bar', barGap: '10%', barMaxWidth: 16, itemStyle: { color: color(rf.esc) }, data: c1.datos.map(function (r) { return neg(r[k1] / 1e6, color(rf.esc)); }) },
-        { name: 'Escenario ' + nB, type: 'bar', barMaxWidth: 16, itemStyle: { color: '#9aa5b8' }, data: c1.anios.map(function (a) { var j = c2.anios.indexOf(a); return j >= 0 ? neg(c2.datos[j][k2] / 1e6, '#9aa5b8') : null; }) }
+        { name: rf.nombre, type: 'bar', barGap: '10%', barCategoryGap: '30%', barMaxWidth: 48, itemStyle: { color: color(rf.esc) }, data: c1.datos.map(function (r) { return neg(r[k1] / 1e6, color(rf.esc)); }) },
+        { name: 'Escenario ' + nB, type: 'bar', barCategoryGap: '30%', barMaxWidth: 48, itemStyle: { color: '#9aa5b8' }, data: c1.anios.map(function (a) { var j = c2.anios.indexOf(a); return j >= 0 ? neg(c2.datos[j][k2] / 1e6, '#9aa5b8') : null; }) }
       ]
     }));
     if (p) {
@@ -626,7 +642,7 @@
       cp.setOption(Object.assign({}, base, {
         grid: { left: 8, right: 16, top: 24, bottom: 40, containLabel: true }, legend: { bottom: 0, textStyle: { color: C.txt2, fontSize: 12 } },
         tooltip: Object.assign({}, base.tooltip, { trigger: 'axis', axisPointer: { type: 'shadow' }, formatter: function (ps) { var i = ps[0].dataIndex; return '<b>' + ps[0].axisValue + '</b><br>' + ps.map(function (q) { return q.marker + q.seriesName + ': <b>' + pct(q.value) + '</b>'; }).join('<br>') + '<br>Total: <b>' + pct(p.total[i]) + '</b>'; } }),
-        xAxis: axisCat(p.anios.map(String)), yAxis: axisY(function (v) { return nf(Math.max.apply(null, p.total) < 5 ? 1 : 0).format(v) + ' %'; }),
+        xAxis: axisCat(p.anios.map(String)), yAxis: axisY(function (v) { return nf(Math.max.apply(null, p.total) < 5 ? 1 : 0).format(v) + '%'; }),
         series: [serie('Trabajador', p.trabajador, C.celeste), serie('Empleador', p.empleador, C.azul)].concat(conE ? [serie('Estado', p.estado, C.verde)] : [])
       }));
     }
@@ -634,6 +650,19 @@
   }
 
   var VISTA = '';
+  // Las cifras grandes de las tarjetas van en una sola línea: si no caben, se achica la letra hasta que entren.
+  function ajustaCifras() {
+    document.querySelectorAll('.kpi .big, .seg-card .big').forEach(function (b) {
+      b.style.fontSize = ''; b.style.whiteSpace = 'nowrap';
+      var fs = parseFloat(getComputedStyle(b).fontSize);
+      while (b.scrollWidth > b.clientWidth + 1 && fs > 12) { fs -= 0.5; b.style.fontSize = fs + 'px'; }
+      if (b.scrollWidth > b.clientWidth + 1) b.style.whiteSpace = '';
+    });
+  }
+  var ajPend = 0, pideAjuste = function () { if (!ajPend) ajPend = requestAnimationFrame(function () { ajPend = 0; ajustaCifras(); }); };
+  new MutationObserver(pideAjuste).observe(main, { childList: true, subtree: true });
+  window.addEventListener('resize', pideAjuste);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(pideAjuste);
   function router() {
     charts.forEach(function (c) { c.dispose(); }); charts = []; XL = {};
     var partes = (location.hash || '').slice(1).split('/');

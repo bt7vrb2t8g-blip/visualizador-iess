@@ -399,3 +399,17 @@ table.datos.param th{width:190px;background:#f7f9fc;text-align:left;vertical-ali
 .pie-sub span+span{border-left:1px solid rgba(255,255,255,.5);margin-left:22px;padding-left:22px}
 @media (max-width:600px){.pie-sub{align-items:center;gap:0}.pie-sub span+span{border-left:0;margin:8px 0 0;padding:8px 0 0;border-top:1px solid rgba(255,255,255,.5);width:80%}}
 #metNota.sub-ok{display:block;margin:10px 0 4px;font-size:13px;color:var(--texto-2)}
+/* v23: nota que explica los balances dinámico, corriente y capitalizado */
+.nota-bal{margin-bottom:16px;background:#f6f8fb;border-left:4px solid var(--iess-azul);padding:14px 18px}
+.nota-bal .nb-tit{font-family:Montserrat;font-weight:700;color:var(--iess-navy);font-size:14px;margin-bottom:6px}
+.nota-bal ul{margin:0;padding-left:18px;font-size:13.5px;line-height:1.5;color:var(--texto-2)}
+.nota-bal li{margin:3px 0}
+.nota-bal li b{color:var(--iess-navy)}
+.nota-bal li.on{color:#1d2433}
+.kpi .big .pre{font-size:15px;font-weight:600;color:var(--texto-2);margin-right:2px}
+.kpi .big .pre{font-size:15px;font-weight:600;color:var(--texto-2);margin-right:2px}
+/* v24: títulos de tarjetas con espacio para dos líneas, así las cifras quedan alineadas */
+.g4:not(.kpi-ic)>.kpi .q,.kpis-ref>.kpi .q{min-height:2.6em!important;line-height:1.3}
+.g4:not(.kpi-ic)>.kpi .q+*,.kpis-ref>.kpi .q+*{margin-top:8px}
+.g4:not(.kpi-ic)>.kpi>:last-child:not(.q),.kpis-ref>.kpi>:last-child:not(.q){margin-bottom:0}
+.nota-bal p{margin:0;font-size:13.5px;line-height:1.5;color:#1d2433}
