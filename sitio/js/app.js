@@ -13,13 +13,15 @@
 
   // ---------- formato ----------
   // Signo menos tipográfico (−) en todas las cifras negativas.
-  var nf = function (d) { var f = new Intl.NumberFormat('es-EC', { minimumFractionDigits: d, maximumFractionDigits: d }); return { format: function (v) { return f.format(v).replace('-', '−'); } }; };
+  // Toda cifra con decimales se muestra con dos, redondeando desde el 5 hacia arriba (1,005 → 1,01).
+  function red(v, d) { var a = Math.abs(v), t = String(a), r = t.indexOf('e') >= 0 ? Math.round(a * Math.pow(10, d)) / Math.pow(10, d) : Number(Math.round(Number(t + 'e' + d)) + 'e-' + d); return v < 0 ? -r : r; }
+  var nf = function (d) { d = d > 0 ? 2 : 0; var f = new Intl.NumberFormat('es-EC', { minimumFractionDigits: d, maximumFractionDigits: d }); return { format: function (v) { var r = red(v, d); return f.format(r === 0 ? 0 : r).replace('-', '−'); } }; };
   function usd(v, compact) {
     if (v == null) return '—';
     var a = Math.abs(v), s = v < 0 ? '−' : '';
-    if (a >= 1e9) return s + 'USD ' + nf(compact ? 1 : 2).format(a / 1e9) + ' mil millones';
-    if (a >= 1e6) return s + 'USD ' + nf(1).format(a / 1e6) + ' millones';
-    return s + 'USD ' + nf(0).format(a);
+    if (a >= 1e9) return s + 'USD ' + nf(2).format(a / 1e9) + ' mil millones';
+    if (a >= 1e6) return s + 'USD ' + nf(2).format(a / 1e6) + ' millones';
+    return s + 'USD ' + nf(a % 1 ? 2 : 0).format(a);
   }
   function pct(v, d) { return v == null ? '—' : nf(d == null ? 2 : d).format(v) + ' %'; }
   function esc(str) { return String(str).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
@@ -61,9 +63,11 @@
   function sinPag(t) { return String(t == null ? '' : t).replace(/\s*\((?:p|pp|pág|t)\.\s?[\d.,–\- ]+\)/gi, '').replace(/\s*\b(?:p|pp|pág)\.\s?\d+[\d–\-]*\.?\s*$/i, ''); }
   function fin(s) { return parseInt(s.horizonte.slice(5, 9), 10); }
   // Decimales de una prima: los mismos que publica el estudio (mínimo 2).
-  function d2(v) { var t = String(v), i = t.indexOf('.'); return Math.max(2, i < 0 ? 0 : t.length - i - 1); }
-  function compact(v) { var a = Math.abs(v), sg = v < 0 ? '−' : '';
-    return a >= 1e9 ? sg + 'USD ' + nf(a >= 1e11 ? 0 : 1).format(a / 1e9) + ' mil M' : sg + 'USD ' + nf(0).format(a / 1e6) + ' M'; }
+  function d2() { return 2; }
+  // eje: en las marcas de los ejes las cifras redondas van sin decimales.
+  function compact(v, eje) { var a = Math.abs(v), sg = v < 0 ? '−' : '', x = a >= 1e9 ? a / 1e9 : a / 1e6;
+    var d = eje && red(x, 2) % 1 === 0 ? 0 : 2;
+    return sg + 'USD ' + nf(d).format(x) + (a >= 1e9 ? ' mil M' : ' M'); }
 
   // Pestañas de seguros: se construyen una vez; al cambiar de seguro la barra se desliza,
   // al pasar el mouse aparece un resumen y se puede navegar con las flechas del teclado.
@@ -138,7 +142,7 @@
   var FS = null; // estado de la vista del seguro abierto
   var GRUPOS = { diagnostico: 'Diagnóstico', reforma_integral: 'Reforma integral', reforma_urgente: 'Reforma urgente', reforma_comision: 'Propuesta Comisión' };
   var PEST = [['resumen', 'Resumen'], ['escenario', 'Escenario'], ['balance', 'Balance actuarial'], ['dinamico', 'Balance dinámico'], ['corriente', 'Balance corriente'], ['ingresos', 'Ingresos'], ['egresos', 'Egresos'], ['comparacion', 'Comparación']];
-  var METRICAS = [['balance', 'Balance actuarial'], ['prima', 'Prima de equilibrio'], ['anios', 'Años de reserva'], ['impacto', 'Impacto frente al ' ], ['cobertura', 'Cobertura actuarial']];
+  var METRICAS = [['balance', 'Balance actuarial'], ['prima', 'Prima de equilibrio'], ['anios', 'Años de reserva'], ['impacto', 'Impacto frente al escenario '], ['cobertura', 'Cobertura actuarial']];
 
   function cargaRes(id, cb) {
     if (RES[id]) return cb();
@@ -162,6 +166,22 @@
   }
   function refEsc(s) { var r = escRef(s); return RES[s.id].escenarios.find(function (x) { return x.id === r.id; }); }
   function principales(s) { return s.escenarios.map(function (e) { return RES[s.id].escenarios.find(function (x) { return x.id === e.id; }); }).filter(Boolean); }
+  // Íconos lineales en blanco y negro para las tarjetas del Resumen.
+  var ICONOS = {
+    balanza: '<path d="M12 4v16M7 20h10M5 7h14"/><path d="M5 7l-3 6a3 3 0 0 0 6 0zM19 7l-3 6a3 3 0 0 0 6 0z"/>',
+    pastel: '<path d="M12 3a9 9 0 1 0 9 9h-9z"/><path d="M15 3.5A9 9 0 0 1 20.5 9H15z"/>',
+    sube: '<path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/>',
+    baja: '<path d="M3 7l6 6 4-4 8 8"/><path d="M15 17h6v-6"/>',
+    monedas: '<ellipse cx="12" cy="6" rx="7" ry="2.6"/><path d="M5 6v4c0 1.4 3.1 2.6 7 2.6s7-1.2 7-2.6V6M5 10v4c0 1.4 3.1 2.6 7 2.6s7-1.2 7-2.6v-4M5 14v4c0 1.4 3.1 2.6 7 2.6s7-1.2 7-2.6v-4"/>',
+    calOk: '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M9 15.5l2 2 4-4"/>',
+    calNo: '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M10 13.5l4 4M14 13.5l-4 4"/>',
+    porc: '<path d="M19 5L5 19"/><circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="17" r="2.5"/>',
+    compara: '<path d="M4 20h16"/><rect x="5" y="9" width="4" height="11"/><rect x="15" y="4" width="4" height="16"/><path d="M10.5 7.5h3M12.5 5.5l2 2-2 2"/>',
+    linea: '<path d="M3 3v18h18"/><path d="M7 15l4-5 3 3 5-7"/><circle cx="7" cy="15" r="1"/><circle cx="11" cy="10" r="1"/><circle cx="14" cy="13" r="1"/><circle cx="19" cy="6" r="1"/>',
+    reloj: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+    medidor: '<path d="M3.5 17a9 9 0 1 1 17 0"/><path d="M12 13l4-5"/><circle cx="12" cy="14" r="1.6"/>'
+  };
+  function icono(n) { return '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">' + (ICONOS[n] || '') + '</svg>'; }
   function money(v, u) { return v == null ? '—' : nf(2).format(u === 'USD' ? v : v / 1e6); }
   function uLabel(u) { return u === 'USD' ? 'USD' : 'millones USD'; }
 
@@ -296,7 +316,7 @@
     var c = mk(document.getElementById('cBalAg')), nm = P.map(function (p) { return p.nombre; });
     c.setOption(Object.assign({}, base, {
       grid: { left: 8, right: 8, top: 36, bottom: 8, containLabel: true },
-      tooltip: Object.assign({}, base.tooltip, { trigger: 'axis', axisPointer: { type: 'shadow' }, formatter: function (ps) { var p = P[ps[0].dataIndex]; return '<b>' + esc(p.nombre) + '</b><br>Balance actuarial: <b>' + usd(p.balance) + '</b><br>Primer año con reserva negativa: <b>' + (p.primerNeg || 'no se produce') + '</b>'; } }),
+      tooltip: Object.assign({}, base.tooltip, { trigger: 'axis', axisPointer: { type: 'shadow' }, formatter: function (ps) { var p = P[ps[0].dataIndex]; return '<b>' + esc(p.nombre) + '</b><br>Balance actuarial: <b>' + usd(p.balance) + '</b><br>Primer año con reserva negativa: <b>' + (p.primerNeg || 'no se produce') + '</b>' + (p.balance >= 0 ? '<br>Resultado: <b>Superávit</b>' : ''); } }),
       xAxis: Object.assign(axisCat(nm), { axisLabel: { color: C.txt2, interval: 0, fontSize: movil() ? 10 : 11.5, rotate: movil() && nm.length > 4 ? 45 : 0, width: movil() ? (nm.length > 4 ? 80 : 54) : 100, overflow: movil() && nm.length > 4 ? 'truncate' : 'break', lineHeight: 13 } }),
       yAxis: [Object.assign(axisY(function (v) { return nf(0).format(v) + (movil() ? '' : ' mil M'); }), {}),
         { type: 'value', show: hayNeg, min: 2024, max: fin(s) + 2, splitLine: { show: false }, axisLabel: { color: C.txt2, formatter: String, showMaxLabel: false } }],
@@ -306,19 +326,25 @@
     }));
     function pintaMet() {
       var m = FS.metrica, val = function (p) { return m === 'balance' ? (p.balance == null ? null : p.balance / 1e9) : m === 'prima' ? p.prima : m === 'anios' ? p.anios : m === 'impacto' ? imp(p) : p.cobertura; };
-      var fmt = function (v) { return v == null ? 'No informado' : m === 'balance' ? (v < 0 ? '−' : '') + 'USD ' + nf(1).format(Math.abs(v)) + ' mil M' : m === 'anios' ? nf(0).format(v) + ' años' : m === 'impacto' ? (v > 0 ? '+' : '') + pct(v, 1) : pct(v, m === 'prima' ? 2 : 1); };
+      var fmt = function (v) { return v == null ? 'No informado' : m === 'balance' ? (v < 0 ? '−' : '') + 'USD ' + nf(2).format(Math.abs(v)) + ' mil M' : m === 'anios' ? nf(0).format(v) + ' años' : m === 'impacto' ? (v > 0 ? '+' : '') + pct(v, 2) : m === 'cobertura' ? 'Por cada $100, la reserva ' + (v < 100 ? 'solo ' : '') + 'cubre $' + nf(2).format(v) + '.' : pct(v, 2); };
+      // En cobertura la frase va sobre cada barra, para que se lea completa también en celular.
+      var cob = m === 'cobertura';
       var notas = { balance: 'Balance actuarial a valor presente, en mil millones USD.', prima: 'Aporte que haría falta cobrar (% de la masa salarial).', anios: 'Años desde 2025 hasta que la reserva se vuelve negativa.', impacto: 'Variación del balance actuarial frente al escenario ' + nRef + '.', cobertura: 'Activo actuarial ÷ pasivo actuarial: qué parte de lo que se debe pagar está cubierta.' };
-      document.getElementById('metNota').textContent = notas[m];
+      // Solo cobertura e impacto llevan una nota visible sobre el gráfico, que explica cómo se calculan.
+      var explica = { cobertura: 'Cómo se calcula: activo actuarial ÷ pasivo actuarial × 100. Muestra qué parte de lo que el seguro debe pagar está cubierta.',
+        impacto: 'Cómo se calcula: (balance actuarial del escenario − balance actuarial del escenario ' + nRef + ') ÷ valor absoluto del balance del escenario ' + nRef + ' × 100. Un valor positivo indica que el balance mejora frente al escenario ' + nRef + '; uno negativo, que empeora.' };
+      var nota = document.getElementById('metNota');
+      nota.textContent = explica[m] || notas[m]; nota.classList.toggle('sub-ok', !!explica[m]);
       var el = document.getElementById('cMet'), ch = charts.find(function (k) { return k.getDom() === el; }) || mk(el);
       var conDato = P.filter(function (p) { return val(p) != null; });
-      el.style.height = Math.max(220, conDato.length * 40 + 40) + 'px'; ch.resize();
+      el.style.height = Math.max(220, conDato.length * (cob ? (movil() ? 66 : 56) : 40) + 40) + 'px'; ch.resize();
       ch.setOption(Object.assign({}, base, {
-        grid: { left: 8, right: movil() ? 92 : 130, top: 6, bottom: 24, containLabel: true },
+        grid: { left: 8, right: cob ? 16 : movil() ? 92 : 130, top: cob ? (movil() ? 34 : 22) : 6, bottom: 24, containLabel: true },
         tooltip: Object.assign({}, base.tooltip, { trigger: 'item', formatter: function (q) { var p = conDato[q.dataIndex]; return '<b>' + esc(p.nombre) + '</b><br>' + fmt(val(p)); } }),
         yAxis: Object.assign(catY(conDato.map(function (p) { return p.nombre; })), { inverse: true }),
         xAxis: Object.assign(axisY(function (v) { return nf(0).format(v); }), { splitNumber: movil() ? 2 : 4 }),
         series: [{ type: 'bar', barMaxWidth: 20, data: conDato.map(function (p) { var v = val(p); return { value: v, itemStyle: v < 0 ? { color: '#fff', borderColor: color(p.x.id), borderWidth: 1.5, borderRadius: [4, 0, 0, 4] } : { color: color(p.x.id), borderRadius: [0, 4, 4, 0] } }; }),
-          label: { show: true, position: 'right', color: '#1d2433', fontSize: 11.5, formatter: function (q) { return fmt(q.value); } } }]
+          label: cob ? { show: true, position: [0, -3], align: 'left', verticalAlign: 'bottom', width: Math.max(120, el.clientWidth - (movil() ? 110 : 190)), overflow: 'break', lineHeight: 14, color: '#1d2433', fontSize: movil() ? 11 : 11.5, formatter: function (q) { return fmt(q.value); } } : { show: true, position: 'right', color: '#1d2433', fontSize: 11.5, formatter: function (q) { return fmt(q.value); } } }]
       }), true);
       document.querySelectorAll('#metSel [data-met]').forEach(function (b) { b.classList.toggle('on', b.dataset.met === m); });
     }
@@ -393,7 +419,8 @@
         ['Último año con reserva positiva', String(R.ultimo), R.primerNeg ? '' : 'la reserva no se agota en el horizonte'], ['Primer año con reserva negativa', R.primerNeg ? String(R.primerNeg) : 'No se produce', R.vuelve ? 'vuelve a ser positiva en ' + R.vuelve : '', R.primerNeg ? 'mal' : 'ok'],
         ['Prima de equilibrio', R.prima != null ? pct(R.prima, d2(R.prima)) : 'No informada', R.prima != null ? '% de la masa salarial' : 'el estudio no la publica para este escenario'],
         ['Impacto frente al escenario ' + nRef, imp == null ? '—' : (imp > 0 ? '+' : '') + pct(imp, 1), 'variación del balance actuarial'], ['Tasa actuarial', '6,25 %', ''], ['Horizonte', (fin(s) - 2024) + ' años', s.horizonte], R.cobertura >= 100 ? ['Brecha de cobertura', 'Sin brecha', 'el activo cubre todo el pasivo', 'ok'] : ['Brecha de cobertura', pct(100 - R.cobertura, 1), 'parte del pasivo sin cubrir', 'mal']];
-      out.push('<div class="grid g4">' + k.map(function (c) { return '<div class="card kpi ' + (c[3] || 'neu') + '"><div class="q">' + esc(c[0]) + '</div><div class="big ' + (c[3] || '') + '">' + esc(c[1]) + '</div><div class="s">' + esc(c[2]) + '</div></div>'; }).join('') + '</div>');
+      var ICS = ['balanza', 'pastel', 'sube', 'baja', 'monedas', 'calOk', 'calNo', 'porc', 'compara', 'linea', 'reloj', 'medidor'];
+      out.push('<div class="grid g4 kpi-ic">' + k.map(function (c, i) { return '<div class="card kpi ' + (c[3] || 'neu') + '"><div class="q">' + esc(c[0]) + '</div><span class="ic" aria-hidden="true">' + icono(ICS[i]) + '</span><div class="big ' + (c[3] || '') + '">' + esc(c[1]) + '</div><div class="s">' + esc(c[2]) + '</div></div>'; }).join('') + '</div>');
       var idAP = 'gAP';
       var dU = u === 'USD' ? 1 : 1e6, r2 = function (v) { return v == null ? null : Math.round(v / dU * 100) / 100; };
       out.push('<div class="card" style="margin-top:16px">' + cabCard('Activo y pasivo actuarial', function () { return { escenario: ESCN, nota: 'Valor presente al 31 de diciembre de 2024, ' + uLabel(u) + '.', cab: ['Concepto', uLabel(u)], filas: [['Activo actuarial', r2(R.activo)], ['Pasivo actuarial', r2(R.pasivo)], ['Balance actuarial', r2(R.balance)]] }; }) + '<p class="sub">Valor presente al 31 de diciembre de 2024, ' + uLabel(u) + '.</p><div id="' + idAP + '" class="chart sm"></div></div>');
@@ -468,7 +495,7 @@
       lema: 'Parámetros de la Comisión Interdisciplinaria (2023) simulados por la DAIE en el estudio del IVM.' }
   ];
   var RF = { ri: 'todos', ru: 'todos', rc: 'ivm' }; // seguro elegido en cada reforma
-  function mill(v) { return (v < 0 ? '−' : '') + 'USD ' + nf(0).format(Math.abs(v) / 1e6) + ' millones'; }
+  function mill(v) { return (v < 0 ? '−' : '') + 'USD ' + nf(2).format(Math.abs(v) / 1e6) + ' millones'; }
   function reservaTxt(R, s) {
     var c = R.x.tablas.cor_total, k = c.cols.indexOf('Balance capitalizado'), negs = [];
     c.anios.forEach(function (a, i) { if (c.datos[i][k] < 0) negs.push(a); });
@@ -512,7 +539,7 @@
       var c = mk(document.getElementById('mini_' + f.id));
       c.setOption(Object.assign({}, base, { grid: { left: 6, right: 12, top: 26, bottom: 6, containLabel: true },
         tooltip: Object.assign({}, base.tooltip, { trigger: 'item', formatter: function (q) { return '<b>' + esc(d[q.dataIndex][0]) + '</b><br>' + compact(d[q.dataIndex][1]); } }),
-        xAxis: axisCat(d.map(function (r) { return r[0]; })), yAxis: Object.assign(axisY(function (v) { return compact(v * 1e6).replace('USD ', ''); }), { splitNumber: 3 }),
+        xAxis: axisCat(d.map(function (r) { return r[0]; })), yAxis: Object.assign(axisY(function (v) { return compact(v * 1e6, true).replace('USD ', ''); }), { splitNumber: 3 }),
         series: [{ type: 'bar', barMaxWidth: 44, data: d.map(function (r) { var v = r[1] / 1e6; return { value: v, itemStyle: v < 0 ? { color: '#fff', borderColor: r[2], borderWidth: 1.5 } : { color: r[2] } }; }),
           label: { show: true, position: 'top', fontSize: 11, color: '#1d2433', formatter: function (q) { return compact(d[q.dataIndex][1]); } },
           markLine: { silent: true, symbol: 'none', data: [{ yAxis: 0 }], lineStyle: { color: '#8a94a6' }, label: { show: false } } }] }));
@@ -585,7 +612,7 @@
     cr.setOption(Object.assign({}, base, {
       grid: { left: 8, right: 16, top: 30, bottom: anios.length > 12 ? 84 : 50, containLabel: true }, legend: { bottom: 0, textStyle: { color: C.txt2, fontSize: 12 } },
       dataZoom: anios.length > 12 ? [{ type: 'slider', xAxisIndex: 0, bottom: 30, height: 22, brushSelect: false, showDetail: true, borderColor: '#d5dbe5', fillerColor: 'rgba(0,63,138,0.12)', handleStyle: { color: C.azul, borderColor: C.azul }, moveHandleSize: 5, textStyle: { color: C.txt2, fontSize: 11 }, dataBackground: { lineStyle: { color: '#b9c4d4' }, areaStyle: { color: '#e6ebf2' } } }] : undefined,
-      tooltip: Object.assign({}, base.tooltip, { trigger: 'axis', axisPointer: { type: 'shadow' }, formatter: function (ps) { return '<b>' + ps[0].axisValue + '</b><br>' + ps.map(function (q) { return q.marker + esc(q.seriesName) + ': <b>' + (q.value == null ? '—' : nf(0).format(q.value)) + '</b> millones USD'; }).join('<br>'); } }),
+      tooltip: Object.assign({}, base.tooltip, { trigger: 'axis', axisPointer: { type: 'shadow' }, formatter: function (ps) { return '<b>' + ps[0].axisValue + '</b><br>' + ps.map(function (q) { return q.marker + esc(q.seriesName) + ': <b>' + (q.value == null ? '—' : nf(2).format(q.value)) + '</b> millones USD'; }).join('<br>'); } }),
       xAxis: Object.assign(axisCat(anios), { axisLabel: { color: C.txt2, hideOverlap: true } }),
       yAxis: Object.assign(axisY(function (v) { return nf(0).format(v); }), { name: 'millones USD', nameTextStyle: { color: C.txt2, fontSize: 10.5, align: 'left' } }),
       series: [

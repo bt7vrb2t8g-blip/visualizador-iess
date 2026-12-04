@@ -3288,7 +3288,7 @@
      "pagina": 26
     },
     {
-     "texto": "Entre 2017 y 2019 se desinvirtieron USD 35,5 millones, sin un plan de inversiones ni estudios de liquidez.",
+     "texto": "Entre 2017 y 2019 se desinvirtieron USD 35,50 millones, sin un plan de inversiones ni estudios de liquidez.",
      "pagina": 27
     },
     {
@@ -4146,7 +4146,7 @@
    "horizonte": "2025–2064 (40 años)",
    "financiamiento": "Cuentas individuales (aporte personal de 2 %)",
    "titular": "Fondo sostenible, pero 3 de cada 4 cuentas tienen menos de USD 1.000.",
-   "resumen": "Superavitario en términos actuariales en todos los escenarios. Su reto es la suficiencia: el 74,4 % de las cuentas tiene menos de USD 1.000.",
+   "resumen": "Superavitario en términos actuariales en todos los escenarios. Su reto es la suficiencia: el 74,40 % de las cuentas tiene menos de USD 1.000.",
    "prima_vigente": {
     "valor": 2,
     "etiqueta": "Aporte personal vigente",
@@ -4161,7 +4161,7 @@
      "ultimo_anio_reserva_positiva": null,
      "prima_suficiente": null,
      "fuente_pagina": 22,
-     "nota": "Superávit financiero al 2064: USD 681,8 millones.",
+     "nota": "Superávit financiero al 2064: USD 681,80 millones.",
      "reservas": {
       "tabla": "10.5",
       "pagina": 232,
@@ -4351,7 +4351,7 @@
      "ultimo_anio_reserva_positiva": null,
      "prima_suficiente": null,
      "fuente_pagina": 22,
-     "nota": "Déficit financiero al 2064: USD 1.055,9 millones.",
+     "nota": "Déficit financiero al 2064: USD 1.055,90 millones.",
      "reservas": {
       "tabla": "10.10",
       "pagina": 241,
@@ -4541,7 +4541,7 @@
      "ultimo_anio_reserva_positiva": null,
      "prima_suficiente": null,
      "fuente_pagina": 22,
-     "nota": "Superávit financiero al 2064: USD 2.258,6 millones.",
+     "nota": "Superávit financiero al 2064: USD 2.258,60 millones.",
      "reservas": {
       "tabla": "10.15",
       "pagina": 250,
@@ -5179,7 +5179,7 @@
      "pagina": 24
     },
     {
-     "texto": "Hay USD 120,4 millones en cuentas de personas fallecidas.",
+     "texto": "Hay USD 120,40 millones en cuentas de personas fallecidas.",
      "pagina": 25
     },
     {
@@ -5818,7 +5818,7 @@
    },
    "hallazgos": [
     {
-     "texto": "La prima suficiente del escenario legal (0,161 %) es menos de un tercio de la tasa vigente (0,50 %).",
+     "texto": "La prima suficiente del escenario legal (0,16 %) es menos de un tercio de la tasa vigente (0,50 %).",
      "pagina": 19
     },
     {
