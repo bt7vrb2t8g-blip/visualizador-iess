@@ -326,7 +326,7 @@
     }));
     function pintaMet() {
       var m = FS.metrica, val = function (p) { return m === 'balance' ? (p.balance == null ? null : p.balance / 1e9) : m === 'prima' ? p.prima : m === 'anios' ? p.anios : m === 'impacto' ? imp(p) : p.cobertura; };
-      var fmt = function (v) { return v == null ? 'No informado' : m === 'balance' ? (v < 0 ? '−' : '') + 'USD ' + nf(2).format(Math.abs(v)) + ' mil M' : m === 'anios' ? nf(0).format(v) + ' años' : m === 'impacto' ? (v > 0 ? '+' : '') + pct(v, 2) : m === 'cobertura' ? 'Por cada $100, la reserva ' + (v < 100 ? 'solo ' : '') + 'cubre $' + nf(2).format(v) + '.' : pct(v, 2); };
+      var fmt = function (v) { return v == null ? 'No informado' : m === 'balance' ? (v < 0 ? '−' : '') + 'USD ' + nf(2).format(Math.abs(v)) + ' mil M' : m === 'anios' ? nf(0).format(v) + ' años' : m === 'impacto' ? (v > 0 ? '+' : '') + pct(v, 2) : m === 'cobertura' ? 'Por cada $100 que se deben pagar, el activo actuarial ' + (v < 100 ? 'solo ' : '') + 'cubre $' + nf(2).format(v) + '.' : pct(v, 2); };
       // En cobertura la frase va sobre cada barra, para que se lea completa también en celular.
       var cob = m === 'cobertura';
       var notas = { balance: 'Balance actuarial a valor presente, en mil millones USD.', prima: 'Aporte que haría falta cobrar (% de la masa salarial).', anios: 'Años desde 2025 hasta que la reserva se vuelve negativa.', impacto: 'Variación del balance actuarial frente al escenario ' + nRef + '.', cobertura: 'Activo actuarial ÷ pasivo actuarial: qué parte de lo que se debe pagar está cubierta.' };
